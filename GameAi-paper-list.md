@@ -16,7 +16,7 @@ This paper can be regarded as an extended version of the previous paper. It take
 ---
 #### **[3]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Enhancing the monte carlo tree search algorithm for video game testing." In 2020 IEEE Conference on Games (CoG), pp. 25-32. IEEE, 2020.**  
 
-通篇论文读下来绝对是酣畅淋漓，里面提及了多种MCTS的加强方法，并且新颖的将该方法用于bug检测上，该份应用具有更多的商业价值，但测试平台是GVGAI，因此如何推广利用AI进行bug检测到现代游戏中值得进一步的探索和开发。  
-The whole paper is absolutely hearty to read. It mentions many varieties of MCTS enhancement methods, and the novel methods are used for bug detection. This application, personally thinking, has more commercial value compared to fighting AI. Due to being tested on GVGAI, how to promote the use of these AI methods to detect bugs in modern games is worthy of further exploration and development.  
+通篇论文读下来绝对是酣畅淋漓，里面提及了多种**MCTS**的加强方法，并且新颖的将该方法用于**bug检测**上，该份应用具有更多的商业价值，但测试平台是GVGAI，因此如何推广利用AI进行bug检测到现代游戏中值得进一步的探索和开发。  
+The whole paper is absolutely hearty to read. It mentions many varieties of **MCTS enhancement methods**, and the novel methods are used for **bug detection**. This application, personally thinking, has more commercial value compared to fighting AI. Due to being tested on GVGAI, how to promote the use of these AI methods to detect bugs in modern games is worthy of further exploration and development.  
   
 ---
