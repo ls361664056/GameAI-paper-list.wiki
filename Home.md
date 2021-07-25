@@ -1,7 +1,7 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)  
 Welcome to the GameAI-paper-list wiki! Please look at the right list, this is the home page.  
 小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。  
-个人感觉去看游戏AIpaper之前应该具备的一些知识如下：  
+### **个人感觉去看游戏AIpaper之前应该具备的一些知识如下：**  
 * 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**（虽然手上有电子书，但是害怕发出来会有侵权，想要的发邮件给我吧），中文的入门推荐看去b站上看**吴恩达**的视频  
 * 深度学习模型（DeepLearning）：如果机器学习可以似懂非懂的来接触，那深度学习必要基础应该是必备的，主要是目前深度强化学习的应用，以及游戏场景生成中深度学习的应用。必要的模型**CNN、DNN、GAN**，其余的可以遇到后再返回去看模型。  
 * 蒙特卡洛搜索树（Monte Carlo Tree Search(MCTS)）:这可能是游戏有区别于人工智能其余领域的知识，这个方法应该是去看paper前必须学会的，想学习的朋友可以看这篇paper，Browne CB, Powley E, Whitehouse D, Lucas SM, Cowling PI, Rohlfshagen P, Tavener S, Perez D, Samothrakis S, Colton S. **A survey of monte carlo tree search methods.** IEEE Transactions on Computational Intelligence and AI in games. 2012 Feb 3;4(1):1-43.  
