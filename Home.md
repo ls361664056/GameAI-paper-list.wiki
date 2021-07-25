@@ -1,5 +1,5 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)  
-### 右边列表wiki是收录的paper
+### 右边列表wiki是收录的paper <span style="color:red">右边列表wiki是收录的paper</span>.
 Welcome to the GameAI-paper-list wiki! Please look at the right list, this is the home page.  
 小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。 
   
