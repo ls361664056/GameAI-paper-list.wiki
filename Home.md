@@ -4,6 +4,7 @@
 # <font color=FF0000> 右边列表wiki是收录的paper(重要的事情讲三遍) </font>  
 Welcome to the GameAI-paper-list wiki! Please look at the right list, this is the home page.  
 小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。 
+### 个人邮箱mail adress：361664056@qq.com  
   
 --  
 
