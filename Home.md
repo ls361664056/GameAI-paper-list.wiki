@@ -3,8 +3,8 @@
 ## <font color=FF0000> 右边列表wiki是收录的paper(重要的事情讲三遍) </font>  
 # <font color=FF0000> 右边列表wiki是收录的paper(重要的事情讲三遍) </font>  
 Welcome to the GameAI-paper-list wiki! Please look at the right list, this is the home page.  
-小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。后期看反应会决定做不做一些基础算法的教学~ 
-###为什么要研究游戏AI呢：  
+小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。后期看反应会决定做不做一些基础算法的教学~  
+### 为什么要研究游戏AI呢：  
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
 > 由于游戏的算法永远不会被单单的几种算法所束缚   
