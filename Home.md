@@ -19,4 +19,3 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 * 遗传算法（evolutionary algorithm）：同蒙特卡洛搜索树，遗传算法相较而言可能更容易理解，该算法在游戏生成器和战斗AI领域有大量的应用，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.  
 * 强化学习（Reinforcement Learning）：强化学习的发展历史可以说是很长了，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的除了推荐**b站中文视频**之外也推荐看一下[我的老师paulo rauber的博客](http://paulorauber.com/slides/reinforcement_learning.pdf)（滑稽脸），可以说是十分详尽了  
   
-### **以下是一些有趣的知识：** 
