@@ -3,7 +3,11 @@
 ## <font color=FF0000> 右边列表wiki是收录的paper(重要的事情讲三遍) </font>  
 # <font color=FF0000> 右边列表wiki是收录的paper(重要的事情讲三遍) </font>  
 Welcome to the GameAI-paper-list wiki! Please look at the right list, this is the home page.  
-小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。 
+小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。后期看反应会决定做不做一些基础算法的教学~ 
+###为什么要研究游戏AI呢：  
+> 因为它很有趣~!!!!:P   
+> 因为游戏中的问题是现实问题的折射  
+> 由于游戏的算法永远不会被单单的几种算法所束缚   
 ### 个人邮箱mail adress：361664056@qq.com  
   
 --  
@@ -14,3 +18,5 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 * 蒙特卡洛搜索树（Monte Carlo Tree Search(MCTS)）:这可能是游戏有区别于人工智能其余领域的知识，这个方法应该是去看paper前必须学会的，想学习的朋友可以看这篇paper，Browne CB, Powley E, Whitehouse D, Lucas SM, Cowling PI, Rohlfshagen P, Tavener S, Perez D, Samothrakis S, Colton S. **A survey of monte carlo tree search methods.** IEEE Transactions on Computational Intelligence and AI in games. 2012 Feb 3;4(1):1-43.  
 * 遗传算法（evolutionary algorithm）：同蒙特卡洛搜索树，遗传算法相较而言可能更容易理解，该算法在游戏生成器和战斗AI领域有大量的应用，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.  
 * 强化学习（Reinforcement Learning）：强化学习的发展历史可以说是很长了，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的除了推荐**b站中文视频**之外也推荐看一下[我的老师paulo rauber的博客](http://paulorauber.com/slides/reinforcement_learning.pdf)（滑稽脸），可以说是十分详尽了  
+  
+### **以下是一些有趣的知识：** 
