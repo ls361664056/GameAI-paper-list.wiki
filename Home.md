@@ -25,7 +25,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 arxiv链接：https://arxiv.org/abs/1312.5602  
 这篇paper是**(Deep Q-learning Networdk)DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
 * **Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. "Attention is all you need." In Advances in neural information processing systems, pp. 5998-6008. 2017.**  
-pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf  
 这篇paper即大名鼎鼎的**Attention奠基之作**，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的。    
 ---  
   
