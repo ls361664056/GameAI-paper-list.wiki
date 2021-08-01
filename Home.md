@@ -23,7 +23,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 ### 再是一些特别重要paper或知识我放在首页  
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
-这篇paper是**(Deep Q-learning Networdk)DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
+这篇paper是(Deep Q-learning Networdk)**DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
   
 
 * **Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. "Attention is all you need." In Advances in neural information processing systems, pp. 5998-6008. 2017.**  
