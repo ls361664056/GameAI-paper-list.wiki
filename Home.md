@@ -20,7 +20,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 * 强化学习（Reinforcement Learning）：强化学习的发展历史可以说是很长了，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的除了推荐**b站中文视频**之外也推荐看一下[我的老师paulo rauber的博客](http://paulorauber.com/slides/reinforcement_learning.pdf)（滑稽脸），可以说是十分详尽了  
   
 --  
-### 再是一些特别重要paper我放在首页  
+### 再是一些特别重要paper或知识我放在首页  
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
 这篇paper是**(Deep Q-learning Networdk)DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
@@ -29,5 +29,9 @@ arxiv链接：https://arxiv.org/abs/1312.5602
 * **Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. "Attention is all you need." In Advances in neural information processing systems, pp. 5998-6008. 2017.**  
 pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf  
 这篇paper即大名鼎鼎的**Attention奠基之作**，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的。    
+  
+* LSTM(Long Short term menmory)  
+因为原文真的很长，这里推荐陈诚大神写的知乎专栏(https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
+
 ---  
   
