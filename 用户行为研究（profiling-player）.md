@@ -1,7 +1,9 @@
-### 在游戏领域中，有许多用户的数据需要分析，以此来调整游戏的更新方向和预测玩家的行为。  
+### 在游戏领域中，有许多用户的数据需要分析，以此来调整游戏的更新方向和预测玩家的行为(例如是否作弊，购买偏好等)。  
   
 ---  
 **[1]Zhao Shiwei, Runze Wu, Jianrong Tao, Manhu Qu, Hao Li, and Changjie Fan. "Multi-source Data Multi-task Learning for Profiling Players in Online Games." In 2020 IEEE Conference on Games (CoG), pp. 104-111. IEEE, 2020.**  
 这是网易伏羲发布的一篇游戏用户数据分析方法，Multi-source data multi-task(MSDMT),该方法将多种不同属性和来源的数据通过LTSM,CNN,GCN,Attention等网络结构实现了统一训练。并采用了multiple task的方法，同时使用了多个loss函数并共同回传梯度。因为网易的实验范围集中在网易出版的游戏中，具有现代化游戏的属性，因此该方法的实验结果具有较大的代表意义，结果的成功也突出了MSDMT的鲁棒性。  
   
 ---  
+**[2]Tao, Jianrong, Yu Xiong, Shiwei Zhao, Yuhong Xu, Jianshi Lin, Runze Wu, and Changjie Fan. "XAI-Driven Explainable Multi-view Game Cheating Detection." In 2020 IEEE Conference on Games (CoG), pp. 144-151. IEEE, 2020.**  
+又是陶建荣老师的一篇paper，只能说不愧是网易，果然玩家的数据已经被上上下下分析透了，这篇paper介绍了网易目前研发出的EMGCD(Explainable Multi-view Game Cheating Detection)框架，集中收集了大量的不同结构的玩家数据，通过判定模型与解释模型的结合，分析玩家是否作弊，并给出理由，这个框架结合了大量的网络（金钱的力量……），从个体到玩家整体以及自身框架系统优化这三个层面对玩家的作弊行为做出了判断与归纳。因为这个框架过于复杂，这篇paper从架构的角度出发解释了其模型的原理（背后都是经费在燃烧）。  
