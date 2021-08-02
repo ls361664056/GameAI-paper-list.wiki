@@ -6,4 +6,4 @@
   
 ---  
 **[2]Tao, Jianrong, Yu Xiong, Shiwei Zhao, Yuhong Xu, Jianshi Lin, Runze Wu, and Changjie Fan. "XAI-Driven Explainable Multi-view Game Cheating Detection." In 2020 IEEE Conference on Games (CoG), pp. 144-151. IEEE, 2020.**  
-又是陶建荣老师的一篇paper，只能说不愧是网易，果然玩家的数据已经被上上下下分析透了，这篇paper介绍了网易目前研发出的EMGCD(Explainable Multi-view Game Cheating Detection)框架，集中收集了大量的不同结构的玩家数据，通过判定模型与解释模型的结合，分析玩家是否作弊，并给出理由，这个框架结合了大量的网络（金钱的力量……），从个体到玩家整体以及自身框架系统优化这三个层面对玩家的作弊行为做出了判断与归纳。因为这个框架过于复杂，这篇paper从架构的角度出发解释了其模型的原理（背后都是经费在燃烧）。  
+又是陶建荣老师的一篇paper，只能说不愧是网易，果然玩家的数据已经被上上下下分析透了，这篇paper介绍了网易目前研发出的**EMGCD**(**Explainable Multi-view Game Cheating Detection**)框架，集中收集了大量的不同结构的玩家数据，通过**判定模型与解释模型的结合**，分析玩家是否作弊，并给出理由，这个框架结合了大量的网络（金钱的力量……），从**个体到玩家整体以及自身框架系统优化这三个层面**对玩家的作弊行为做出了判断与归纳。因为这个框架过于复杂，这篇paper从架构的角度出发解释了其模型的原理（背后都是经费在燃烧）。  
