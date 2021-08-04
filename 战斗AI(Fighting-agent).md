@@ -16,3 +16,7 @@
 这篇paper提出了一种**全新的路径规划类算法**FESS，质量极高，在相关的实验测试中**击败了深度学习以及A*-based方法**，十分值得一看，该算法引入了了mulitple heuristic functions和adviosr，利用feature space**将最佳优先搜索和深度优先搜索有效的结合**，在树搜索时极大地提高了选择的质量。并且该方法**确保了收敛性**，即在正确的heuristic和advisor指导下一定能找到解决方案。  
   
 ---  
+**[5]Huang, Chao, Like Zhang, Yanqing Jing, and Dajun Zhou. "Efficient Imitation Learning for Game AI." In 2020 IEEE Conference on Games (CoG), pp. 128-135. IEEE, 2020.**  
+这篇论文是腾讯团队出品的一篇精品，文章提出了一种**轻量级的基于游戏图片的网络模型**，通过**模拟优秀玩家的行为**，**结合了LSTM**达到了惊喜的效果。模型最大的好处是**不依赖于游戏环境**，可以脱离环境进行**离线学习**，避免了强化学习的大量试错环节,并节约了许多训练时间。缺点则是模仿学习很难超越玩家的分数，并且需要获取玩家的数据作为数据集。  
+  
+---  
