@@ -10,7 +10,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 > 由于游戏的算法永远不会被单单的几种算法所束缚   
 ### 个人邮箱mail adress：361664056@qq.com  
   
---  
+---  
 
 ### **个人感觉去看游戏AIpaper之前应该具备的一些知识如下：**  
 * 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**（虽然手上有电子书，但是害怕发出来会有侵权，想要的发邮件给我吧），中文的入门推荐看去b站上看**吴恩达**的视频  
@@ -19,7 +19,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 * 遗传算法（evolutionary algorithm）：同蒙特卡洛搜索树，遗传算法相较而言可能更容易理解，该算法在游戏生成器和战斗AI领域有大量的应用，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.  
 * 强化学习（Reinforcement Learning）：强化学习的发展历史可以说是很长了，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的除了推荐**b站中文视频**之外也推荐看一下[我的老师paulo rauber的博客](http://paulorauber.com/slides/reinforcement_learning.pdf)（滑稽脸），可以说是十分详尽了  
   
---  
+---  
 ### 再是一些特别重要paper或知识我放在首页  
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
