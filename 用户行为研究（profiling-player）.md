@@ -12,4 +12,8 @@
 **[3]Loria, Enrica, Johanna Pirker, Anders Drachen, and Annapaola Marconi. "Do Influencers Influence?–Analyzing Players’ Activity in an Online Multiplayer Game." In 2020 IEEE Conference on Games (CoG), pp. 120-127. IEEE, 2020.**  
 这又是一篇分析用户行为的paper，文章定义了游戏中的社交网络，并定义了这个网络中的**中心玩家**和**具有影响力的玩家**，通过多种中心化测量的措施形成玩家的概率分布来定义中心玩家，而影响力玩家在之前的论文中多数将其定义为中心玩家，但是该篇文章从另一个角度出发证明影响力玩家并不一定是中心玩家，并提出了相应的定义算法，**该算法目前在github中开源**。这对于PVP游戏的优化至关重要，**根据这种算法可以改良匹配的机制和活动来预防玩家弃游退坑**。  
   
+---
+**[4]Renaudie, David, Robert Lizatovic, Ahmad Azadvar, Rickard Elmqvist, Klaus Hofmeister, and Björn Kristmannsson. "Categorical Clustering Applied to the Discovery of Character Builds in TCTD2: the BaT Approach." In 2020 IEEE Conference on Games (CoG), pp. 152-159. IEEE, 2020.**
+本篇论文也是基于用户数据的**聚类算法**应用，作者先将用户数据按照关键字类型的方式做降维处理，然后应用**LDA算法**对收集的数据区分cluster，由此来定义玩家中目前存在的玩法有多少种，并已经成功应用在目前的一款FPS现代游戏中，如果想**制作游戏玩家玩法分类算法**，这篇论文的方法还是值得一试。但和许多数据分析的方法一样，该方法在实时性上还无法做到实时跟进玩家玩法的更新，是基于已收集数据制作的分类。而且由于分类的而非数值的数据过多，在数据预处理的时候需要格外小心。  
+  
 ---  
