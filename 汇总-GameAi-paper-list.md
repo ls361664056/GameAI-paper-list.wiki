@@ -77,3 +77,5 @@ Some Recommanded and Marked paper for GAMEAI learning
 这篇论文是腾讯团队出品的一篇精品，文章提出了一种**轻量级的基于游戏图片的网络模型**，通过**模拟优秀玩家的行为**，**结合了LSTM**达到了惊喜的效果。模型最大的好处是**不依赖于游戏环境**，可以脱离环境进行**离线学习**，避免了强化学习的大量试错环节,并节约了许多训练时间。缺点则是模仿学习很难超越玩家的分数，并且需要获取玩家的数据作为数据集。  
   
 ---  
+**[18]Renaudie, David, Robert Lizatovic, Ahmad Azadvar, Rickard Elmqvist, Klaus Hofmeister, and Björn Kristmannsson. "Categorical Clustering Applied to the Discovery of Character Builds in TCTD2: the BaT Approach." In 2020 IEEE Conference on Games (CoG), pp. 152-159. IEEE, 2020.**
+本篇论文也是基于用户数据的聚类算法应用，作者先将用户数据按照关键字类型的方式做降维处理，然后应用LDA算法对收集的数据区分cluster，由此来定义玩家中目前存在的玩法有多少种，并已经成功应用在目前的一款FPS现代游戏中，如果想制作游戏玩家玩法分类算法，这篇论文的方法还是值得一试。但和许多数据分析的方法一样，该方法在实时性上还无法做到实时跟进玩家玩法的更新，是基于已收集数据制作的分类。而且由于分类的而非数值的数据过多，在数据预处理的时候需要格外小心。
