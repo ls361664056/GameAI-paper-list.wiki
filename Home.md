@@ -34,5 +34,3 @@ pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd05
 因为原文真的很长，这里推荐陈诚大神写的知乎专栏(https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
 
 ---  
-  
-### 2021.8.5 更新，这几天回国，暂时鸽一下，等下飞机了再更
