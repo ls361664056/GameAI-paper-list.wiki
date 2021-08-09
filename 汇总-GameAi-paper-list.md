@@ -78,4 +78,8 @@ Some Recommanded and Marked paper for GAMEAI learning
   
 ---  
 **[18]Renaudie, David, Robert Lizatovic, Ahmad Azadvar, Rickard Elmqvist, Klaus Hofmeister, and Björn Kristmannsson. "Categorical Clustering Applied to the Discovery of Character Builds in TCTD2: the BaT Approach." In 2020 IEEE Conference on Games (CoG), pp. 152-159. IEEE, 2020.**
-本篇论文也是基于用户数据的聚类算法应用，作者先将用户数据按照关键字类型的方式做降维处理，然后应用LDA算法对收集的数据区分cluster，由此来定义玩家中目前存在的玩法有多少种，并已经成功应用在目前的一款FPS现代游戏中，如果想制作游戏玩家玩法分类算法，这篇论文的方法还是值得一试。但和许多数据分析的方法一样，该方法在实时性上还无法做到实时跟进玩家玩法的更新，是基于已收集数据制作的分类。而且由于分类的而非数值的数据过多，在数据预处理的时候需要格外小心。
+本篇论文也是基于用户数据的聚类算法应用，作者先将用户数据按照关键字类型的方式做降维处理，然后应用LDA算法对收集的数据区分cluster，由此来定义玩家中目前存在的玩法有多少种，并已经成功应用在目前的一款FPS现代游戏中，如果想制作游戏玩家玩法分类算法，这篇论文的方法还是值得一试。但和许多数据分析的方法一样，该方法在实时性上还无法做到实时跟进玩家玩法的更新，是基于已收集数据制作的分类。而且由于分类的而非数值的数据过多，在数据预处理的时候需要格外小心。  
+  
+---  
+**[19]Kantharaju, Pavan, and Santiago Ontañón. "Discovering meaningful labelings for RTS game replays via replay embeddings." In 2020 IEEE Conference on Games (CoG), pp. 160-167. IEEE, 2020.**
+改论文叙述了一种无监督学习方式自动给replay中的数据进行标注，作者提出了一种Replay Encode Module(REM)来将Replay的数据转化为n维的numerical vector,后续采用K-medoids方法对生成的feature做标签。该方法需要提供Gamestate的representation与动作的字符串，字符串通过Word2Vec与BiLSTM生成全序列动作的数字representation，与gamestate串联后进过2个BiLSTM与FN生成与输入维度匹配的numerical vector。但该方法的缺点在于目前大多数的3D游戏很难提供准确的GameState，学习的输入并非来自录像，而是游戏日志，需要提供具体的动作，而且自动生成的标签也需要研究者去解读其意义。  
