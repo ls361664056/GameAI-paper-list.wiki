@@ -24,4 +24,11 @@
 **[6]Kantharaju, Pavan, and Santiago Ontañón. "Discovering meaningful labelings for RTS game replays via replay embeddings." In 2020 IEEE Conference on Games (CoG), pp. 160-167. IEEE, 2020.**
 改论文叙述了一种无监督学习方式自动给replay中的数据进行标注，作者提出了一种Replay Encode Module(REM)来将Replay的数据转化为n维的numerical vector,后续采用K-medoids方法对生成的feature做标签。该方法需要提供Gamestate的representation与动作的字符串，字符串通过Word2Vec与BiLSTM生成全序列动作的数字representation，与gamestate串联后进过2个BiLSTM与FN生成与输入维度匹配的numerical vector。但该方法的缺点在于目前大多数的3D游戏很难提供准确的GameState，学习的输入并非来自录像，而是游戏日志，需要提供具体的动作，而且自动生成的标签也需要研究者去解读其意义。  
   
+---
+**[7]Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
+也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
+看完原文之后推荐看知乎大神写的解释https://zhuanlan.zhihu.com/p/66302483  
+  
 ---  
+
+    
