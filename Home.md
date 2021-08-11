@@ -36,7 +36,7 @@ pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd05
 * AC框架(Actor-Critic)  
 AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看知乎https://zhuanlan.zhihu.com/p/110998399  
   
-**Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
+* **Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
 也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
 看完原文之后推荐看知乎大神魏思齐写的解释https://zhuanlan.zhihu.com/p/66302483  
   
