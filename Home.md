@@ -20,7 +20,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 * 遗传算法（evolutionary algorithm）：同蒙特卡洛搜索树，遗传算法相较而言可能更容易理解，该算法在游戏生成器和战斗AI领域有大量的应用，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.  
   
 ---  
-### 附一张老师ppt上的图片  ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/AIproblem.png)
+### 附一张老师ppt上的图片  ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)
   
 ---  
 ### 再是一些特别重要paper或知识我放在首页  
