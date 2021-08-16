@@ -8,7 +8,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
 > 由于游戏的算法永远不会被单单的几种算法所束缚   
-### 个人邮箱mail adress：361664056@qq.com  
+### 个人邮箱mail address：361664056@qq.com  
   
 ---  
 
