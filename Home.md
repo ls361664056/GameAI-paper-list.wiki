@@ -34,14 +34,13 @@ pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd05
 这篇paper即大名鼎鼎的**Attention奠基之作**，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的。    
   
 * LSTM(Long Short term menmory)  
-因为原文真的很长，这里推荐陈诚大神写的知乎专栏(https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
+因为原文真的很长，这里推荐[陈诚大神写的知乎专栏](https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
   
 * AC框架(Actor-Critic)  
-AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看知乎https://zhuanlan.zhihu.com/p/110998399  
+AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看知乎[白话强化学习](https://zhuanlan.zhihu.com/p/110998399)  
   
 * **Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
 也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
-看完原文之后推荐看知乎大神魏思齐写的解释https://zhuanlan.zhihu.com/p/66302483  
+看完原文之后推荐看知乎大神[魏思齐写的PPO详解](https://zhuanlan.zhihu.com/p/66302483)  
   
 ---  
-### 8.11更新---鸽几天写论文和综述
