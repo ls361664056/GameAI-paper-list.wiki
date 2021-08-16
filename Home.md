@@ -31,7 +31,7 @@ arxiv链接：https://arxiv.org/abs/1312.5602
 
 * **Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. "Attention is all you need." In Advances in neural information processing systems, pp. 5998-6008. 2017.**  
 pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf  
-这篇paper即大名鼎鼎的**Attention奠基之作**，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的。    
+这篇paper即大名鼎鼎的**Transformer奠基之作**，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的。    
   
 * LSTM(Long Short term menmory)  
 因为原文真的很长，这里推荐[陈诚大神写的知乎专栏](https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
