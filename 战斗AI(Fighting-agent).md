@@ -21,4 +21,4 @@
   
 ---  
 **[6]García-Sánchez P, Tonda A, Fernández-Leiva A J, et al. Optimizing hearthstone agents using an evolutionary algorithm[J]. Knowledge-Based Systems, 2020, 188: 105032.**  
-该篇论文提出了一种**共同演化算法**，针对**炉石传说**的游戏场景，为动作选择制定了一种根据feature选择动作的贪婪算法，feature空间的维度为21，其权重决定了输出的动作，本文的演化算法目标为最优或近似最优的权重向量。文章算法的代码已开源[此处为作者代码库](https://github.com/fergunet/SabberStone),文章中的实验结果分析方法与设计思路值得学习，也**为演化算法在卡牌类游戏中的应用提供了一个非常了不起的例子**。
+该篇论文提出了一种**共同演化算法**，针对**炉石传说**的游戏场景，为动作选择制定了一种根据feature选择动作的贪婪算法，feature空间的维度为21，其权重决定了输出的动作，本文的演化算法目标为最优或近似最优的权重向量。文章算法的代码已开源[此处为作者代码库](https://github.com/fergunet/SabberStone/blob/master/core-extensions/SabberStoneCoreAi/src/Agent/EVA.cs),文章中的实验结果分析方法与设计思路值得学习，也**为演化算法在卡牌类游戏中的应用提供了一个非常了不起的例子**。
