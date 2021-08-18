@@ -2,7 +2,7 @@
 # GAIblog, update constantly :)
 中文版，GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
 Some Recommanded and Marked paper for GAMEAI learning  
-### mail adress：361664056@qq.com  
+### mail adress：Yexin_jinqiangyutaisui@outlook.com  
 #### **[1]Rasmussen, Carl Edward, and Malte Kuss. "Gaussian Processes in Reinforcement Learning." In NIPS, vol. 4, p. 1. 2003.**  
 
 这篇论文主要提及了**高斯过程在强化学习中的实现**，并没有涉及深度神经网络，**需要比较良好的概率论和线性代数基础**才能读懂。文中提到的**使用高斯过程去拟合状态价值函数**的方法还是很值得一看的，同时也对经典的**山路车问题**做了比较详细的描述   
@@ -95,4 +95,4 @@ Some Recommanded and Marked paper for GAMEAI learning
   
 ---  
 **[22]García-Sánchez P, Tonda A, Fernández-Leiva A J, et al. Optimizing hearthstone agents using an evolutionary algorithm[J]. Knowledge-Based Systems, 2020, 188: 105032.**  
-该篇论文提出了一种**共同演化算法**，针对炉石传说的游戏场景，为动作选择制定了一种根据feature选择动作的贪婪算法，feature空间的维度为21，其权重决定了输出的动作，本文的演化算法目标为最优或近似最优的权重向量。文章算法的代码已开源[此处为作者代码库](https://github.com/fergunet/SabberStone),文章中的实验结果分析方法与设计思路值得学习，也**为演化算法在卡牌类游戏中的应用提供了一个非常了不起的例子**。  
+该篇论文提出了一种**共同演化算法**，针对炉石传说的游戏场景，为动作选择制定了一种根据feature选择动作的贪婪算法，feature空间的维度为21，其权重决定了输出的动作，本文的演化算法目标为最优或近似最优的权重向量。文章算法的代码已开源[此处为作者代码库](https://github.com/fergunet/SabberStone/blob/master/core-extensions/SabberStoneCoreAi/src/Agent/EVA.cs),文章中的实验结果分析方法与设计思路值得学习，也**为演化算法在卡牌类游戏中的应用提供了一个非常了不起的例子**。  
