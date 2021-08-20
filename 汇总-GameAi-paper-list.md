@@ -99,4 +99,6 @@ Some Recommanded and Marked paper for GAMEAI learning
   
 ---  
 **[23]Arulkumaran K, Cully A, Togelius J. Alphastar: An evolutionary computation perspective[C]//Proceedings of the genetic and evolutionary computation conference companion. 2019: 314-315.**  
-极力推荐去看的一篇文章，该篇文章的篇幅很短，但精简的叙述了**Alphastar**（即星际争霸Agent）的运行原理，文章从演化算法的角度出发叙述了演化计算在Alphastar中的应用：Lamarckian evolution极大程度提高了网络训练的异步性和分布式性能；Competitive co-evolutionary algorithms用以协同演化population；Quality Diversity的方法来提高网络的全局优化型
+极力推荐去看的一篇文章，该篇文章的篇幅很短，但精简的叙述了**Alphastar**（即星际争霸Agent）的运行原理，文章从演化算法的角度出发叙述了**演化计算**在Alphastar中的应用：Lamarckian evolution极大程度提高了网络训练的异步性和分布式性能；Competitive co-evolutionary algorithms用以协同演化population；Quality Diversity的方法来提高网络的全局优化型  
+  
+---  
