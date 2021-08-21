@@ -37,7 +37,7 @@ pdf链接：https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd05
 因为原文真的很长，这里推荐[陈诚大神写的知乎专栏](https://zhuanlan.zhihu.com/p/32085405),写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
   
 * AC框架(Actor-Critic)  
-AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看知乎[白话强化学习](https://zhuanlan.zhihu.com/p/110998399)  
+AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看知乎[白话强化学习](https://zhuanlan.zhihu.com/p/110998399),还有突然发现的[刘建平老师的宝藏教程](https://www.cnblogs.com/pinard/p/10272023.html)  
   
 * **Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
 也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
