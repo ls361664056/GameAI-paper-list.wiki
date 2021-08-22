@@ -30,5 +30,8 @@
 看完原文之后推荐看知乎大神写的解释https://zhuanlan.zhihu.com/p/66302483  
   
 ---  
-
+**[8]Yan S, Yingfeng C, Yujing H, et al. Exploring Unknown States with Action Balance[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 184-191.**  
+一篇出自网易伏羲lab的高质量文章，本文强调了**探索**问题，在RND（**Random-network-distillation**用于解决游戏状态探索问题的神经网络算法）基础上提出了**动作探索奖励**，很好的平衡了开发与探索，并且实验的结果显示了其优越性，文章通俗易懂，如果即使不了解RND也可以在本文中得到一个清晰的解释，同时对**动作如何编码和输入神经网络**本文也提出了一种易懂的编码方式，可以进一步拓展到连续性动作编码中。  
+  
+---  
     
