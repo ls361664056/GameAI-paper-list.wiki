@@ -108,3 +108,8 @@ Some Recommanded and Marked paper for GAMEAI learning
 一篇出自网易伏羲lab的高质量文章，本文强调了**探索**问题，在RND（**Random-network-distillation**用于解决游戏状态探索问题的神经网络算法）基础上提出了**动作探索奖励**，很好的平衡了开发与探索，并且实验的结果显示了其优越性，文章通俗易懂，如果即使不了解RND也可以在本文中得到一个清晰的解释，同时对**动作如何编码和输入神经网络**本文也提出了一种易懂的编码方式，可以进一步拓展到连续性动作编码中。  
   
 ---  
+**[25]Y. Song, H. Kim, T. Yoo, B. -c. Bae and Y. -G. Cheong, "An Intelligent Storytelling System for Narrative Conflict Generation and Resolution," 2020 IEEE Conference on Games (CoG), 2020, pp. 192-197, doi: 10.1109/CoG47356.2020.9231592.**  
+本文叙述了一套**游戏故事冲突制造与解决系统**，从矛盾推动游戏情节的角度来完整的定义了游戏中故事情节的发展，这对于读者理解RPG等游戏的情节发展与设计起到了一个理论性解释的帮助。文章定义了游戏中的矛盾冲突与解决方案，整体阅读非常流畅清晰，篇幅也不长。极力推荐学习RPG情节设计的朋友去阅读。  
+  
+---  
+
