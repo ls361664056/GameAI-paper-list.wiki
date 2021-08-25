@@ -44,5 +44,5 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 看完原文之后推荐看知乎大神[魏思齐写的PPO详解](https://zhuanlan.zhihu.com/p/66302483)  
   
 * 模拟学习（imitation learning）
-为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的**《模拟学习简洁教程》**，首页放有pdf，[传送门链接](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)。
+为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的《模拟学习简洁教程》，首页放有pdf，[传送门链接](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)。
 ---  
