@@ -1,6 +1,7 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki%2FGameAi-paper-list&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 # GAIblog, update constantly :)
 中文版，GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
+Ps：顺序不重要，可以从中随意浏览  
 Some Recommanded and Marked paper for GAMEAI learning  
 ### mail adress：Yexin_jinqiangyutaisui@outlook.com  
 ---  
