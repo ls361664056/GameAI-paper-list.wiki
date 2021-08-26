@@ -112,4 +112,7 @@ Some Recommanded and Marked paper for GAMEAI learning
 本文叙述了一套**游戏故事冲突制造与解决系统**，从矛盾推动游戏情节的角度来完整的定义了游戏中故事情节的发展，这对于读者理解RPG等游戏的情节发展与设计起到了一个理论性解释的帮助。文章定义了游戏中的矛盾冲突与解决方案，整体阅读非常流畅清晰，篇幅也不长。极力推荐学习RPG情节设计的朋友去阅读。  
   
 ---  
-
+**[26]Zhou Y, Li W. Discovering of Game AIs’ Characters Using a Neural Network based AI Imitator for AI Clustering[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 198-205.**  
+本文作者是北大研究生周昱杉，目前已经在游戏算法领域发表多篇高质量文章，本文提出了利用**基于神经网络（MLP、CNN）的imitator去模仿agent**并通过**设计的评估函数来**得到一个IMI值**表示该Agent是否容易模仿**，**利用IMI值对AI方法进行聚类划分**，对分类的AI方法进行性格特征的评估，提出了一种**脱离agent算法**，通过**第三者网络**来对agent分类的方法。文中目前只涉及了agent**二分类**，留给我们思考的是如何设计更高纬度的IMI值去进行更深层次的聚类划分以及imitator更好的网络结构。  
+  
+---  
