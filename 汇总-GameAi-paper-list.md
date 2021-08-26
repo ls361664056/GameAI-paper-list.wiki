@@ -116,3 +116,7 @@ Some Recommanded and Marked paper for GAMEAI learning
 本文作者是北大研究生周昱杉，目前已经在游戏算法领域发表多篇高质量文章，本文提出了利用**基于神经网络（MLP、CNN）的imitator去模仿agent**并通过**设计的评估函数来**得到一个IMI值**表示该Agent是否容易模仿**，**利用IMI值对AI方法进行聚类划分**，对分类的AI方法进行性格特征的评估，提出了一种**脱离agent算法**，通过**第三者网络**来对agent分类的方法。文中目前只涉及了agent**二分类**，留给我们思考的是如何设计更高纬度的IMI值去进行更深层次的聚类划分以及imitator更好的网络结构。  
   
 ---  
+**[27]Lee J H, Kim Y J, Cheong Y G. Predicting Quality and Popularity of a Movie From Plot Summary and Character Description Using Contextualized Word Embeddings[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 214-220.**
+文章提出了一种基于电影内容和人物概要预测电影是否流行，是否高质量的模型，并试图将模型应用在游戏场景。结果来看在游戏上的预测并不准确，可能是因为使用的全部为电影数据集导致在电影的数据上过拟合。文中使用了ELMO/BERT两个预训练过的模型来处理文本转向量信息，使用向量通过几个Dense来输出预测结果。复现论文并不困难，但是网络的结构上也许需要进一步优化，游戏描述的文本数据和流行度与质量相对电影更难获得。有游戏制作分析兴趣的朋友可以去看一下。  
+  
+---  
