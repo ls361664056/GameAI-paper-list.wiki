@@ -29,7 +29,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 </tr></table>  
 
 * Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.    
-堪称游戏AI算法的圣经《Artificial Intelligence and games》，小编对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf),中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
+堪称游戏AI算法的圣经《Artificial Intelligence and games》，本人对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf),中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
 
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
