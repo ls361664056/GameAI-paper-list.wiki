@@ -23,11 +23,10 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
   
 ---  
 ### 再是一些特别重要书本/paper/知识我放在首页  
-Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.  
-![Artificial Intelligence and games](https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg)  
-堪称游戏AI算法的圣经《Artificial Intelligence and games》，小编对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf)
-![Artificial Intelligence and games-cn](https://img9.doubanio.com/view/subject/l/public/s33725014.jpg)  
-中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
+![Artificial Intelligence and games](https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg)  ![Artificial Intelligence and games-cn](https://img9.doubanio.com/view/subject/l/public/s33725014.jpg) 
+* Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.    
+堪称游戏AI算法的圣经《Artificial Intelligence and games》，小编对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf),中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
+
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
 这篇paper是(Deep Q-learning Networdk)**DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
