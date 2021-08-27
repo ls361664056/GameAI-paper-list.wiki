@@ -23,7 +23,7 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
   
 ---  
 ### 再是一些特别重要书本/paper/知识我放在首页  
-![Artificial Intelligence and games](https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg)  ![Artificial Intelligence and games-cn|50%](https://img9.doubanio.com/view/subject/l/public/s33725014.jpg) 
+![Artificial Intelligence and games](https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg)  ![Artificial Intelligence and games-cn|185x235](https://img9.doubanio.com/view/subject/l/public/s33725014.jpg) 
 * Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.    
 堪称游戏AI算法的圣经《Artificial Intelligence and games》，小编对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf),中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
 
