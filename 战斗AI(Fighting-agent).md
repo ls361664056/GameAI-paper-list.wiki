@@ -28,3 +28,7 @@
 极力推荐去看的一篇文章，该篇文章的篇幅很短，但精简的叙述了**Alphastar**（即星际争霸Agent）的运行原理，文章从演化算法的角度出发叙述了**演化计算**在Alphastar中的应用：Lamarckian evolution极大程度提高了网络训练的异步性和分布式性能；Competitive co-evolutionary algorithms用以协同演化population；Quality Diversity的方法来提高网络的全局优化型  
   
 ---  
+**[8]Bouzy B, Rimbaud A, Ventos V. Recursive Monte Carlo Search for Bridge Card Play[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 229-236.**  
+本文叙述的**递归蒙特卡洛方法**对如今的卡牌类游戏有很大的借鉴作用，在**脱离了human-knowledge**的同时实现了**在线学习**的方法，而且**对代码的改动甚少**，虽然这种提升是**以运算时间为代价**，但其**泛化性**意义非凡，这种思想可以进一步推广到蒙特卡洛搜索树，演化算法等在线算法中，相信其时间消耗的特点可以进一步通过神经网络优化。对蒙特卡洛方法感兴趣的小伙伴们一定不能错过。  
+  
+---  
