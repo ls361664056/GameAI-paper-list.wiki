@@ -11,7 +11,6 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 ### 反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com  
   
 ---  
-
 ### **个人感觉去看游戏AIpaper之前应该具备的一些知识如下：**  
 * 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**（虽然手上有电子书，但是害怕发出来会有侵权，想要的发邮件给我吧），中文的入门推荐看去b站上看**吴恩达**的视频  
 * 深度学习模型（DeepLearning）：如果机器学习可以似懂非懂的来接触，那深度学习必要基础应该是必备的，主要是目前深度强化学习的应用，以及游戏场景生成中深度学习的应用。必要的模型**CNN、DNN、GAN**，其余的可以遇到后再返回去看模型。  
@@ -23,7 +22,12 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 ### 附一张老师ppt上的图片  ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)
   
 ---  
-### 再是一些特别重要paper或知识我放在首页  
+### 再是一些特别重要书本/paper/知识我放在首页  
+Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.  
+![Artificial Intelligence and games](https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg)  
+堪称游戏AI算法的圣经《Artificial Intelligence and games》，小编对这本书推崇至极，还是推荐读英文：[pdf传送门](http://gameaibook.org/book.pdf)
+![Artificial Intelligence and games-cn](https://bkimg.cdn.bcebos.com/pic/6159252dd42a2834349bbc4e20fddeea15ce36d31117?x-bce-process=image/resize,m_lfit,w_268,limit_1/format,f_jpg)  
+中文版名为《人工智能与游戏》，暂无pdf链接，可以去淘宝上下单购买    
 *  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 arxiv链接：https://arxiv.org/abs/1312.5602  
 这篇paper是(Deep Q-learning Networdk)**DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
