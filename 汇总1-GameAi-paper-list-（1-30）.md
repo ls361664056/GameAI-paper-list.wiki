@@ -1,5 +1,5 @@
 # GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
-## **Ps：顺序不重要，可以从中随意浏览，关键字是自己翻译的，有不准确的地方见谅 **   
+## Ps：顺序不重要，可以从中随意浏览，关键字是自己翻译的，有不准确的地方见谅    
 ### mail adress：Yexin_jinqiangyutaisui@outlook.com  
 ---  
 
@@ -84,59 +84,73 @@
   
 ---  
 **[17]Huang, Chao, Like Zhang, Yanqing Jing, and Dajun Zhou. "Efficient Imitation Learning for Game AI." In 2020 IEEE Conference on Games (CoG), pp. 128-135. IEEE, 2020.**  
+关键字：_模仿学习,轻量快速网络, 分类平衡_  
 这篇论文是腾讯团队出品的一篇精品，文章提出了一种**轻量级的基于游戏图片的网络模型**，通过**模拟优秀玩家的行为**，**结合了LSTM**达到了惊喜的效果。模型最大的好处是**不依赖于游戏环境**，可以脱离环境进行**离线学习**，避免了强化学习的大量试错环节,并节约了许多训练时间。缺点则是模仿学习很难超越玩家的分数，并且需要获取玩家的数据作为数据集。  
   
 ---  
-**[18]Renaudie, David, Robert Lizatovic, Ahmad Azadvar, Rickard Elmqvist, Klaus Hofmeister, and Björn Kristmannsson. "Categorical Clustering Applied to the Discovery of Character Builds in TCTD2: the BaT Approach." In 2020 IEEE Conference on Games (CoG), pp. 152-159. IEEE, 2020.**
+**[18]Renaudie, David, Robert Lizatovic, Ahmad Azadvar, Rickard Elmqvist, Klaus Hofmeister, and Björn Kristmannsson. "Categorical Clustering Applied to the Discovery of Character Builds in TCTD2: the BaT Approach." In 2020 IEEE Conference on Games (CoG), pp. 152-159. IEEE, 2020.**  
+关键字：_玩家建模, 行为分析, 分类聚类, 玩家行为, 性格建立_  
 本篇论文也是基于用户数据的聚类算法应用，作者先将用户数据按照关键字类型的方式做降维处理，然后应用LDA算法对收集的数据区分cluster，由此来定义玩家中目前存在的玩法有多少种，并已经成功应用在目前的一款FPS现代游戏中，如果想制作游戏玩家玩法分类算法，这篇论文的方法还是值得一试。但和许多数据分析的方法一样，该方法在实时性上还无法做到实时跟进玩家玩法的更新，是基于已收集数据制作的分类。而且由于分类的而非数值的数据过多，在数据预处理的时候需要格外小心。  
   
 ---  
-**[19]Kantharaju, Pavan, and Santiago Ontañón. "Discovering meaningful labelings for RTS game replays via replay embeddings." In 2020 IEEE Conference on Games (CoG), pp. 160-167. IEEE, 2020.**
+**[19]Kantharaju, Pavan, and Santiago Ontañón. "Discovering meaningful labelings for RTS game replays via replay embeddings." In 2020 IEEE Conference on Games (CoG), pp. 160-167. IEEE, 2020.**  
+关键字：_实时策略类游戏, Deep Learning, Unsupervised Learning_  
 改论文叙述了一种无监督学习方式自动给replay中的数据进行标注，作者提出了一种Replay Encode Module(REM)来将Replay的数据转化为n维的numerical vector,后续采用K-medoids方法对生成的feature做标签。该方法需要提供Gamestate的representation与动作的字符串，字符串通过Word2Vec与BiLSTM生成全序列动作的数字representation，与gamestate串联后进过2个BiLSTM与FN生成与输入维度匹配的numerical vector。但该方法的缺点在于目前大多数的3D游戏很难提供准确的GameState，学习的输入并非来自录像，而是游戏日志，需要提供具体的动作，而且自动生成的标签也需要研究者去解读其意义。  
   
 ---  
 **[20]Schulman J, Wolski F, Dhariwal P, et al. Proximal policy optimization algorithms[J]. arXiv preprint arXiv:1707.06347, 2017.**  
-也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
+关键字：_PPO2,强化学习_  
+也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法,本文是PPO2。  
 看完原文之后推荐看知乎大神写的解释https://zhuanlan.zhihu.com/p/66302483  
   
 ---  
 **[21]Von Moll A, Androulakakis P, Fuchs Z, et al. Evolutionary Design of Cooperative Predation Strategies[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 176-183.**  
+关键字：_演化算法，追捕场景_  
 本篇论文提出了在群体追捕场景中一种基于**演化算法**的轻量的agent动作设计方法，相对而言该篇论文里的群体追捕情况的应用场景比较理想，即使是在游戏条件中，实验的场景依然忽略了障碍物和3d的高度。**不太推荐没有多对多追捕场景实际需求的朋友去阅读**，该篇文章中引入了追捕者和猎物两种群体，其对猎物的动作设计采用了**鸟群算法**，重点的突破在于对追捕者的设计上采用**去中心化**的设计，即个体的动作是独立的，不依赖于另一个追捕者的输出，这可以提升特定场景下追捕者协同玩家的效率。同时作者对EA的使用方法也很有意思，**抽离了时间对游戏状态的影响**，采用固定多样本初始化非仿真模拟的情况去输出fitness值，这点理论上可以进一步改进，但因为演化的是固定的策略而非固定动作，最后的泛化结果竟然还不错。总体上而言，该篇论文的针对场景比较narrow，有需要的朋友还是值得借鉴。  
   
 ---  
 **[22]García-Sánchez P, Tonda A, Fernández-Leiva A J, et al. Optimizing hearthstone agents using an evolutionary algorithm[J]. Knowledge-Based Systems, 2020, 188: 105032.**  
+关键字：_炉石传说，演化算法，多目标优化, 游戏平衡化_  
 该篇论文提出了一种**共同演化算法**，针对炉石传说的游戏场景，为动作选择制定了一种根据feature选择动作的贪婪算法，feature空间的维度为21，其权重决定了输出的动作，本文的演化算法目标为最优或近似最优的权重向量。文章算法的代码已开源[此处为作者代码库](https://github.com/fergunet/SabberStone/blob/master/core-extensions/SabberStoneCoreAi/src/Agent/EVA.cs),文章中的实验结果分析方法与设计思路值得学习，也**为演化算法在卡牌类游戏中的应用提供了一个非常了不起的例子**。  
   
 ---  
 **[23]Arulkumaran K, Cully A, Togelius J. Alphastar: An evolutionary computation perspective[C]//Proceedings of the genetic and evolutionary computation conference companion. 2019: 314-315.**  
+关键字：_AlphaStar，演化算法，共同演化, 星际争霸_  
 极力推荐去看的一篇文章，该篇文章的篇幅很短，但精简的叙述了**Alphastar**（即星际争霸Agent）的运行原理，文章从演化算法的角度出发叙述了**演化计算**在Alphastar中的应用：Lamarckian evolution极大程度提高了网络训练的异步性和分布式性能；Competitive co-evolutionary algorithms用以协同演化population；Quality Diversity的方法来提高网络的全局优化型  
   
 ---  
 **[24]Yan S, Yingfeng C, Yujing H, et al. Exploring Unknown States with Action Balance[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 184-191.**  
+关键字：_深度强化学习; 探索; 动作平衡, UCB_  
 一篇出自网易伏羲lab的高质量文章，本文强调了**探索**问题，在RND（**Random-network-distillation**用于解决游戏状态探索问题的神经网络算法）基础上提出了**动作探索奖励**，很好的平衡了开发与探索，并且实验的结果显示了其优越性，文章通俗易懂，如果即使不了解RND也可以在本文中得到一个清晰的解释，同时对**动作如何编码和输入神经网络**本文也提出了一种易懂的编码方式，可以进一步拓展到连续性动作编码中。  
   
 ---  
 **[25]Y. Song, H. Kim, T. Yoo, B. -c. Bae and Y. -G. Cheong, "An Intelligent Storytelling System for Narrative Conflict Generation and Resolution," 2020 IEEE Conference on Games (CoG), 2020, pp. 192-197, doi: 10.1109/CoG47356.2020.9231592.**  
+关键字：_故事生成, 矛盾, 计划, 因果威胁_  
 本文叙述了一套**游戏故事冲突制造与解决系统**，从矛盾推动游戏情节的角度来完整的定义了游戏中故事情节的发展，这对于读者理解RPG等游戏的情节发展与设计起到了一个理论性解释的帮助。文章定义了游戏中的矛盾冲突与解决方案，整体阅读非常流畅清晰，篇幅也不长。极力推荐学习RPG情节设计的朋友去阅读。  
   
 ---  
 **[26]Zhou Y, Li W. Discovering of Game AIs’ Characters Using a Neural Network based AI Imitator for AI Clustering[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 198-205.**  
-本文作者是北大研究生周昱杉，目前已经在游戏算法领域发表多篇高质量文章，本文提出了利用**基于神经网络（MLP、CNN）的imitator去模仿agent**并通过**设计的评估函数来**得到一个IMI值**表示该Agent是否容易模仿**，**利用IMI值对AI方法进行聚类划分**，对分类的AI方法进行性格特征的评估，提出了一种**脱离agent算法**，通过**第三者网络**来对agent分类的方法。文中目前只涉及了agent**二分类**，留给我们思考的是如何设计更高纬度的IMI值去进行更深层次的聚类划分以及imitator更好的网络结构。  
+关键字：_游戏AI, 解释性AI, 性格, 风格学习, 神经网络_  
+本文作者是北大AI实验室的周昱杉，目前已经在游戏算法领域发表多篇高质量文章，本文提出了利用**基于神经网络（MLP、CNN）的imitator去模仿agent**并通过**设计的评估函数来**得到一个IMI值**表示该Agent是否容易模仿**，**利用IMI值对AI方法进行聚类划分**，对分类的AI方法进行性格特征的评估，提出了一种**脱离agent算法**，通过**第三者网络**来对agent分类的方法。文中目前只涉及了agent**二分类**，留给我们思考的是如何设计更高纬度的IMI值去进行更深层次的聚类划分以及imitator更好的网络结构。  
   
 ---  
-**[27]Lee J H, Kim Y J, Cheong Y G. Predicting Quality and Popularity of a Movie From Plot Summary and Character Description Using Contextualized Word Embeddings[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 214-220.**
+**[27]Lee J H, Kim Y J, Cheong Y G. Predicting Quality and Popularity of a Movie From Plot Summary and Character Description Using Contextualized Word Embeddings[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 214-220.**  
+关键字：_上下文关联embedding, deep learning, 电影好坏预测, NLP_  
 文章提出了一种基于电影内容和人物概要预测电影是否流行，是否高质量的模型，并试图将模型应用在游戏场景。结果来看在游戏上的预测并不准确，可能是因为使用的全部为电影数据集导致在电影的数据上过拟合。文中使用了ELMO/BERT两个预训练过的模型来处理文本转向量信息，使用向量通过几个Dense来输出预测结果。复现论文并不困难，但是网络的结构上也许需要进一步优化，游戏描述的文本数据和流行度与质量相对电影更难获得。有游戏制作分析兴趣的朋友可以去看一下。  
   
 ---  
 **[28]Bouzy B, Rimbaud A, Ventos V. Recursive Monte Carlo Search for Bridge Card Play[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 229-236.**  
+关键字：_蒙特卡洛搜索, 非完整信息, 桥牌, 卡牌类游戏._  
 本文叙述的**递归蒙特卡洛方法**对如今的卡牌类游戏有很大的借鉴作用，在**脱离了human-knowledge**的同时实现了**在线学习**的方法，而且**对代码的改动甚少**，虽然这种提升是**以运算时间为代价**，但其**泛化性**意义非凡，这种思想可以进一步推广到蒙特卡洛搜索树，演化算法等在线算法中，相信其时间消耗的特点可以进一步通过神经网络优化。对蒙特卡洛方法感兴趣的小伙伴们一定不能错过。  
   
 ---  
 **[29]Soemers D J N J, Piette E, Stephenson M, et al. Manipulating the Distributions of Experience used for Self-Play Learning in Expert Iteration[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 245-252.**  
+关键字：_强化学习, 自我学习_  
 文章提出了一种**基于MCTS**的**自我学习**改进，在**ExpertIteration（ExIt）专家迭代**的基础上提出了三种改进措施，使得agent在**迭代早期**对比ExIt有巨大提升，这种提升在后期有所减弱，但高于平均水平。这三种改进方式的篇幅不长，作者花了很大文墨在**ExIt、IS（Importance Sampling）、WIS（Weighted Importance Sampling）**上，在此基础上理解文章的内容并不困难，文章的**研究方向高度贴合目前off-policy强化学习的研究方向**，而且文章中提出的**实验方法值得借鉴**。  
   
 ---  
 **[30]Cook M. Procedural Generation and Information Games[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 253-260.**    
+关键字：_过程生成, information games_  
 本文叙述了**环境解密类游戏内容生成**的系统设计方法，文章明确定义了Information Game，提出了两个基于其设计思想设计的游戏，并分别对这两个游戏的生成方法和玩家反馈做了剖析，总体而言没有过多涉及具体算法，但保证了设计思维的顺畅性。除开设计的游戏之外，文章也对PCG的应用也做出了相应的例举。可以期待信息游戏未来的进一步发展  
   
 ---  
