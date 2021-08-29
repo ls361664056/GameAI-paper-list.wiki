@@ -1,77 +1,85 @@
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki%2FGameAi-paper-list&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
-# GAIblog, update constantly :)
-中文版，GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
-**Ps：顺序不重要，可以从中随意浏览 ** 
-Some Recommanded and Marked paper for GAMEAI learning  
+# GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
+## **Ps：顺序不重要，可以从中随意浏览，关键字是自己翻译的，有不准确的地方见谅 **   
 ### mail adress：Yexin_jinqiangyutaisui@outlook.com  
 ---  
 
 #### **[1]Rasmussen, Carl Edward, and Malte Kuss. "Gaussian Processes in Reinforcement Learning." In NIPS, vol. 4, p. 1. 2003.**  
+关键字：_高斯过程，强化学习_  
 这篇论文主要提及了**高斯过程在强化学习中的实现**，并没有涉及深度神经网络，**需要比较良好的概率论和线性代数基础**才能读懂。文中提到的**使用高斯过程去拟合状态价值函数**的方法还是很值得一看的，同时也对经典的**山路车问题**做了比较详细的描述   
   
 ---
 #### **[2]Goumiri, Imene R., Benjamin W. Priest, and Michael D. Schneider. "Reinforcement Learning via Gaussian Processes with Neural Network Dual Kernels." In 2020 IEEE Conference on Games (CoG), pp. 1-8. IEEE, 2020.**    
-
+关键字：_高斯过程，强化学习，深度神经网络_  
 这篇paper可以看成是上一篇paper的延伸版，在利用高斯过程在预采样的状态值初始化动态系统变量与价值函数时采取了更高的维度和较少的点。也对不同的核函数**CK，NTK**进行了分析，不过对核函数的应用这一块并没很看懂，第二部分的概率论也一度让我很崩溃，但是到了第三部分开始会更加流畅。最重要的思想个人感觉还是**利用高斯过程生成的状态会比0或完全随机来的更有效率**    
    
 ---
 #### **[3]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Enhancing the monte carlo tree search algorithm for video game testing." In 2020 IEEE Conference on Games (CoG), pp. 25-32. IEEE, 2020.**  
-
+关键字：_游戏测试，蒙特卡洛树搜索_  
 通篇论文读下来绝对是酣畅淋漓，里面提及了多种**MCTS**的加强方法，并且新颖的将该方法用于**bug检测**上，该份应用具有更多的商业价值，但测试平台是GVGAI，因此如何推广利用AI进行bug检测到现代游戏中值得进一步的探索和开发。  
   
 ---
 #### **[4]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Automated video game testing using synthetic and human-like agents." IEEE Transactions on Games (2019).**  
-  
+关键字：_自动游戏测试，蒙特卡洛树搜索，强化学习，逆强化学习_  
 因为在读上一篇文章时，里面的一些算法没有十分详尽的描写，我去读了一趟原作者在2019年发表的原始方法。因为内容十分详实，我花了三天才陆陆续续读完这一篇paper。对于想了解如何**利用AI进行游戏测试，寻找bug**的朋友们，这篇paper绝对是**不可错过的精品**。文章定义了**humanlike**和**Synthetic**目标和agent，定义了需要**输入的特征向量**，该文章实现了2D情况下的bug调试，文章的末尾也提及了后续的研究也将涉及到3D游戏的普及。  
   
 ---
 #### **[5]Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. "Attention is all you need." In Advances in neural information processing systems, pp. 5998-6008. 2017.**  
-  
-这篇paper即大名鼎鼎的Attention奠基之作，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的（虽然我之前也没看过）。看得时候可以跳着看，重点看二三四章，相关结论和实验因为涉及NLP（知识盲区），我在看paper的时候没怎么关注。  
+关键字：_transformer,attention_  
+这篇paper即大名鼎鼎的Transformer奠基之作，attention在CV，语音，NLP等各个DL领域已经广泛应用而且是目前的主流趋势，在游戏AI领域，attention最近也涌现出了各式各样的模型应用。虽然这一篇没有讲游戏应用，但是对AI学习者来讲看一下绝对是有必要的（虽然我之前也没看过）。看得时候可以跳着看，重点看二三四章。  
   
 ---  
 #### **[6]Torrado, Ruben Rodriguez, Ahmed Khalifa, Michael Cerny Green, Niels Justesen, Sebastian Risi, and Julian Togelius. "Bootstrapping conditional gans for video game level generation." In 2020 IEEE Conference on Games (CoG), pp. 41-48. IEEE, 2020.**  
-  
+关键字：_GAN, Conditional Embedding, Self-Attention, 自拓展, GVG Framework,PCG_  
 该篇paper采用了**conditional embedding self-attention GAN**来**生成新的地图**，paper里比较简单的使用了2D的GVGAI框架，但是对于GAN结构的改进和实验结果都令人眼前一亮，**attention机制的加入使得GAN的输出变得相对稳定，里面提到的条件嵌入模型使输出地图的可玩几率得到提升，同时将可玩与冗余度低的输出作为数据添加到训练集中一定程度上缓解了游戏数据集不足的问题**，同时从实验例子上可以学习**游戏数据的representation**。**K-means**也在paper中扮演对输出**地图分级**的角色。另外，对于如何**检测该地图是否可玩**，作者也在例子中粗略提出了自己的算法。但如何应用该算法到如今越发复杂的游戏中仍然值得讨论，例如如何使得一个复杂的3D游戏拥有一种简单的representation值得学者们和开发者更进一步的研究。  
 
 ---  
 #### **[7]Green, Michael Cerny, Luvneesh Mugrai, Ahmed Khalifa, and Julian Togelius. "Mario level generation from mechanics using scene stitching." In 2020 IEEE Conference on Games (CoG), pp. 49-56. IEEE, 2020.**  
+关键字： _超级马里奥, 演化算法, 设计模式, PCG_  
 这篇paper研究了**使用遗传算法实现马里奥地图的生成**，100多个预先定义的**场景片段语料库data被相应的运动轨迹（游戏机制）去represent**，作为遗传算法的基因片段去生成新的地图，并**定义了基因变异方法与评估函数**，但是个人认为这种方法生成的地图多样性将过于依赖初始的场景语料库。当然好处也显而易见，这种生成途径与GAN相比稳定性有很强的保障。  
   
 ---  
 #### **[8]Ye, Chang, Ahmed Khalifa, Philip Bontrager, and Julian Togelius. "Rotation, translation, and cropping for zero-shot generalization." In 2020 IEEE Conference on Games (CoG), pp. 57-64. IEEE, 2020.**  
+关键字： _泛化, 强化学习, representation, A2C, 零样本泛化, gvgai_  
 这是一篇有关**深度强化学习机制改进**的paper，近年来的研究表明，对于深度强化学习网络而言，**第一人称视角的游戏比第三人称静态视角的游戏更容易学习到动作对环境的影响**，从这个观点出发，作者对输入给神经网络的**游戏图片进行了数据加强**，将静态的第三人称游戏图片转化为了**以agent为中心的图片**，方便网络更好的学习，并统计了相关的结果，这篇论文通俗易懂，而且观点相当新颖，值得研究者们进一步对深度强化学习的数据加强做更长远的研究。 
   
 ---  
-#### **[9]Xu, Yunqiu, Ling Chen, Meng Fang, Yang Wang, and Chengqi Zhang. "Deep Reinforcement Learning with Transformers for Text Adventure Games." In 2020 IEEE Conference on Games (CoG), pp. 65-72. IEEE, 2020.**
-读了这一篇paper后才惊讶的发现**NLP**也可以应用在游戏领域。作者提出了深度强化学习在**文字游戏或是互动小说游戏领域**的应用，在Q-learning网络前对收到的文字数据使用了**Transformer**模型来输出动作至Q-learning，并对该transformer提出了自己的改动，分别是对LTSM单元中**subnetwork的先后顺序调整排序**，多个网络块之间**参数共享**，利用**门结构**对各个网络块的输出进行调整。这篇文章给释放了一个很强力的信号就是，纯粹文字搭建起来的游戏,神经网络也能很好的理解并完成游戏的任务。
+#### **[9]Xu, Yunqiu, Ling Chen, Meng Fang, Yang Wang, and Chengqi Zhang. "Deep Reinforcement Learning with Transformers for Text Adventure Games." In 2020 IEEE Conference on Games (CoG), pp. 65-72. IEEE, 2020.**  
+关键字：_文字游戏, 强化学习, NLP_  
+本文作者提出了深度强化学习在**文字游戏或是互动小说游戏领域**的应用，在Q-learning网络前对收到的文字数据使用了**Transformer**模型来输出动作至Q-learning，并对该transformer提出了自己的改动，分别是对LTSM单元中**subnetwork的先后顺序调整排序**，多个网络块之间**参数共享**，利用**门结构**对各个网络块的输出进行调整。这篇文章给释放了一个很强力的信号就是，纯粹文字搭建起来的游戏,神经网络也能很好的理解并完成游戏的任务。
   
 ---  
 #### **[10]Bamford, Chris, and Simon M. Lucas. "Neural Game Engine: Accurate learning of generalizable forward models from pixels." In 2020 IEEE Conference on Games (CoG), pp. 81-88. IEEE, 2020.**  
-这篇是出自在下学校的paper，有关于**forward model(FM)**的一种方法，forward model是游戏AI中一种重要的模型，对其输入目前的**游戏状态representation**以及即将**执行的动作**，它将**返回预估的下一个游戏状态**，这种游戏状态仿真是几乎是所有agent必备的。这篇paper提出了一种**基于pixels的FM**，即输入游戏的图像与动作，输出下一阶段的图像，不过本文的局限性在于，**这种方法模拟的FM只适用于2D的网格类游戏**。通过**结合深度强化学习以及神经GPU**的方法，该FM模型在通用性与准确性上得到了很好的效果。对于已经了解FM并想进一步探索FM的朋友，这篇paper不失为一篇好文章~  
+关键字：_Forword Model,深度强化学习_  
+这篇是出自QMUL的paper，有关于**forward model(FM)**的一种方法，forward model是游戏AI中一种重要的模型，对其输入目前的**游戏状态representation**以及即将**执行的动作**，它将**返回预估的下一个游戏状态**，这种游戏状态仿真是几乎是所有agent必备的。这篇paper提出了一种**基于pixels的FM**，即输入游戏的图像与动作，输出下一阶段的图像，不过本文的局限性在于，**这种方法模拟的FM只适用于2D的网格类游戏**。通过**结合深度强化学习以及神经GPU**的方法，该FM模型在通用性与准确性上得到了很好的效果。对于已经了解FM并想进一步探索FM的朋友，这篇paper不失为一篇好文章~  
   
 ---  
 #### **[11]Greenwood, Garrison W., and Daniel Ashlock. "Monte Carlo Tree Search Strategies in 2-Player Iterated Prisoner Dilemma Games." In 2020 IEEE Conference on Games (CoG), pp. 89-95. IEEE, 2020.**  
+关键字：_囚徒困境,MCTS,博弈论_  
 不得不说游戏AI的领域可以遇见许多有趣的问题，该篇论文讨论了利用**MCTS**去解决**囚徒困境**的方法，由于囚徒困境实际反映了许多现实中的决策问题，在**博弈论**上也是极为经典的问题，该篇研究实际对AI决策有较大的参考价值。对于学习者而言，这篇文章也可以揭示MCTS决策方向的应用，其算法也较易实现，可以作为实践例子。  
   
 ---  
 #### **[12]Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
+关键字：_DQN_  
 这篇paper是(Deep Q-learning Networdk)DQN的发表paper，本来应该是作为基础篇的paper去看的，先列在汇总里，这是任何一个强化学习学习者必读的paper~  
   
 ---  
 #### **[13]Shoham, Yaron, and Jonathan Schaeffer. "The FESS algorithm: A feature based approach to single-agent search." In 2020 IEEE Conference on Games (CoG), pp. 96-103. IEEE, 2020.**  
+关键字：_启发式搜索, 单智能体, 路径规划, 推箱子_  
 这篇paper提出了一种**全新的路径规划类算法**FESS，质量极高，在相关的实验测试中**击败了深度学习以及A*-based方法**，十分值得一看，该算法引入了了mulitple heuristic functions和adviosr，利用feature space**将最佳优先搜索和深度优先搜索有效的结合**，在树搜索时极大地提高了选择的质量。并且该方法**确保了收敛性**，即在正确的heuristic和advisor指导下一定能找到解决方案。  
   
 ---  
 #### **[14]Zhao Shiwei, Runze Wu, Jianrong Tao, Manhu Qu, Hao Li, and Changjie Fan. "Multi-source Data Multi-task Learning for Profiling Players in Online Games." In 2020 IEEE Conference on Games (CoG), pp. 104-111. IEEE, 2020.**  
+关键字：_用户画像, 多数据来源, 多任务学习, 网络游戏_  
 这是网易伏羲发布的一篇游戏用户数据分析方法，Multi-source data multi-task(MSDMT),该方法将多种不同属性和来源的数据通过LTSM,CNN,GCN,Attention等网络结构实现了统一训练。并采用了multiple task的方法，同时使用了多个loss函数并共同回传梯度。因为网易的实验范围集中在网易出版的游戏中，具有现代化游戏的属性，因此该方法的实验结果具有较大的代表意义，结果的成功也突出了MSDMT的鲁棒性。  
   
 ---    
 **[15]Tao, Jianrong, Yu Xiong, Shiwei Zhao, Yuhong Xu, Jianshi Lin, Runze Wu, and Changjie Fan. "XAI-Driven Explainable Multi-view Game Cheating Detection." In 2020 IEEE Conference on Games (CoG), pp. 144-151. IEEE, 2020.**  
+关键字：_解释性AI, 作弊检测, 网络游戏, 工业应用_  
 又是陶建荣老师的一篇paper，只能说不愧是网易，果然玩家的数据已经被上上下下分析透了，这篇paper介绍了网易目前研发出的**EMGCD**(**Explainable Multi-view Game Cheating Detection**)框架，集中收集了大量的不同结构的玩家数据，通过**判定模型与解释模型的结合**，分析玩家是否作弊，并给出理由，这个框架结合了大量的网络（金钱的力量……），从**个体到玩家整体以及自身框架系统优化这三个层面**对玩家的作弊行为做出了判断与归纳。因为这个框架过于复杂，这篇paper从架构的角度出发解释了其模型的原理（背后都是经费在燃烧）。
   
 ---  
 **[16]Loria, Enrica, Johanna Pirker, Anders Drachen, and Annapaola Marconi. "Do Influencers Influence?–Analyzing Players’ Activity in an Online Multiplayer Game." In 2020 IEEE Conference on Games (CoG), pp. 120-127. IEEE, 2020.**  
+关键字：_社交网络分析, 影响者, 用户行为, 游戏分析学, 游戏用户调查_  
 这又是一篇分析用户行为的paper，文章定义了游戏中的社交网络，并定义了这个网络中的**中心玩家**和**具有影响力的玩家**，通过多种中心化测量的措施形成玩家的概率分布来定义中心玩家，而影响力玩家在之前的论文中多数将其定义为中心玩家，但是该篇文章从另一个角度出发证明影响力玩家并不一定是中心玩家，并提出了相应的定义算法，**该算法目前在github中开源**。这对于PVP游戏的优化至关重要，**根据这种算法可以改良匹配的机制和活动来预防玩家弃游退坑**。  
   
 ---  
