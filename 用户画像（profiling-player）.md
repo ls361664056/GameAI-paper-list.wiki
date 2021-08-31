@@ -24,4 +24,8 @@
 **[6]Lee J H, Kim Y J, Cheong Y G. Predicting Quality and Popularity of a Movie From Plot Summary and Character Description Using Contextualized Word Embeddings[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 214-220.**
 文章提出了一种基于电影内容和人物概要预测电影是否流行，是否高质量的模型，并试图将模型应用在游戏场景。结果来看在游戏上的预测并不准确，可能是因为使用的全部为电影数据集导致在电影的数据上过拟合。文中使用了ELMO/BERT两个预训练过的模型来处理文本转向量信息，使用向量通过几个Dense来输出预测结果。复现论文并不困难，但是网络的结构上也许需要进一步优化，游戏描述的文本数据和流行度与质量相对电影更难获得。有游戏制作分析兴趣的朋友可以去看一下。  
   
----  
+---    
+**[7]Mathonat R, Boulicaut J F, Kaytoue M. A behavioral pattern mining approach to model player skills in rocket league[C]//2020 IEEE conference on games (CoG). IEEE, 2020: 267-274.**  
+关键字：_火箭传说, 电竞, 玩家分析与模型化, 模式发掘, 监督学习_  
+文章提出了一种**玩家匹配系统**，并在火箭传说中实现了该算法。在众多电子竞技游戏因为受到匹配机制饱受差评的市场氛围下，文章的算法可以是非常有价值了。文中将基于时间序列的玩家胜负率匹配机制加入了玩家在**游戏内技能掌握与释放情况**的因子。文章给出了**技能组合释放的数据处理，加强，标签与模式编码方法**，其中模式挖掘的代码已经开源可以得到---[传送门](https://github.com/Romathonat/RocketLeagueSkillsDetection)。并采用了多种直观的实验测试方法，实验方法值得借鉴与参考。  
+  
