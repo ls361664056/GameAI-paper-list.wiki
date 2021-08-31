@@ -18,11 +18,11 @@
   
 ---  
 **[5]Kantharaju, Pavan, and Santiago Ontañón. "Discovering meaningful labelings for RTS game replays via replay embeddings." In 2020 IEEE Conference on Games (CoG), pp. 160-167. IEEE, 2020.**  
-该论文叙述了一种无监督学习方式自动给replay中的数据进行标注，作者提出了一种Replay Encode Module(REM)来将Replay的数据转化为n维的numerical vector,后续采用K-medoids方法对生成的feature做标签。该方法需要提供Gamestate的representation与动作的字符串，字符串通过Word2Vec与BiLSTM生成全序列动作的数字representation，与gamestate串联后进过2个BiLSTM与FN生成与输入维度匹配的numerical vector。但该方法的缺点在于目前大多数的3D游戏很难提供准确的GameState，学习的输入并非来自录像，而是游戏日志，需要提供具体的动作，而且自动生成的标签也需要研究者去解读其意义。  
+该论文叙述了一种**无监督学习**方式**自动给replay中的数据进行标注**，作者提出了一种Replay Encode Module(REM)来将Replay的数据转化为n维的numerical vector,后续采用K-medoids方法对生成的feature做标签。该方法需要提供Gamestate的representation与动作的字符串，字符串通过Word2Vec与BiLSTM生成全序列动作的数字representation，与gamestate串联后进过2个BiLSTM与FN生成与输入维度匹配的numerical vector。但该方法的缺点在于目前大多数的3D游戏很难提供准确的GameState，学习的输入并非来自录像，而是游戏日志，需要提供具体的动作，而且自动生成的标签也需要研究者去解读其意义。  
   
 ---  
 **[6]Lee J H, Kim Y J, Cheong Y G. Predicting Quality and Popularity of a Movie From Plot Summary and Character Description Using Contextualized Word Embeddings[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 214-220.**
-文章提出了一种基于电影内容和人物概要预测电影是否流行，是否高质量的模型，并试图将模型应用在游戏场景。结果来看在游戏上的预测并不准确，可能是因为使用的全部为电影数据集导致在电影的数据上过拟合。文中使用了ELMO/BERT两个预训练过的模型来处理文本转向量信息，使用向量通过几个Dense来输出预测结果。复现论文并不困难，但是网络的结构上也许需要进一步优化，游戏描述的文本数据和流行度与质量相对电影更难获得。有游戏制作分析兴趣的朋友可以去看一下。  
+文章提出了一种基于电影内容和人物概要预测电影**是否流行**，是否高质量的模型，并试图将模型应用在游戏场景。结果来看在游戏上的预测并不准确，可能是因为使用的全部为电影数据集导致在电影的数据上过拟合。文中使用了ELMO/BERT两个预训练过的模型来处理文本转向量信息，使用向量通过几个Dense来输出预测结果。复现论文并不困难，但是网络的结构上也许需要进一步优化，游戏描述的文本数据和流行度与质量相对电影更难获得。有游戏制作分析兴趣的朋友可以去看一下。  
   
 ---    
 **[7]Mathonat R, Boulicaut J F, Kaytoue M. A behavioral pattern mining approach to model player skills in rocket league[C]//2020 IEEE conference on games (CoG). IEEE, 2020: 267-274.**  
