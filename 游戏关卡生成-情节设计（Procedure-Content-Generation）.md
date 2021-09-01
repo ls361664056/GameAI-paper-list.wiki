@@ -14,3 +14,10 @@
 **[4]Cook M. Procedural Generation and Information Games[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 253-260.**    
 本文叙述了**环境解密类游戏内容生成**的系统设计方法，文章明确定义了Information Game，提出了两个基于其设计思想设计的游戏，并分别对这两个游戏的生成方法和玩家反馈做了剖析，总体而言没有过多涉及具体算法，但保证了设计思维的顺畅性。除开设计的游戏之外，文章也对PCG的应用也做出了相应的例举。可以期待信息游戏未来的进一步发展  
   
+---  
+**[5]Hernandez D, Gbadamosi C T T, Goodman J, et al. Metagame Autobalancing for Competitive Multiplayer Games[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 275-282.**  
+关键字：_游戏更新，自动化平衡，AI测试，多人游戏_  
+本文提出了一种基于希望设计的**抽象目标**（例如胜率，策略）来**自动更新符合预期目标的游戏参数系统**，文章采用了大量利用AI进行游戏比赛的方法来测试参数并以此来逼近更新目标，这应该是目前第一个提出游戏自动化平衡的文章，文中定义的系统虽然有**测试环境简单，时间消耗过大，黑盒子过程的特点**，但作为游戏自动化平衡更新测试的雏形，相信工业界和学术界都会在此基础上涌出更优秀的作品。  
+  
+---  
+  
