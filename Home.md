@@ -8,6 +8,10 @@ Welcome to the GameAI-paper-list wiki! Please look at the right list, this is th
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
 > 由于游戏的算法永远不会被单单的几种算法所束缚   
+
+### 引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话  
+> 自AI的想法诞生以来，游戏一直未AI的研究过程提供助力。游戏不仅提出有趣且复杂的问题来供AI解决————例如去精通一个游戏；它们也为（人类，甚至机器）用户能够体验到的创意以及表达提供了一个画布。因此可以说，游戏是罕见的，是科学（解决问题）与艺术相碰撞并相互作用的领域，而这些因素也让游戏对于AI的研究来说成为一个独特并且优秀的环境。然而不仅是AI在游戏中提升，游戏也在AI研究中得到了发展。  
+
 ### 反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com  
   
 ---  
