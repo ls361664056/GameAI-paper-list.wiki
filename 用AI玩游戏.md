@@ -1,19 +1,19 @@
 # 战斗AI以及基础算法  
 > 这一类AI的实现是目前最广泛受人们认知的AI应用，战斗AI本质上是路径规划类，即产生执行的动作序列的AI系统，其中有些算法类的改动被我归结在这一类AI中，即其改动具有更大的泛化性。  
   
-#### **[1]Ye, Chang, Ahmed Khalifa, Philip Bontrager, and Julian Togelius. "Rotation, translation, and cropping for zero-shot generalization." In 2020 IEEE Conference on Games (CoG), pp. 57-64. IEEE, 2020.**  
+**[1]Ye, Chang, Ahmed Khalifa, Philip Bontrager, and Julian Togelius. "Rotation, translation, and cropping for zero-shot generalization." In 2020 IEEE Conference on Games (CoG), pp. 57-64. IEEE, 2020.**  
 这是一篇有关**深度强化学习机制改进**的paper，近年来的研究表明，对于深度强化学习网络而言，**第一人称视角的游戏比第三人称静态视角的游戏更容易学习到动作对环境的影响**，从这个观点出发，作者对输入给神经网络的**游戏图片进行了数据加强**，将静态的第三人称游戏图片转化为了**以agent为中心的图片**，方便网络更好的学习，并统计了相关的结果，这篇论文通俗易懂，而且观点相当新颖，值得研究者们进一步对深度强化学习的数据加强做更长远的研究。 
 
 ---  
-#### **[2]Xu, Yunqiu, Ling Chen, Meng Fang, Yang Wang, and Chengqi Zhang. "Deep Reinforcement Learning with Transformers for Text Adventure Games." In 2020 IEEE Conference on Games (CoG), pp. 65-72. IEEE, 2020.**
+**[2]Xu, Yunqiu, Ling Chen, Meng Fang, Yang Wang, and Chengqi Zhang. "Deep Reinforcement Learning with Transformers for Text Adventure Games." In 2020 IEEE Conference on Games (CoG), pp. 65-72. IEEE, 2020.**
 读了这一篇paper后才惊讶的发现**NLP**也可以应用在游戏领域。作者提出了深度强化学习在**文字游戏或是互动小说游戏领域**的应用，在Q-learning网络前对收到的文字数据使用了**Transformer**模型来输出动作至Q-learning，并对该transformer提出了自己的改动，分别是对LTSM单元中**subnetwork的先后顺序调整排序**，多个网络块之间**参数共享**，利用**门结构**对各个网络块的输出进行调整。这篇文章给释放了一个很强力的信号就是，纯粹文字搭建起来的游戏,神经网络也能很好的理解并完成游戏的任务。  
   
 ---  
-#### **[3]Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
+**[3]Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**  
 **DQN**的全文，**可以作为深度强化学习的入门paper**，当然前提是需要掌握Q-learning，这篇文章可谓是详尽描写了DQN的网络结构与数据输入，后来的深度强化学习方法或多或少有DQN的影子。  
   
 ---  
-#### **[4]Shoham, Yaron, and Jonathan Schaeffer. "The FESS algorithm: A feature based approach to single-agent search." In 2020 IEEE Conference on Games (CoG), pp. 96-103. IEEE, 2020.**  
+**[4]Shoham, Yaron, and Jonathan Schaeffer. "The FESS algorithm: A feature based approach to single-agent search." In 2020 IEEE Conference on Games (CoG), pp. 96-103. IEEE, 2020.**  
 这篇paper提出了一种**全新的路径规划类算法**FESS，质量极高，在相关的实验测试中**击败了深度学习以及A*-based方法**，十分值得一看，该算法引入了了mulitple heuristic functions和adviosr，利用feature space**将最佳优先搜索和深度优先搜索有效的结合**，在树搜索时极大地提高了选择的质量。并且该方法**确保了收敛性**，即在正确的heuristic和advisor指导下一定能找到解决方案。  
   
 ---  
@@ -37,12 +37,12 @@
 文章提出了一种**基于MCTS**的**自我学习**改进，在**ExpertIteration（ExIt）专家迭代**的基础上提出了三种改进措施，使得agent在**迭代早期**对比ExIt有巨大提升，这种提升在后期有所减弱，但高于平均水平。这三种改进方式的篇幅不长，作者花了很大文墨在**ExIt、IS（Importance Sampling）、WIS（Weighted Importance Sampling）**上，在此基础上理解文章的内容并不困难，文章的**研究方向高度贴合目前off-policy强化学习的研究方向**，而且文章中提出的**实验方法值得借鉴**。  
   
 ---    
-#### **[10]Rasmussen, Carl Edward, and Malte Kuss. "Gaussian Processes in Reinforcement Learning." In NIPS, vol. 4, p. 1. 2003.**  
+**[10]Rasmussen, Carl Edward, and Malte Kuss. "Gaussian Processes in Reinforcement Learning." In NIPS, vol. 4, p. 1. 2003.**  
 
 这篇论文主要提及了**高斯过程在强化学习中的实现**，并没有涉及深度神经网络，**需要比较良好的概率论和线性代数基础**才能读懂。文中提到的**使用高斯过程去拟合状态价值函数**的方法还是很值得一看的，同时也对经典的**山路车问题**做了比较详细的描述   
   
 ---
-#### **[11]Goumiri, Imene R., Benjamin W. Priest, and Michael D. Schneider. "Reinforcement Learning via Gaussian Processes with Neural Network Dual Kernels." In 2020 IEEE Conference on Games (CoG), pp. 1-8. IEEE, 2020.**    
+**[11]Goumiri, Imene R., Benjamin W. Priest, and Michael D. Schneider. "Reinforcement Learning via Gaussian Processes with Neural Network Dual Kernels." In 2020 IEEE Conference on Games (CoG), pp. 1-8. IEEE, 2020.**    
 
 这篇paper可以看成是上一篇paper的延伸版，在利用高斯过程在预采样的状态值初始化动态系统变量与价值函数时采取了更高的维度和较少的点。也对不同的核函数**CK，NTK**进行了分析，不过对核函数的应用这一块并没很看懂，第二部分的概率论也一度让我很崩溃，但是到了第三部分开始会更加流畅。最重要的思想个人感觉还是**利用高斯过程生成的状态会比0或完全随机来的更有效率**  
 
@@ -68,12 +68,12 @@
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
-#### **[1]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Enhancing the monte carlo tree search algorithm for video game testing." In 2020 IEEE Conference on Games (CoG), pp. 25-32. IEEE, 2020.**  
+**[1]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Enhancing the monte carlo tree search algorithm for video game testing." In 2020 IEEE Conference on Games (CoG), pp. 25-32. IEEE, 2020.**  
 
 通篇论文读下来绝对是酣畅淋漓，里面提及了多种**MCTS**的加强方法，并且新颖的将该方法用于**bug检测**上，该份应用具有更多的商业价值，但测试平台是GVGAI，因此如何推广利用AI进行bug检测到现代游戏中值得进一步的探索和开发。  
   
 ---
-#### **[2]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Automated video game testing using synthetic and human-like agents." IEEE Transactions on Games (2019).**  
+**[2]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "Automated video game testing using synthetic and human-like agents." IEEE Transactions on Games (2019).**  
   
 因为在读上一篇文章时，里面的一些算法没有十分详尽的描写，我去读了一趟原作者在2019年发表的原始方法。因为内容十分详实，我花了三天才陆陆续续读完这一篇paper。对于想了解如何**利用AI进行游戏测试，寻找bug**的朋友们，这篇paper绝对是**不可错过的精品**。文章定义了**humanlike**和**Synthetic**目标和agent，定义了需要**输入的特征向量**，该文章实现了2D情况下的bug调试，文章的末尾也提及了后续的研究也将涉及到3D游戏的普及。  
   
@@ -87,7 +87,7 @@
 > 路径规划问题是游戏AI领域重要的分支，因为路径规划问题直接映射大量的现实问题，例如交通问题，无人驾驶路线规划等。同时该问题也可以视为战斗型AI的子集  
 > 在该领域，经典的基础算法为Dijkstra、A*、以及熟知的强化学习  
   
-#### **[1]Shoham, Yaron, and Jonathan Schaeffer. "The FESS algorithm: A feature based approach to single-agent search." In 2020 IEEE Conference on Games (CoG), pp. 96-103. IEEE, 2020.**  
+**[1]Shoham, Yaron, and Jonathan Schaeffer. "The FESS algorithm: A feature based approach to single-agent search." In 2020 IEEE Conference on Games (CoG), pp. 96-103. IEEE, 2020.**  
 这篇paper提出了一种**全新的路径规划类算法**FESS，质量极高，在相关的实验测试中**击败了深度学习以及A*-based方法**，十分值得一看，该算法引入了了mulitple heuristic functions和adviosr，利用feature space**将最佳优先搜索和深度优先搜索有效的结合**，在树搜索时极大地提高了选择的质量。并且该方法**确保了收敛性**，即在正确的heuristic和advisor指导下一定能找到解决方案。  
   
 ---   
@@ -103,7 +103,7 @@
 # 前向模型  
 > 在研究游戏AI的过程中我们往往会用到前向模型（FM），即根据目前的游戏状态去仿真未来的游戏状态，这种机制对于基于模型的AI方法例如RHEA，MCTS是至关重要的，而FM往往是不可得的，因此许多工业界的研究者转向使用基于像素的深度强化学习绕开FM。但即便如此FM对于我们比较测试以及设计agents都提供了巨大的便利，在前向模型不可得的情况下，如何学习建立前向模型也成为了目标  
   
-#### **[1]Bamford, Chris, and Simon M. Lucas. "Neural Game Engine: Accurate learning of generalizable forward models from pixels." In 2020 IEEE Conference on Games (CoG), pp. 81-88. IEEE, 2020.**  
+**[1]Bamford, Chris, and Simon M. Lucas. "Neural Game Engine: Accurate learning of generalizable forward models from pixels." In 2020 IEEE Conference on Games (CoG), pp. 81-88. IEEE, 2020.**  
 出自QMUL的文章，提出了有关于**forward model(FM)**的一种方法，forward model是游戏AI中一种重要的模型，对其输入目前的**游戏状态representation**以及即将**执行的动作**，它将**返回预估的下一个游戏状态**，这种游戏状态仿真是几乎是所有agent必备的。这篇paper提出了一种**基于pixels的FM**，即输入游戏的图像与动作，输出下一阶段的图像，不过本文的局限性在于，**这种方法模拟的FM只适用于2D的网格类游戏**。通过**结合深度强化学习以及神经GPU**的方法，该FM模型在通用性与准确性上得到了很好的效果。对于已经了解FM并想进一步探索FM的朋友，这篇paper不失为一篇好文章~  
   
 ---   
@@ -124,7 +124,7 @@
 > 人性的考验中，你该如何选择（滑稽脸）  
   
 ---    
-#### **[1]Greenwood, Garrison W., and Daniel Ashlock. "Monte Carlo Tree Search Strategies in 2-Player Iterated Prisoner Dilemma Games." In 2020 IEEE Conference on Games (CoG), pp. 89-95. IEEE, 2020.**  
+**[1]Greenwood, Garrison W., and Daniel Ashlock. "Monte Carlo Tree Search Strategies in 2-Player Iterated Prisoner Dilemma Games." In 2020 IEEE Conference on Games (CoG), pp. 89-95. IEEE, 2020.**  
 不得不说游戏AI的领域可以遇见许多有趣的问题，该篇论文讨论了利用**MCTS**去解决**囚徒困境**的方法，由于囚徒困境实际反映了许多现实中的决策问题，在**博弈论**上也是极为经典的问题，该篇研究实际对AI决策有较大的参考价值。对于学习者而言，这篇文章也可以揭示MCTS决策方向的应用，其算法也较易实现，可以作为实践例子。当然，因为涉及到了对对手行为的预测，该方法可以作为设计战斗AI中的**对手模型**(Opponent Model)的参考~   
   
 ---  
