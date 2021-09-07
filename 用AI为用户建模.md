@@ -38,10 +38,17 @@
   
 ---    
 [7]Mathonat R, Boulicaut J F, Kaytoue M. **A behavioral pattern mining approach to model player skills in rocket league**[C]//2020 IEEE conference on games (CoG). IEEE, 2020: 267-274.[[pdf](https://www.researchgate.net/publication/343852416_A_Behavioral_Pattern_Mining_Approach_to_Model_Player_Skills_in_Rocket_League)]  
-关键字：_火箭传说, 电竞, 玩家分析与模型化, 模式发掘, 监督学习_  
+关键字：_火箭传说, 电竞, 玩家分析与模型化, 模式发掘, 监督学习_   
+
 文章提出了一种**玩家匹配系统**，并在火箭传说中实现了该算法。在众多电子竞技游戏因为受到匹配机制饱受差评的市场氛围下，文章的算法可以是非常有价值了。文中将基于时间序列的玩家胜负率匹配机制加入了玩家在**游戏内技能掌握与释放情况**的因子。文章给出了**技能组合释放的数据处理，加强，标签与模式编码方法**，其中模式挖掘的代码已经开源可以得到---[传送门](https://github.com/Romathonat/RocketLeagueSkillsDetection)。并采用了多种直观的实验测试方法，实验方法值得借鉴与参考。  
   
----  
+---
+[8]Gray, Robert C., Jichen Zhu, and Santiago Ontañón. "**Regression Oracles and Exploration Strategies for Short-Horizon Multi-Armed Bandits.**" In 2020 IEEE Conference on Games (CoG), pp. 312-319. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2102.05263.pdf)]  
+关键字：_多臂老虎机, 玩家建模, 机器学习, 线性回归, 强化学习, 基础算法_  
+
+文章提出了**多臂老虎机问题在短期探索内新型解决方式**，在传统上我们一般认为UCB1是解决此类问题的最佳算法，但是文章基于现实世界的大多数情况对该问题做出了不同的假设，即认为**各个老虎臂之间是有相关性的**，**探索次数应该是有限的短期的**，且**现在的状态是受之前状态影响的**，因此该问题在一定程度上贴近了强化学习问题。文章提出了两种该类问题的模型，以及三种选择加强，分别是取消UCB1常数项C的**UCBT公式**以及**结合了线性回归的$\epsilon-greedy$以及$\epsilon-decreasing$算法**，尽管在理论中如果探索次数足够长，所有的探索算法的平均奖励应该会收敛至相同水平，但在短期探索内，**文中提出的算法均超越了UCB1**。其假设的问题模型十分贴近玩家建模的实际情况，因为玩家的需求容易随着时间改变而改变，并且由于其同一玩家的特点，问题中多臂的相关性问题也十分贴合玩家的特性。  
+  
+---    
 # 为Agent建模  
 > 我们一般很难解释Agent的性格和行为，因为AI算法的黑盒子特性，但是通过一些第三方的方法，我们可以脱离算法本身去评估分析他们。  
 ---  
