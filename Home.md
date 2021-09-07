@@ -9,7 +9,7 @@ Table of content
 ### 引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话 [1]  
 > 自AI的想法诞生以来，游戏一直为AI的研究过程提供助力。游戏不仅提出有趣且复杂的问题来供AI解决————例如去精通一个游戏；它们也为（人类，甚至机器）用户能够体验到的创意以及表达提供了一个画布。因此可以说，游戏是罕见的，是科学（解决问题）与艺术相碰撞并相互作用的领域，而这些因素也让游戏对于AI的研究来说成为一个独特并且优秀的环境。然而不仅是AI在游戏中提升，游戏也在AI研究中得到了发展。  
 > ![[modelinggameai]](https://github.com/ls361664056/GameAI-paper-list/blob/main/image/modelinggameai.png?raw=true)  
-> AI方法在游戏领域中的应用概览，图源自[1][$[$slide$]$](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)，表格结尾由本人翻译，该wiki大致会按照该方法分类。
+> AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。
   
 ---  
 ### **个人感觉去看游戏AI文章之前应该具备的一些知识如下：**  
