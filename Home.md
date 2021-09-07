@@ -1,6 +1,5 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)  
 ### 反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com  
-Table of content
 ### 为什么要研究游戏AI呢：  
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
@@ -8,9 +7,15 @@ Table of content
 
 ### 引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话 [1]  
 > 自AI的想法诞生以来，游戏一直为AI的研究过程提供助力。游戏不仅提出有趣且复杂的问题来供AI解决————例如去精通一个游戏；它们也为（人类，甚至机器）用户能够体验到的创意以及表达提供了一个画布。因此可以说，游戏是罕见的，是科学（解决问题）与艺术相碰撞并相互作用的领域，而这些因素也让游戏对于AI的研究来说成为一个独特并且优秀的环境。然而不仅是AI在游戏中提升，游戏也在AI研究中得到了发展。  
+ 
+### AI方法在游戏领域的应用范围
 > ![[modelinggameai]](https://github.com/ls361664056/GameAI-paper-list/blob/main/image/modelinggameai.png?raw=true)  
-> AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。
-  
+> AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。   
+> 因此在游戏中，除去进一步的细分，可以大致划分为以下的三个方向  
+> 1.[利用AI去玩游戏](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E7%8E%A9%E6%B8%B8%E6%88%8F)  
+> 2.[利用AI去为玩家建模](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E4%B8%BA%E7%94%A8%E6%88%B7%E5%BB%BA%E6%A8%A1)  
+> 3.[利用AI去生成游戏内容](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F)  
+  值得强调的是，因为本人的水平有限，目前的细类划分可能并不能完全概括，同时由于本身的阅读顺序问题，导致了再列表中的paper没有具体的排序标准，因此读者可以根据自己的需求选择性阅读文章。汇总链接看右侧
 ---  
 ### **个人感觉去看游戏AI文章之前应该具备的一些知识如下：**  
 * 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**[[pdf](http://noiselab.ucsd.edu/ECE228/Murphy_Machine_Learning.pdf)]，中文的入门推荐看去b站上看**吴恩达**老师的视频[[b站链接](https://www.bilibili.com/video/BV164411b7dx?from=search&seid=12104209218672385353&spm_id_from=333.337.0.0)]  
@@ -49,9 +54,10 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 ---  
 ### 附一张老师ppt上的图片  
 ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
-可以作为设计AI玩游戏时的一种设计思路
+可以作为设计AI玩游戏时的一种设计思路,在目前模型不可得的情况下，大多数学习者都转向了使用深度强化学习作为端到端的设计方法,图源[2]
   
 ---   
 ## Reference  
 
-[1]Yannakakis, Georgios N., and Julian Togelius. Artificial Intelligence and Games. Springer, 2018.
+[1]Yannakakis, Georgios N., and Julian Togelius. Artificial Intelligence and Games. Springer, 2018.  
+[2]Paulo Rauber. lecture 10 slides. Artificial Intelligence in Games. QMUL EECS. 2020
