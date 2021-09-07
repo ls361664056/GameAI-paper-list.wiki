@@ -11,9 +11,9 @@
 > ![[modelinggameai]](https://github.com/ls361664056/GameAI-paper-list/blob/main/image/modelinggameai.png?raw=true)  
 > AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。   
 > 因此在游戏中，除去进一步的细分，可以大致划分为以下的三个方向  
-> 1.[利用AI去玩游戏](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E7%8E%A9%E6%B8%B8%E6%88%8F)  
-> 2.[利用AI去为玩家建模](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E4%B8%BA%E7%94%A8%E6%88%B7%E5%BB%BA%E6%A8%A1)  
-> 3.[利用AI去生成游戏内容](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F)  
+> 1.[**利用AI去玩游戏**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E7%8E%A9%E6%B8%B8%E6%88%8F)  
+> 2.[**利用AI去为玩家建模**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E4%B8%BA%E7%94%A8%E6%88%B7%E5%BB%BA%E6%A8%A1)  
+> 3.[**利用AI去生成游戏内容**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F)  
   值得强调的是，因为本人的水平有限，目前的细类划分可能并不能完全概括，同时由于本身的阅读顺序问题，导致了再列表中的paper没有具体的排序标准，因此读者可以根据自己的需求选择性阅读文章。汇总链接看右侧
 ---  
 ### **个人感觉去看游戏AI文章之前应该具备的一些知识如下：**  
