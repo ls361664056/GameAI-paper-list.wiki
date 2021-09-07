@@ -1,5 +1,4 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fls361664056%2FGameAI-paper-list%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)  
-小伙伴们可以点右边列表里的链接去相应的wiki，因为可能后期会做分类，这里是主页。后期看反应会决定做不做一些基础算法的教学~  
 ### 为什么要研究游戏AI呢：  
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
