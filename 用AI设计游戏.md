@@ -2,30 +2,35 @@
 > PCG是近年来最受工业界关注的AI应用之一，对于游戏开发者来说，设计一款游戏是耗时且复杂的，PCG的目标是利用AI去自动生成内容，例如超级马里奥中的新关卡，无主之地中数百万种枪械的生成，网络游戏中的NPC表情呈现等。PCG的商业价值是切实的，可以实实在在地解放游戏设计者的劳动力。也许在未来我们可以实现利用PCG生成一个完整的游戏。  
   
 ---  
-**[1]Torrado, Ruben Rodriguez, Ahmed Khalifa, Michael Cerny Green, Niels Justesen, Sebastian Risi, and Julian Togelius. "Bootstrapping conditional gans for video game level generation." In 2020 IEEE Conference on Games (CoG), pp. 41-48. IEEE, 2020.**  
+[1]Torrado, Ruben Rodriguez, Ahmed Khalifa, Michael Cerny Green, Niels Justesen, Sebastian Risi, and Julian Togelius. "**Bootstrapping conditional gans for video game level generation.**" In 2020 IEEE Conference on Games (CoG), pp. 41-48. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_32.pdf)]  
+关键字：_GAN, Conditional Embedding, Self-Attention, 自拓展, GVG Framework,PCG_  
   
 该篇paper采用了**conditional embedding self-attention GAN**来**生成新的地图**，paper里比较简单的使用了2D的GVGAI框架，但是对于GAN结构的改进和实验结果都令人眼前一亮，**attention机制的加入使得GAN的输出变得相对稳定，里面提到的条件嵌入模型使输出地图的可玩几率得到提升，同时将可玩与冗余度低的输出作为数据添加到训练集中一定程度上缓解了游戏数据集不足的问题**，同时从实验例子上可以学习**游戏数据的representation**。**K-means**也在paper中扮演对输出**地图分级**的角色。另外，对于如何**检测该地图是否可玩**，作者也在例子中粗略提出了自己的算法。但如何应用该算法到如今越发复杂的游戏中仍然值得讨论，例如如何使得一个复杂的3D游戏拥有一种简单的representation值得学者们和开发者更进一步的研究。  
 
 ---  
-**[2]Green, Michael Cerny, Luvneesh Mugrai, Ahmed Khalifa, and Julian Togelius. "Mario level generation from mechanics using scene stitching." In 2020 IEEE Conference on Games (CoG), pp. 49-56. IEEE, 2020.**  
-这篇paper研究了**使用遗传算法实现马里奥地图的生成**，100多个预先定义的**场景片段语料库data被相应的运动轨迹（游戏机制）去represent**，作为遗传算法的基因片段去生成新的地图，并**定义了基因变异方法与评估函数**，但是个人认为这种方法生成的地图多样性将过于依赖初始的场景语料库。当然好处也显而易见，这种生成途径与GAN相比稳定性有很强的保障。   
+[2]Ariyurek, Sinan, Aysu Betin-Can, and Elif Surer. "**Automated video game testing using synthetic and human-like agents**." IEEE Transactions on Games (2019). 
+关键字：_自动游戏测试，蒙特生成的地图多样性将过于依赖初始的场景语料库。当然好处也显而易见，这种生成途径与GAN相比稳定性有很强才陆陆续续读完这一篇paper。对于想了解如何**利用AI进行游戏测试，寻找bug**的朋友们，这篇paper绝对是**不可错过的精品**。文章定义了**humanlike**和**Synthetic**目标和agent，定义了需要**输入的特征向量**，该文章实现了2D情况下的bug调试，文章的末尾也提及了后续的研究也将涉及到3D游戏的普及。  
 
 ---  
-**[3]Y. Song, H. Kim, T. Yoo, B. -c. Bae and Y. -G. Cheong, "An Intelligent Storytelling System for Narrative Conflict Generation and Resolution," 2020 IEEE Conference on Games (CoG), 2020, pp. 192-197, doi: 10.1109/CoG47356.2020.9231592.**  
+[3]Y. Song, H. Kim, T. Yoo, B. -c. Bae and Y. -G. Cheong, "**An Intelligent Storytelling System for Narrative Conflict Generation and Resolution**," 2020 IEEE Conference on Games (CoG), 2020, pp. 192-197, doi: 10.1109/CoG47356.2020.9231592.[[pdf](https://ieee-cog.org/2020/papers/paper_69.pdf)]  
+关键字：_故事生成, 矛盾, 计划, 因果威胁_  
+  
 本文叙述了一套**游戏故事冲突制造与解决系统**，从矛盾推动游戏情节的角度来完整的定义了游戏中故事情节的发展，这对于读者理解RPG等游戏的情节发展与设计起到了一个理论性解释的帮助。文章定义了游戏中的矛盾冲突与解决方案，整体阅读非常流畅清晰，篇幅也不长。极力推荐学习RPG情节设计的朋友去阅读。  
   
 ---  
-**[4]Cook M. Procedural Generation and Information Games[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 253-260.**    
+[4]Cook M. **Procedural Generation and Information Games**[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 253-260.[[pdf](https://arxiv.org/pdf/2004.01768)]    
+关键字：_过程生成, information games_  
+  
 本文叙述了**环境解密类游戏内容生成**的系统设计方法，文章明确定义了Information Game，提出了两个基于其设计思想设计的游戏，并分别对这两个游戏的生成方法和玩家反馈做了剖析，总体而言没有过多涉及具体算法，但保证了设计思维的顺畅性。除开设计的游戏之外，文章也对PCG的应用也做出了相应的例举。可以期待信息游戏未来的进一步发展  
   
 ---  
-**[5]Hernandez D, Gbadamosi C T T, Goodman J, et al. Metagame Autobalancing for Competitive Multiplayer Games[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 275-282.**  
+[5]Hernandez D, Gbadamosi C T T, Goodman J, et al. **Metagame Autobalancing for Competitive Multiplayer Games**[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 275-282.[[pdf](https://eprints.whiterose.ac.uk/162107/1/Autobalancing_CoG_paper_3_.pdf)]  
 关键字：_游戏更新，自动化平衡，AI测试，多人游戏_  
 本文提出了一种基于希望设计的**抽象目标**（例如胜率，策略）来**自动更新符合预期目标的游戏参数系统**，文章采用了大量利用AI进行游戏比赛的方法来测试参数并以此来逼近更新目标，这应该是目前第一个提出游戏自动化平衡的文章，文中定义的系统虽然有**测试环境简单，时间消耗过大，黑盒子过程的特点**，但作为游戏自动化平衡更新测试的雏形，相信工业界和学术界都会在此基础上涌出更优秀的作品。  
   
 ---  
-[6]Hauck, Eduardo, and Claus Aranha. **"Automatic Generation of Super Mario Levels via Graph Grammars."** In 2020 IEEE Conference on Games (CoG), pp. 297-304. IEEE, 2020.  
+[6]Hauck, Eduardo, and Claus Aranha. "**Automatic Generation of Super Mario Levels via Graph Grammars.**" In 2020 IEEE Conference on Games (CoG), pp. 297-304. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_105.pdf)]  
 关键字：_Procedural Content Generation, 图形语法，超级马里奥_  
-文章提出了一种基于**图形语法的PCG算法**，成功应用于马里奥游戏，简单来说**输入人类制造的level**，**输出程序生成的levels**。在人类建立的level中，程序会采用均匀采样的方式在场景中采样设定数量的非空白地点来作为初始起点，在起点的基础上进行扩张，一旦两个扩张的区域即将重合，将生成概念连接点，基于这个概念生成一个图形pattern用于后面的generation。从实验的结果来看，生成的levels具备了**可玩性和稳定性**的特点。但该算法只考虑了模式之间的可到达性，没有考虑模式内的可到达性，因此也会生成无法穿越的场景。同时未考虑一些特殊的穿行技巧例如马里奥吞食蘑菇后可以破除坚硬石块等。该算法已**目前开源**，[传送门](https://github.com/ehauckdo/mario)  
+文章提出了一种基于**图形语法的PCG算法**，成功应用于马里奥游戏，简单来说**输入人类制造的level**，**输出程序生成的levels**。在人类建立的level中，程序会采用均匀采样的方式在场景中采样设定数量的非空白地点来作为初始起点，在起点的基础上进行扩张，一旦两个扩张的区域即将重合，将生成概念连接点，基于这个概念生成一个图形pattern用于后面的generation。从实验的结果来看，生成的levels具备了**可玩性和稳定性**的特点。但该算法只考虑了模式之间的可到达性，没有考虑模式内的可到达性，因此也会生成无法穿越的场景。同时未考虑一些特殊的穿行技巧例如马里奥吞食蘑菇后可以破除坚硬石块等。该算法已**目前开源**，[传送门](https://github.com/ehauckdo/mario)    
   
 ---  
