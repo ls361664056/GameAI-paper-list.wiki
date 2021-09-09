@@ -34,3 +34,9 @@
 文章提出了一种基于**图形语法的PCG算法**，成功应用于马里奥游戏，简单来说**输入人类制造的level**，**输出程序生成的levels**。在人类建立的level中，程序会采用均匀采样的方式在场景中采样设定数量的非空白地点来作为初始起点，在起点的基础上进行扩张，一旦两个扩张的区域即将重合，将生成概念连接点，基于这个概念生成一个图形pattern用于后面的generation。从实验的结果来看，生成的levels具备了**可玩性和稳定性**的特点。但该算法只考虑了模式之间的可到达性，没有考虑模式内的可到达性，因此也会生成无法穿越的场景。同时未考虑一些特殊的穿行技巧例如马里奥吞食蘑菇后可以破除坚硬石块等。该算法已**目前开源**，[传送门](https://github.com/ehauckdo/mario)    
   
 ---  
+[7]van Aanholt, Levi, and Rafael Bidarra. "**Declarative procedural generation of architecture with semantic architectural profiles.**" In 2020 IEEE Conference on Games (CoG), pp. 351-358. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_129.pdf)]  
+关键字：_Procedural Content Generation, 建筑, 瓦片单元解决器_  
+  
+本文提出一种城市内3D建筑的**PCG**方法，通过对5X5X4的单元瓦片的组合，输入空间尺寸的定义，和标签的叙事表达，**该方法可以可控的有效的生成连通性的建筑空间**，通过瓦片集，连通域，与连通约束条件的定义方法构成shape集，在由shape进一步递归生成建筑模型。  
+  
+---  
