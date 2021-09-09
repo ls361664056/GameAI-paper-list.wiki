@@ -38,3 +38,9 @@
 本文提出一种城市内3D建筑的**PCG**方法，通过对5X5X4的单元瓦片的组合，输入空间尺寸的定义，和标签的叙事表达，**该方法可以可控的有效的生成连通性的建筑空间**，通过瓦片集，连通域，与连通约束条件的定义方法构成shape集，在由shape进一步递归生成建筑模型。  
   
 ---  
+[37]Gaina, Raluca D., Diego Perez-Liebana, Simon M. Lucas, Chiara F. Sironi, and Mark HM Winands. "**Self-adaptive rolling horizon evolutionary algorithms for general video game playing.**" In 2020 IEEE Conference on Games (CoG), pp. 367-374. IEEE, 2020. [[pdf](https://ieee-cog.org/2020/papers/paper_137.pdf)]  
+关键字：_RHEA,在线学习，超参数自学习，调整器设计_   
+
+文章在RHEA（Rolling Horizon Evolutionary algorithms）的基础上对其进行改动，原先该算法尽管已经具有强大的泛化能力，但其超参数例如突变的方式是在其学习过程中不可改变的，往往需要实验者大量实验后手动选择，文章对这种情况做出了算法改动，**使算法在评估过程中可以进行参数改动**的评估，并利用新产生的后代之间的fitness差值作为变动参数的新score。并就在这个基础上**提出了五种参数调整器用于参与RHEA的参数选择过程**。文中在18种GVGAI games上测试了这些调参器，并由此**得出了一些有趣的RHEA策略分析结果**，例如mutation的方法和概率的选择。该方法的提出也一定程度上顺应了AI自调参的设计理念，非常推荐对EA感兴趣的朋友去阅读。  
+  
+---  
