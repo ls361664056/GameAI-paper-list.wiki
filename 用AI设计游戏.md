@@ -40,7 +40,7 @@
 本文提出一种城市内3D建筑的**PCG**方法，通过对5X5X4的单元瓦片的组合，输入空间尺寸的定义，和标签的叙事表达，**该方法可以可控的有效的生成连通性的建筑空间**，通过瓦片集，连通域，与连通约束条件的定义方法构成shape集，在由shape进一步递归生成建筑模型。  
   
 ---
-[8]Moallem, Jonathan D., and William L. Raffe. "**A Review of Agency Architectures in Interactive Drama Systems.**" In 2020 IEEE Conference on Games (CoG). IEEE, 2020.[[pdf](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231655)]
+[8]Moallem, Jonathan D., and William L. Raffe. "**A Review of Agency Architectures in Interactive Drama Systems.**" In 2020 IEEE Conference on Games (CoG). IEEE, 2020.[[pdf](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231655)] 
 关键字：_交互剧情系统, 交互剧情, 智能体结构, 综述, 推进_
 
 本文是一篇**综述**类型的文章。首先按照时间线，从90年代的故事剧情生成开始介绍，到后来的交互式剧情系统，再到后面的交互剧情中的智能体，讲述了该领域的**背景**，和一些专有名词的定义。然后介绍了交互式剧情系统的**分类**，按照作者对剧情推进控制的多少，将其分为中心式，去中心式和混合式，同时论述了不同方法的优缺点。
