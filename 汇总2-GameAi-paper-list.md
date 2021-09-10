@@ -44,3 +44,10 @@
 文章在RHEA（Rolling Horizon Evolutionary algorithms）的基础上对其进行改动，原先该算法尽管已经具有强大的泛化能力，但其超参数例如突变的方式是在其学习过程中不可改变的，往往需要实验者大量实验后手动选择，文章对这种情况做出了算法改动，**使算法在评估过程中可以进行参数改动**的评估，并利用新产生的后代之间的fitness差值作为变动参数的新score。并就在这个基础上**提出了五种参数调整器用于参与RHEA的参数选择过程**。文中在18种GVGAI games上测试了这些调参器，并由此**得出了一些有趣的RHEA策略分析结果**，例如mutation的方法和概率的选择。该方法的提出也一定程度上顺应了AI自调参的设计理念，非常推荐对EA感兴趣的朋友去阅读。  
   
 ---  
+[38]Moallem, Jonathan D., and William L. Raffe. "**A Review of Agency Architectures in Interactive Drama Systems.**" In 2020 IEEE Conference on Games (CoG). IEEE, 2020.[[pdf](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231655)]
+
+关键字：_交互剧情系统, 交互剧情, 智能体结构, 综述, 推进_
+
+本文是一篇**综述**类型的文章。首先按照时间线，从90年代的故事剧情生成开始介绍，到后来的交互式剧情系统，再到后面的交互剧情中的智能体，讲述了该领域的**背景**，和一些专有名词的定义。然后介绍了交互式剧情系统的**分类**，按照作者对剧情推进控制的多少，将其分为中心式，去中心式和混合式，同时论述了不同方法的优缺点。
+  
+---
