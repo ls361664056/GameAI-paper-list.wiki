@@ -105,6 +105,12 @@
 文章在RHEA（Rolling Horizon Evolutionary algorithms）的基础上对其进行改动，原先该算法尽管已经具有强大的泛化能力，但其超参数例如突变的方式是在其学习过程中不可改变的，往往需要实验者大量实验后手动选择，文章对这种情况做出了算法改动，**使算法在评估过程中可以进行参数改动**的评估，并利用新产生的后代之间的fitness差值作为变动参数的新score。并就在这个基础上**提出了五种参数调整器用于参与RHEA的参数选择过程**。文中在18种GVGAI games上测试了这些调参器，并由此**得出了一些有趣的RHEA策略分析结果**，例如mutation的方法和概率的选择。该方法的提出也一定程度上顺应了AI自调参的设计理念，非常推荐对EA感兴趣的朋友去阅读。  
   
 ---  
+[18]Perez-Liebana, Diego, Muhammad Sajid Alam, and Raluca D. Gaina. "**Rolling Horizon NEAT for General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 375-382. IEEE, 2020.[[pdf](https://arxiv.org/abs/2005.06764)][[code](https://github.com/GAIGResearch/rhNEAT/)]  
+关键字：_神经网络，EA，拓补结构改变，RHEA_  
+  
+NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使用**的一种方法，即**通过EA的方式来改变NN的权重以及拓补结构**。文章将这种方法**与RHEA结合**，由此产生了新的**在线学习方法rhNEAT**，在rhNEAT中每一个individual的gene表示NN的encoding，即权重和连接方式，其突变方式采用了NEAT中定义的突变方式，包括**NN拓补结构，权重的改变**。即rhNETA包含了两重演化，包括节点网络以及外部个体之间的演化。实验的结果表明该方法在应对复杂游戏特征时（例如稀疏奖励，欺诈奖励）具有比简单的RHEA或MCTS更具优势，但其**总体胜率并无明显优势**。  
+  
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
