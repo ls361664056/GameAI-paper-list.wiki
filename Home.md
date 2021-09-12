@@ -1,13 +1,13 @@
-### 反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com  
-### 为什么要研究游戏AI呢：  
+**反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com**  
+## **为什么要研究游戏AI呢：**  
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
 > 由于游戏的算法永远不会被单单的几种算法所束缚   
 
-### 引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话 [1]  
+**引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话 [1]**  
 > 自AI的想法诞生以来，游戏一直为AI的研究过程提供助力。游戏不仅提出有趣且复杂的问题来供AI解决————例如去精通一个游戏；它们也为（人类，甚至机器）用户能够体验到的创意以及表达提供了一个画布。因此可以说，游戏是罕见的，是科学（解决问题）与艺术相碰撞并相互作用的领域，而这些因素也让游戏对于AI的研究来说成为一个独特并且优秀的环境。然而不仅是AI在游戏中提升，游戏也在AI研究中得到了发展。  
  
-### AI方法在游戏领域的应用范围
+## AI方法在游戏领域的应用范围
 > ![[modelinggameai]](https://github.com/ls361664056/GameAI-paper-list/blob/main/image/modelinggameai.png?raw=true)  
 > AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。   
 > 因此在游戏中，除去进一步的细分，可以大致划分为以下的三个方向  
@@ -16,7 +16,7 @@
 > 3.[**利用AI去生成游戏内容**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F)  
   值得强调的是，因为本人的水平有限，目前的细类划分可能并不能完全概括，同时由于本身的阅读顺序问题，导致了再列表中的paper没有具体的排序标准，因此读者可以根据自己的需求选择性阅读文章。汇总链接看右侧
 ---  
-### **个人感觉去看游戏AI文章之前应该具备的一些知识如下：**  
+## **前置知识：**  
 * 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**[[pdf](http://noiselab.ucsd.edu/ECE228/Murphy_Machine_Learning.pdf)]，中文的入门推荐看去b站上看**吴恩达**老师的视频[[b站链接](https://www.bilibili.com/video/BV164411b7dx?from=search&seid=12104209218672385353&spm_id_from=333.337.0.0)]  
 * 必要的深度学习模型（DeepLearning）：如果机器学习可以似懂非懂的来接触，那深度学习必要基础应该是必备的，主要是目前深度强化学习的应用，以及游戏场景生成中深度学习的应用。必要的模型**CNN、DNN、GAN**，其余的可以遇到后再返回去看模型。  
 * 强化学习（Reinforcement Learning）：强化学习起源于计算机学家受心理学的启发，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的推荐**台大李宏毅老师的视频**[[b站链接](https://www.bilibili.com/video/BV1UE411G78S?from=search&seid=8858788133826333100&spm_id_from=333.337.0.0)]，**书籍《Reinforcement Learning:An Inroduction》**[[pdf](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)]，[[中文版京东链接](https://item.jd.com/12696004.html)]，进阶可以访问**由openAI团队整理的强化学习核心文章**[[链接](https://spinningup.openai.com/en/latest/spinningup/keypapers.html)]，再附上外国小哥higgsfield的**深度强化学习DQN等网络的pytorch实现**[[github链接](https://github.com/higgsfield/RL-Adventure)]  
@@ -24,7 +24,7 @@
 * 演化算法（evolutionary algorithm）：同蒙特卡洛搜索树，演化算法相较而言可能更容易理解，演化算法是演化计算领域一个重要算法，该算法在游戏生成器和战斗AI领域有大量的应用，不同于基于梯度的局部优化方法，EA是全局优化方法，在AlphaStar(谷歌用来打星际的agent)里用到了大量的演化计算思想，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.[[pdf](https://arxiv.org/pdf/2003.12331.pdf)]  
 
 ---  
-### 再是一些特别重要书本/paper/知识我放在首页  
+## 特别重要书本/paper/知识  
 <table><tr>
 <td><img src=https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg border=0></td>
 <td><img src=https://img9.doubanio.com/view/subject/l/public/s33725014.jpg border=0 alt="drawing" width="185"></td>
@@ -51,7 +51,14 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的《模拟学习简洁教程》，首页放有[[pdf](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)]。  
   
 ---  
-### 附一张老师ppt上的图片  
+## 开源游戏AI测试平台  
+
+| 测试平台名      | 简述|获取方式|
+| ----------- | ----------- | ----------- |
+| Snake Game AI      | 贪吃蛇，一款非常经典的童年游戏，也是CoG指定的入门级游戏AI测试平台   | [github](https://github.com/BeLuckyDaf/snakes-game-tutorial) |
+
+---  
+## agent设计思路图  
 ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
 可以作为设计AI玩游戏时的一种设计思路,在目前模型不可得的情况下，大多数学习者都转向了使用深度强化学习作为端到端的设计方法,图源[2]
   
