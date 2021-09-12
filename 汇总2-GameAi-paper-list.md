@@ -50,4 +50,10 @@
 
 本文是一篇**综述**类型的文章。首先按照时间线，从90年代的故事剧情生成开始介绍，到后来的交互式剧情系统，再到后面的交互剧情中的智能体，讲述了该领域的**背景**，和一些专有名词的定义。然后介绍了交互式剧情系统的**分类**，按照作者对剧情推进控制的多少，将其分为中心式，去中心式和混合式，同时论述了不同方法的优缺点。
   
----
+---  
+[39]Perez-Liebana, Diego, Muhammad Sajid Alam, and Raluca D. Gaina. "**Rolling Horizon NEAT for General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 375-382. IEEE, 2020.[[pdf](https://arxiv.org/abs/2005.06764)][[code](https://github.com/GAIGResearch/rhNEAT/)]  
+关键字：_神经网络，EA，拓补结构改变，RHEA_  
+  
+NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使用**的一种方法，即**通过EA的方式来改变NN的权重以及拓补结构**。文章将这种方法**与RHEA结合**，由此产生了新的**在线学习方法rhNEAT**，在rhNEAT中每一个individual的gene表示NN的encoding，即权重和连接方式，其突变方式采用了NEAT中定义的突变方式，包括**NN拓补结构，权重的改变**。即rhNETA包含了两重演化，包括节点网络以及外部个体之间的演化。实验的结果表明该方法在应对复杂游戏特征时（例如稀疏奖励，欺诈奖励）具有比简单的RHEA或MCTS更具优势，但其**总体胜率并无明显优势**。  
+  
+---  
