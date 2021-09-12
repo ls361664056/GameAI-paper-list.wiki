@@ -55,7 +55,12 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
 可以作为设计AI玩游戏时的一种设计思路,在目前模型不可得的情况下，大多数学习者都转向了使用深度强化学习作为端到端的设计方法,图源[2]
   
----   
+---  
+## 主要贡献者  
+[@ls361664056](https://github.com/ls361664056)  
+[@JiangM-C](https://github.com/JiangM-C) 
+
+---  
 ## Reference  
 
 [1]Yannakakis, Georgios N., and Julian Togelius. Artificial Intelligence and Games. Springer, 2018.  
