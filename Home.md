@@ -1,4 +1,5 @@
-**反馈或希望参与运维的可以发送至个人邮箱mail address：Yexin_jinqiangyutaisui@outlook.com**  
+**反馈或希望参与运维的可以发送至个人邮箱**  
+mail address：Yexin_jinqiangyutaisui@outlook.com  
 ## **为什么要研究游戏AI呢：**  
 > 因为它很有趣~!!!!:P   
 > 因为游戏中的问题是现实问题的折射  
