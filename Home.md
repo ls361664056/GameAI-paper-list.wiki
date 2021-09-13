@@ -52,12 +52,25 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的《模拟学习简洁教程》，首页放有[[pdf](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)]。  
   
 ---  
-## 开源游戏AI测试平台  
+## 开源游戏AI测试平台/CoG游戏AI赛事  
 
-| 测试平台名      | 简述|获取方式|
+| 测试平台名      | 简述 |获取方式|
 | ----------- | ----------- | ----------- |
-| Snake Game AI      | 贪吃蛇，一款非常经典的童年游戏，也是CoG指定的入门级游戏AI测试平台   | [github](https://github.com/BeLuckyDaf/snakes-game-tutorial) |
-
+| Snake Game AI      | 《贪吃蛇》，一款非常经典的童年游戏，也是CoG指定的入门级游戏AI测试平台   | [[github](https://github.com/BeLuckyDaf/snakes-game-tutorial)] |  
+|The Space War|《太空入侵者》，简单的桌面小游戏|[[github](https://github.com/AlexLGr/SpaceInvaders2021)]|  
+|Bot Bowl|《怒火橄榄球》，是一款完全可观察的、随机的、回合制的现代风格桌面游戏|[[参考页面](https://njustesen.github.io/ffai/)]|  
+|Carle's Game|《细胞自动机（CA）模拟器》，CARLE是Carle's Game的环境名称，代表细胞自动机强化学习环境，支持任意的 "生命游戏"|[[github](https://github.com/rivesunder/carles_game)]/[[参考页面](https://rivesunder.github.io/carle/)]|  
+|ColorShapeLinks|类似于多色彩的五子棋棋盘游戏|[[github](https://videojogoslusofona.github.io/color-shape-links-ai-competition/)]|  
+|Dota2|《Dota2》，现代最成功的moba游戏之一，dota2 5V5 framework提供了设计DOTA2AI的途径,并在2021年支持了第一届5V5 AI比赛|[[参考页面](https://games.mau.se/research/the-dota2-5v5-ai-competition/)]|  
+|FightingICE|街机游戏的战斗AI设计，同时也可以在openAI的gym中找到API|[[参考页面](https://www.ice.ci.ritsumei.ac.jp/~ftgaic/)]|  
+|General Strategy Game AI|《Stratega》是一款被设计为通用策略类游戏的AI设计平台，提供了丰富的游戏模式|[[github](https://gaigresearch.github.io/afm/competition/)]|  
+|General video game AI|《GVGAI》收录了大量通用视频游戏，是大量游戏AI论文研究的首选，是测试AI方法的泛化性的上佳选择| [[参考页面](https://aingames.cn/gvgai/cog2021/organiser.html)] |  
+|Tactile Games|《消消乐游戏》，2021年的CoG也举办了此类型的AI比赛，详情请参照链接| [[参考页面](https://aicompetition.tactilegames.com/about/)] |  
+|Ludii|《Ludii》与GVGAI，GSGAU相似，集成了大量的棋盘类游戏，例如中国象棋|[[github](https://github.com/Ludeme/LudiiAICompetition)]|  
+|microRTS|《microRTS AI》是简化RTS游戏的集成框架，用于研究RTS游戏例如星际争霸的细微方面|[[参考页面](https://sites.google.com/site/micrortsaicompetition/home)]|  
+|StarCraft|《星际争霸》也是被广泛应用于测试现代AI的框架，详情请参照链接|[[参考页面](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/index.shtml)]|  
+|Legends of Code and Magic|策略卡牌游戏（类似炉石传说）的测试平台之一，详情请参照链接|[[github](https://github.com/acatai/Strategy-Card-Game-AI-Competition)]|  
+|Angry Birds|《愤怒的小鸟》，在《在超级马里奥》之后，愤怒的小鸟成为了PCG新的更适合的测试平台，详情请参照链接|[[参考页面](http://aibirds.org/)]|
 ---  
 ## agent设计思路图  
 ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
