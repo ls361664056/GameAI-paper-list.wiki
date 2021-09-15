@@ -63,4 +63,17 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 文章对模仿学习做出了一种简单的加强，即**在输入端另外添加了n个输入node输入behavior feature**，并且利用t-distributed Stochastic Neighbor Embedding(t-SNE)对设定的behavior feature做降维处理。由此创建**可控制的不同玩法风格的agent**，并**与简单的IL agent相比具有明显的胜率优势**。  
   
 ---  
+[41]K. Czechowski, T. Odrzygóźdź, M. Zbysiński, M. Zawalski, K. Olejnik, Y. Wu, Ł. Kuciński, and P. Miłoś, “Subgoal search for complex reasoning tasks,” arXiv.org, 25-Aug-2021. [[地址] (https://arxiv.org/abs/2108.11204)].
+关键字:_次级目标, 推理, 路径规划，增强学习_
 
+文章基于人类在完成最终目标前会先达成数个小目标的思考模式，开发出了一个名为k-th step ahead subgoal（KSubS）的方法。用次级目标可以有效减少search space，引出高层级检索图表，提高检索效率。
+
+该方法有四个元件: 规划器，次级目标生成器，低层级政策，价值函数。
+* 规划器：本文实施了了MCTS以及BestFS两种方法。此元件用于检索由次级目标引出的路径图表。
+* 次级目标生成器：基于transformer的自回归(AutoRegressive)模型，经过使用专家级数据的被监督学习，可以产生数个距离当前state k-step远的次级目标。
+* 低层级政策：用于生成从当前state到次级目标的行为序列。如果次级目标不可到达，会返还空的行为序列。此元件用于修剪生成的次级目标集合。
+* 价值函数：给予每一个state一个价值。此价值基于该state距离解答(solution)的距离。
+
+KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark for Theorem Proving中展现出比明显高于MCTS或BestFS单独应用的成功率。
+
+然而，该方法在使用上有数个制约，其结果的质量会受制于训练的数据的质量以及在生成次级目标后，state space的质量。
