@@ -117,6 +117,12 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 文章对模仿学习做出了一种简单的加强，即**在输入端另外添加了n个输入node输入behavior feature**，并且利用t-distributed Stochastic Neighbor Embedding(t-SNE)对设定的behavior feature做降维处理。由此创建**可控制的不同玩法风格的agent**，并**与简单的IL agent相比具有明显的胜率优势**。  
   
 ---  
+[20]Balla, Martin, Simon M. Lucas, and Diego Perez-Liebana. "**Evaluating Generalisation in General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 423-430. IEEE, 2020.  
+关键字：_深度强化学习，泛化，GVGAI_  
+  
+文章研究在**GVGAI环境下DRL agent的泛化性研究**，对比了A2C与A3C，文章采用了三种Agent来测试GVGAI，分别是**A2C,GAP,PopArt**。在各类游戏中使用了单一难度或两种难度的关卡进行训练，用以测试在不同难度的关卡下agent的表现。分析可以得出DRL agent的一些泛化性特点以及不同训练数据对其的支撑。  
+  
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
@@ -157,6 +163,22 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 关键字：_深度强化学习; 探索; 动作平衡, UCB_[[pdf](https://arxiv.org/pdf/2003.04518.pdf)]  
   
 一篇出自网易伏羲lab的高质量文章，本文强调了**探索**问题，在RND（**Random-network-distillation**用于解决游戏状态探索问题的神经网络算法）基础上提出了**动作探索奖励**，很好的平衡了开发与探索，并且实验的结果显示了其优越性，文章通俗易懂，如果即使不了解RND也可以在本文中得到一个清晰的解释，同时对**动作如何编码和输入神经网络**本文也提出了一种易懂的编码方式，可以进一步拓展到连续性动作编码中。  
+  
+---  
+[4]K. Czechowski, T. Odrzygóźdź, M. Zbysiński, M. Zawalski, K. Olejnik, Y. Wu, Ł. Kuciński, and P. Miłoś, “**Subgoal search for complex reasoning tasks**,” arXiv.org, 25-Aug-2021. [[pdf] (https://arxiv.org/abs/2108.11204)].
+关键字:_次级目标, 推理, 路径规划，增强学习_
+
+文章基于人类在完成最终目标前会先达成数个小目标的思考模式，开发出了一个名为k-th step ahead subgoal（KSubS）的方法。用次级目标可以有效减少search space，引出高层级检索图表，提高检索效率。
+
+该方法有四个元件: 规划器，次级目标生成器，低层级政策，价值函数。
+* 规划器：本文实施了了MCTS以及BestFS两种方法。此元件用于检索由次级目标引出的路径图表。
+* 次级目标生成器：基于transformer的自回归(AutoRegressive)模型，经过使用专家级数据的被监督学习，可以产生数个距离当前state k-step远的次级目标。
+* 低层级政策：用于生成从当前state到次级目标的行为序列。如果次级目标不可到达，会返还空的行为序列。此元件用于修剪生成的次级目标集合。
+* 价值函数：给予每一个state一个价值。此价值基于该state距离解答(solution)的距离。
+
+KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark for Theorem Proving中展现出比明显高于MCTS或BestFS单独应用的成功率。
+
+然而，该方法在使用上有数个制约，其结果的质量会受制于训练的数据的质量以及在生成次级目标后，state space的质量。
   
 ---  
 
