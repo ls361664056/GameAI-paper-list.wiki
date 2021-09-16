@@ -63,7 +63,7 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 文章对模仿学习做出了一种简单的加强，即**在输入端另外添加了n个输入node输入behavior feature**，并且利用t-distributed Stochastic Neighbor Embedding(t-SNE)对设定的behavior feature做降维处理。由此创建**可控制的不同玩法风格的agent**，并**与简单的IL agent相比具有明显的胜率优势**。  
   
 ---  
-[41]Balla, Martin, Simon M. Lucas, and Diego Perez-Liebana. "**Evaluating Generalisation in General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 423-430. IEEE, 2020.  
+[41]Balla, Martin, Simon M. Lucas, and Diego Perez-Liebana. "**Evaluating Generalisation in General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 423-430. IEEE, 2020.[[pdf](https://arxiv.org/abs/2005.11247)]  
 关键字：_深度强化学习，泛化，GVGAI_  
   
 文章研究在**GVGAI环境下DRL agent的泛化性研究**，对比了A2C与A3C，文章采用了三种Agent来测试GVGAI，分别是**A2C,GAP,PopArt**。在各类游戏中使用了单一难度或两种难度的关卡进行训练，用以测试在不同难度的关卡下agent的表现。分析可以得出DRL agent的一些泛化性特点以及不同训练数据对其的支撑。  
