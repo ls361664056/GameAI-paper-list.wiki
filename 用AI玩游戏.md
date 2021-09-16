@@ -165,7 +165,7 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 一篇出自网易伏羲lab的高质量文章，本文强调了**探索**问题，在RND（**Random-network-distillation**用于解决游戏状态探索问题的神经网络算法）基础上提出了**动作探索奖励**，很好的平衡了开发与探索，并且实验的结果显示了其优越性，文章通俗易懂，如果即使不了解RND也可以在本文中得到一个清晰的解释，同时对**动作如何编码和输入神经网络**本文也提出了一种易懂的编码方式，可以进一步拓展到连续性动作编码中。  
   
 ---  
-[4]K. Czechowski, T. Odrzygóźdź, M. Zbysiński, M. Zawalski, K. Olejnik, Y. Wu, Ł. Kuciński, and P. Miłoś, “**Subgoal search for complex reasoning tasks**,” arXiv.org, 25-Aug-2021. [[pdf] (https://arxiv.org/abs/2108.11204)].
+[4]K. Czechowski, T. Odrzygóźdź, M. Zbysiński, M. Zawalski, K. Olejnik, Y. Wu, Ł. Kuciński, and P. Miłoś, “**Subgoal search for complex reasoning tasks**,” arXiv.org, 25-Aug-2021. [[pdf](https://arxiv.org/abs/2108.11204)].  
 关键字:_次级目标, 推理, 路径规划，增强学习_
 
 文章基于人类在完成最终目标前会先达成数个小目标的思考模式，开发出了一个名为k-th step ahead subgoal（KSubS）的方法。用次级目标可以有效减少search space，引出高层级检索图表，提高检索效率。
