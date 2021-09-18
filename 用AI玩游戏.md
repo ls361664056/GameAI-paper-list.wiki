@@ -123,6 +123,12 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 文章研究在**GVGAI环境下DRL agent的泛化性研究**，对比了A2C与A3C，文章采用了三种Agent来测试GVGAI，分别是**A2C,GAP,PopArt**。在各类游戏中使用了单一难度或两种难度的关卡进行训练，用以测试在不同难度的关卡下agent的表现。分析可以得出DRL agent的一些泛化性特点以及不同训练数据对其的支撑。  
   
 ---  
+[21]Pfau, Johannes, Antonios Liapis, Georg Volkmar, Georgios N. Yannakakis, and Rainer Malaka. "**Dungeons & replicants: automated game balancing via deep player behavior modeling.**" In 2020 IEEE Conference on Games (CoG), pp. 431-438. IEEE, 2020.[[pdf](http://antoniosliapis.com/papers/dungeons_and_replicants_automated_game_balancing_via_deep_player_behavior_modeling.pdf)]  
+关键字：_自动游戏测试, 平衡化, 深度学习, 生成性用户模型, 模仿学习, video games_  
+  
+文章主要提出了一种**玩家模型**，**根据玩家之前的释放技能与敌我状态来预测下一个动作模型**，实验场景**基于Aion永恒之塔**，数据由两百多位各类游戏职业玩家的6个月游戏数据为代表。根据该方法来检测战斗中这类技能组合的概率。同时提出了玩家熟练度评估函数。并由这种**玩家模型，在1对1的大量场景中进行agents之间对战**，使用玩家熟练度评估函数来得到各个职业的评分，以此来调整更新的方向。确保一定的游戏平衡性。  
+  
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
@@ -143,6 +149,12 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 本文提出了一种基于希望设计的**抽象目标**（例如胜率，策略）来**自动更新符合预期目标的游戏参数系统**，文章采用了大量利用AI进行游戏比赛的方法来测试参数并以此来逼近更新目标，这应该是目前第一个提出游戏自动化平衡的文章，文中定义的系统虽然有**测试环境简单，时间消耗过大，黑盒子过程的特点**，但作为游戏自动化平衡更新测试的雏形，相信工业界和学术界都会在此基础上涌出更优秀的作品。  
   
 ---   
+[4]Pfau, Johannes, Antonios Liapis, Georg Volkmar, Georgios N. Yannakakis, and Rainer Malaka. "**Dungeons & replicants: automated game balancing via deep player behavior modeling.**" In 2020 IEEE Conference on Games (CoG), pp. 431-438. IEEE, 2020.[[pdf](http://antoniosliapis.com/papers/dungeons_and_replicants_automated_game_balancing_via_deep_player_behavior_modeling.pdf)]  
+关键字：_自动游戏测试, 平衡化, 深度学习, 生成性用户模型, 模仿学习, video games_  
+  
+文章主要提出了一种**玩家模型**，**根据玩家之前的释放技能与敌我状态来预测下一个动作模型**，实验场景**基于Aion永恒之塔**，数据由两百多位各类游戏职业玩家的6个月游戏数据为代表。根据该方法来检测战斗中这类技能组合的概率。同时提出了玩家熟练度评估函数。并由这种**玩家模型，在1对1的大量场景中进行agents之间对战**，使用玩家熟练度评估函数来得到各个职业的评分，以此来调整更新的方向。确保一定的游戏平衡性。  
+  
+---  
 # 路径规划  
 > 路径规划问题是游戏AI领域重要的分支，因为路径规划问题直接映射大量的现实问题，例如交通问题，无人驾驶路线规划等。同时该问题也可以视为战斗型AI的子集  
 > 在该领域，经典的基础算法为Dijkstra、A*、以及熟知的强化学习  
