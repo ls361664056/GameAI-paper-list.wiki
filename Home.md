@@ -52,7 +52,7 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的《模拟学习简洁教程》，首页放有[[pdf](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)]。  
   
 ---  
-## 开源游戏AI测试平台/ CoG/AIIDE游戏AI赛事  
+## 开源游戏AI测试平台/ CoG/AIIDE游戏AI赛事    
 
 | 测试平台名      | 简述 |获取方式|
 | ----------- | ----------- | ----------- |
@@ -70,7 +70,8 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 |microRTS|《microRTS AI》是简化RTS游戏的集成框架，用于研究RTS游戏例如星际争霸的细微方面|[[参考页面](https://sites.google.com/site/micrortsaicompetition/home)]|  
 |StarCraft|《星际争霸》也是被广泛应用于测试现代AI的框架，详情请参照链接|[[参考页面](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/index.shtml)]|  
 |Legends of Code and Magic|策略卡牌游戏（类似炉石传说）的测试平台之一，详情请参照链接|[[github](https://github.com/acatai/Strategy-Card-Game-AI-Competition)]|  
-|Angry Birds|《愤怒的小鸟》，在《在超级马里奥》之后，愤怒的小鸟成为了PCG新的更适合的测试平台，详情请参照链接|[[参考页面](http://aibirds.org/)]|
+|Angry Birds|《愤怒的小鸟》，在《在超级马里奥》之后，愤怒的小鸟成为了PCG新的更适合的测试平台，详情请参照链接|[[参考页面](http://aibirds.org/)]|  
+|Obstacle Tower Environment|OT是近期提出的3D类型闯关游戏，每年都会举办相应的比赛，对agent的泛化性要求很高，其挑战难度会随着tower的高度增加逐渐递增|[[github](https://github.com/Unity-Technologies/obstacle-tower-env)]|
 ---  
 ## agent设计思路图  
 ![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
@@ -79,8 +80,7 @@ AC框架是目前较主流的强化学习结构，输出策略与分数，推荐
 ---  
 ## 主要贡献者  
 [@ls361664056](https://github.com/ls361664056)  
-[@JiangM-C](https://github.com/JiangM-C)  
-[@Matrix-J-H](https://github.com/Matrix-J-H)  
+[@JiangM-C](https://github.com/JiangM-C) 
 
 ---  
 ## Reference  
