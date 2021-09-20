@@ -129,6 +129,12 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 文章主要提出了一种**玩家模型**，**根据玩家之前的释放技能与敌我状态来预测下一个动作模型**，实验场景**基于Aion永恒之塔**，数据由两百多位各类游戏职业玩家的6个月游戏数据为代表。根据该方法来检测战斗中这类技能组合的概率。同时提出了玩家熟练度评估函数。并由这种**玩家模型，在1对1的大量场景中进行agents之间对战**，使用玩家熟练度评估函数来得到各个职业的评分，以此来调整更新的方向。确保一定的游戏平衡性。  
   
 ---  
+[22]Pleines, Marco, Jenia Jitsev, Mike Preuss, and Frank Zimmer. "**Obstacle Tower Without Human Demonstrations: How Far a Deep Feed-Forward Network Goes with Reinforcement Learning.**" In 2020 IEEE Conference on Games (CoG), pp. 447-454. IEEE, 2020.[[pdf](https://arxiv.org/abs/2004.00567)]  
+关键字:_深度强化学习, 3D游戏, 泛化性实验_  
+  
+在本文中，一种**无人类知识的深度前馈网络被应用于3D游戏的测试当中**(OB,该游戏每年都会举办agent比赛来测试泛化性)，文章很好的叙述了在3D游戏中应用DRL的可能性，并提出了**易于复现的简单前馈网络**，且**对连续的多动作分支做出了很好的示范**，但是网络存在进一步调整的空间，例如引入LSTM等记忆单元来提高agent的动作合理性，增强游戏状态的输入等。结果证明agent具有一定的泛化性和复杂动作实现可能性，但其对于游戏状态仍然不够敏感，只具有短期的记忆能力。  
+  
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
