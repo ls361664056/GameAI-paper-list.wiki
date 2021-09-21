@@ -97,4 +97,16 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 在本文中，一种**无人类知识的深度前馈网络被应用于3D游戏的测试当中**(OB,该游戏每年都会举办agent比赛来测试泛化性)，文章很好的叙述了在3D游戏中应用DRL的可能性，并提出了**易于复现的简单前馈网络**，且**对连续的多动作分支做出了很好的示范**，但是网络存在进一步调整的空间，例如引入LSTM等记忆单元来提高agent的动作合理性，增强游戏状态的输入等。结果证明agent具有一定的泛化性和复杂动作实现可能性，但其对于游戏状态仍然不够敏感，只具有短期的记忆能力。  
   
 ---  
+[45] Feng, Andrew, and Andrew S. Gordon. "**Recognizing Multiplayer Behaviors Using Synthetic Training Data.**" In 2020 IEEE Conference on Games (CoG), pp. 463-470. IEEE, 2020. [[pdf](https://people.ict.usc.edu/~gordon/publications/COG2020.PDF)]  
+关键字:_监督学习，合成数据，数据加强，玩家模式识别_  
+  
+文章讨论了在**多单位游戏中单位阵型的模式识别方法**，该方法可以用于游戏运行过程中的数据产生于收集。文章的亮点在于所有的训练数据均基于合成数据，数据的处理流程如下：  
+> 1.利用domain knowledge设定阵型的种类  
+> 2.利用agents上下帧的位置向量合成简单的黑白矢量图  
+> 3.对得到的矢量图进行旋转，扩充，缩放，噪声等数据加强处理  
+> 4.利用ResNet/EfficientNet/Ensemble去训练模型  
+  
+该方法在游戏运行的测试集中取得了85%左右的精确率，证明了该合成方法与数据加强的的有效性。  
+  
+---  
 
