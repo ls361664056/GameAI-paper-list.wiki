@@ -135,6 +135,17 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 在本文中，一种**无人类知识的深度前馈网络被应用于3D游戏的测试当中**(OB,该游戏每年都会举办agent比赛来测试泛化性)，文章很好的叙述了在3D游戏中应用DRL的可能性，并提出了**易于复现的简单前馈网络**，且**对连续的多动作分支做出了很好的示范**，但是网络存在进一步调整的空间，例如引入LSTM等记忆单元来提高agent的动作合理性，增强游戏状态的输入等。结果证明agent具有一定的泛化性和复杂动作实现可能性，但其对于游戏状态仍然不够敏感，只具有短期的记忆能力。  
   
 ---  
+[23]Kanervisto, Anssi, Christian Scheller, and Ville Hautamäki. "**Action space shaping in deep reinforcement learning.**" In 2020 IEEE Conference on Games (CoG), pp. 479-486. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2004.00980.pdf)]  
+关键字：_视频游戏, 强化学习, 深度学习, 动作空间, 重塑_  
+  
+文章探索了**强化学习的动作空间定义方法**，探索了对于**连续动作，多动作分支，多离散动作的处理方法与实验数据对比**，文章研究的方法如下：  
+> 1. Remove actions, 移除不必要的动作，来减少动作的选择  
+> 2. Discretize continuous actions， 将连续的空间离散化，例如鼠标的移动等  
+> 3. Convert multi-discrete actions to discrete， 将多个离散动作分支利用组合的方式简化到单个空间  
+
+实验从数据上验证了以上离散方法的鲁棒性，更进一步的研究方向是在强化学习的过程中自动减少离散动作空间。   
+  
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
