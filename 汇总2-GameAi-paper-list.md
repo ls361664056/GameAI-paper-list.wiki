@@ -101,12 +101,22 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 关键字:_监督学习，合成数据，数据加强，玩家模式识别_  
   
 文章讨论了在**多单位游戏中单位阵型的模式识别方法**，该方法可以用于游戏运行过程中的数据产生于收集。文章的亮点在于所有的训练数据均基于合成数据，数据的处理流程如下：  
-> 1.利用domain knowledge设定阵型的种类  
-> 2.利用agents上下帧的位置向量合成简单的黑白矢量图  
-> 3.对得到的矢量图进行旋转，扩充，缩放，噪声等数据加强处理  
-> 4.利用ResNet/EfficientNet/Ensemble去训练模型  
+> 1. 利用domain knowledge设定阵型的种类  
+> 2. 利用agents上下帧的位置向量合成简单的黑白矢量图  
+> 3. 对得到的矢量图进行旋转，扩充，缩放，噪声等数据加强处理  
+> 4. 利用ResNet/EfficientNet/Ensemble去训练模型  
   
 该方法在游戏运行的测试集中取得了85%左右的精确率，证明了该合成方法与数据加强的的有效性。  
   
 ---  
+[46]Kanervisto, Anssi, Christian Scheller, and Ville Hautamäki. "**Action space shaping in deep reinforcement learning.**" In 2020 IEEE Conference on Games (CoG), pp. 479-486. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2004.00980.pdf)]  
+关键字：_视频游戏, 强化学习, 深度学习, 动作空间, 重塑_  
+  
+文章探索了**强化学习的动作空间定义方法**，探索了对于**连续动作，多动作分支，多离散动作的处理方法与实验数据对比**，文章研究的方法如下：  
+> 1. Remove actions, 移除不必要的动作，来减少动作的选择  
+> 2. Discretize continuous actions， 将连续的空间离散化，例如鼠标的移动等  
+> 3. Convert multi-discrete actions to discrete， 将多个离散动作分支利用组合的方式简化到单个空间  
 
+实验从数据上验证了以上离散方法的鲁棒性，更进一步的研究方向是在强化学习的过程中自动减少离散动作空间。   
+  
+---  
