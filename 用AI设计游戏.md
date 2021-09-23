@@ -33,17 +33,27 @@
 关键字：_Procedural Content Generation, 图形语法，超级马里奥_  
 文章提出了一种基于**图形语法的PCG算法**，成功应用于马里奥游戏，简单来说**输入人类制造的level**，**输出程序生成的levels**。在人类建立的level中，程序会采用均匀采样的方式在场景中采样设定数量的非空白地点来作为初始起点，在起点的基础上进行扩张，一旦两个扩张的区域即将重合，将生成概念连接点，基于这个概念生成一个图形pattern用于后面的generation。从实验的结果来看，生成的levels具备了**可玩性和稳定性**的特点。但该算法只考虑了模式之间的可到达性，没有考虑模式内的可到达性，因此也会生成无法穿越的场景。同时未考虑一些特殊的穿行技巧例如马里奥吞食蘑菇后可以破除坚硬石块等。该算法已**目前开源**，[传送门](https://github.com/ehauckdo/mario)    
   
----  
+---   
 [7]van Aanholt, Levi, and Rafael Bidarra. "**Declarative procedural generation of architecture with semantic architectural profiles.**" In 2020 IEEE Conference on Games (CoG), pp. 351-358. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_129.pdf)]  
 关键字：_Procedural Content Generation, 建筑, 瓦片单元解决器_  
   
 本文提出一种城市内3D建筑的**PCG**方法，通过对5X5X4的单元瓦片的组合，输入空间尺寸的定义，和标签的叙事表达，**该方法可以可控的有效的生成连通性的建筑空间**，通过瓦片集，连通域，与连通约束条件的定义方法构成shape集，在由shape进一步递归生成建筑模型。  
   
----
-[8]Moallem, Jonathan D., and William L. Raffe. "**A Review of Agency Architectures in Interactive Drama Systems.**" In 2020 IEEE Conference on Games (CoG). IEEE, 2020.[[pdf](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231655)]
-
-关键字：_交互剧情系统, 交互剧情, 智能体结构, 综述, 推进_
-
-本文是一篇**综述**类型的文章。首先按照时间线，从90年代的故事剧情生成开始介绍，到后来的交互式剧情系统，再到后面的交互剧情中的智能体，讲述了该领域的**背景**，和一些专有名词的定义。然后介绍了交互式剧情系统的**分类**，按照作者对剧情推进控制的多少，将其分为中心式，去中心式和混合式，同时论述了不同方法的优缺点。
+---  
+[8]Summerville, Adam, Sam Snodgrass, Matthew Guzdial, Christoffer Holmgård, Amy K. Hoover, Aaron Isaksen, Andy Nealen, and Julian Togelius. "**Procedural content generation via machine learning (PCGML).**" IEEE Transactions on Games 10, no. 3 (2018): 257-270. [[pdf](https://arxiv.org/abs/1702.00539)]  
+关键字: _PCG，机器学习，综述，人工智能, 设计工具, 数据 reprensentation, 模式分析_  
   
----
+本文是**近年来对PCGML最详尽的总结**，大量PCGML的研究也在本文提出的future work上进一步被提出与实现。总而言之，**本文对PCG的地位犹如CNN之于DNN**，是**PCG研究上的里程碑**。文章对当时的应用于**PCG的ML方法与应用**，**数据的representation方式**做出了总结，以及提出了**PCGML的限制和outlook**。大致的PCGML数据代表方式与训练方法总结如下：  
+> 1. 数据representation：
+>> * Sqquences: 利用顺序的向量来作为输入(输出)数据  
+>> * Grid: 使用2D的网格结构来作为输入(输出)数据  
+>> * Graph： 使用原始图像作为输入(输出)数据  
+>
+> 2. PCGML训练方法：  
+>> * Backpropagation: 利用反向传播作为训练NN的方法来  
+>> * Evolution: 使用演化计算方法来训练NN或是直接生成结果  
+>> * Frequency Count：使用统计学与马尔科夫链变种来计算概率  
+>> * Expectation Maximization: 利用EA算法来训练无监督学习模型  
+>> * Matrix Factorization： 矩阵因子化是一种数学方法来将输入的矩阵分解到更低维度的方法  
+
+---  
