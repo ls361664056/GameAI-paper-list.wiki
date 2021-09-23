@@ -120,3 +120,22 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 实验从数据上验证了以上离散方法的鲁棒性，更进一步的研究方向是在强化学习的过程中自动减少离散动作空间。   
   
 ---  
+[47]Summerville, Adam, Sam Snodgrass, Matthew Guzdial, Christoffer Holmgård, Amy K. Hoover, Aaron Isaksen, Andy Nealen, and Julian Togelius. "**Procedural content generation via machine learning (PCGML).**" IEEE Transactions on Games 10, no. 3 (2018): 257-270. [[pdf](https://arxiv.org/abs/1702.00539)]  
+关键字: _PCG，机器学习，综述，人工智能, 设计工具, 数据 reprensentation, 模式分析_  
+  
+本文是**近年来对PCGML最详尽的总结**，大量PCGML的研究也在本文提出的future work上进一步被提出与实现。总而言之，**本文对PCG的地位犹如CNN之于DNN**，是**PCG研究上的里程碑**。文章对当时的应用于**PCG的ML方法与应用**，**数据的representation方式**做出了总结，以及提出了**PCGML的限制和outlook**。大致的PCGML数据代表方式与训练方法总结如下：  
+> 1. 数据representation：
+>> * Sqquences: 利用顺序的向量来作为输入(输出)数据  
+>> * Grid: 使用2D的网格结构来作为输入(输出)数据  
+>> * Graph： 使用原始图像作为输入(输出)数据  
+>
+> 2. PCGML训练方法：  
+>> * Backpropagation: 利用反向传播作为训练NN的方法来  
+>> * Evolution: 使用演化计算方法来训练NN或是直接生成结果  
+>> * Frequency Count：使用统计学与马尔科夫链变种来计算概率  
+>> * Expectation Maximization: 利用EA算法来训练无监督学习模型  
+>> * Matrix Factorization： 矩阵因子化是一种数学方法来将输入的矩阵分解到更低维度的方法  
+
+---  
+  
+  
