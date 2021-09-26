@@ -225,6 +225,12 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 文章提及了一种局部前向模型的设计方法，聚焦在3X3的grid内实现了对未来状态的准确预测，尽管在复杂游戏中的实验结果不够满意，但是它容易泛化和方便训练的特征对是我们所期待看到的，对于实验的结果我们可以推广3X3至5X5来进一步实验，这种方法有一种好处在于尽管对未来的全局预测是不准确的，但是相较于全随机的预测，RHEA的性能提升了80%，内在的联系是尽管其评估的分数是不准确的，但是其评估的排名是有意义的，能作为一种优化输出的方法。  
   
 ---  
+[3]Ovalle, Alvaro, and Simon M. Lucas. "**Bootstrapped model learning and error correction for planning with uncertainty in model-based RL.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/abs/2004.07155)]  
+关键字：_Forward Model learning, RHEA, Multi-heading, Error correction, Bootstrapping_  
+  
+文章提出了一种前向模型学习方法，创新性的使用了bootstrapped的方法，利用ensemble来提高了学习的FM的准确性，且假设学习的FM一定存在错误，着重强调纠错机制，即产生的输出不满足约束条件时，可以根据ensemble来纠错，另外文章为了防止过拟合加入了Randomized Prior Function(随机先验函数)。实验结果证明该方法在应对随机变量上相较于无纠错机制的模型有明显的优势。  
+   
+---  
 # 博弈论  
 > 博弈论（game theory）往往在现代决策中扮演很重要的角色，也是现代哲学的一个分支，游戏AI的领域同样有学者研究如何利用AI去做出博弈论中的经典决策  
   
