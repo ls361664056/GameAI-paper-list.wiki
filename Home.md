@@ -1,147 +1,89 @@
-# GAMEAI学习paper清单推荐和记录,不断更新，欢迎交流  
-## Ps：顺序不重要，可以从中随意浏览，关键字是自己翻译的，有不准确的地方见谅    
-### mail adress：Yexin_jinqiangyutaisui@outlook.com  
----  
-[31]Hernandez D, Gbadamosi C T T, Goodman J, et al. **Metagame Autobalancing for Competitive Multiplayer Games**[C]//2020 IEEE Conference on Games (CoG). IEEE, 2020: 275-282.[[pdf](https://eprints.whiterose.ac.uk/162107/1/Autobalancing_CoG_paper_3_.pdf)]  
-关键字：_游戏更新，自动化平衡，AI测试，多人游戏_   
-  
-本文提出了一种基于希望设计的**抽象目标**（例如胜率，策略）来**自动更新符合预期目标的游戏参数系统**，文章采用了大量利用AI进行游戏比赛的方法来测试参数并以此来逼近更新目标，这应该是目前第一个提出游戏自动化平衡的文章，文中定义的系统虽然有**测试环境简单，时间消耗过大，黑盒子过程的特点**，但作为游戏自动化平衡更新测试的雏形，相信工业界和学术界都会在此基础上涌出更优秀的作品。  
-  
----  
-[32]Lucas, Simon M., Alexander Dockhorn, Vanessa Volz, Chris Bamford, Raluca D. Gaina, Ivan Bravi, Diego Perez-Liebana, Sanaz Mostaghim, and Rudolf Kruse. "**A local approach to forward model learning: Results on the game of life game.**" In 2019 IEEE Conference on Games (CoG), pp. 1-8. IEEE, 2019.[[pdf](https://arxiv.org/pdf/1903.12508)]    
-关键字：_前向模型，局部前向模型，随机森林，演化算法_   
-  
-文章提及了一种局部前向模型的设计方法，聚焦在3X3的grid内实现了对未来状态的准确预测，尽管在复杂游戏中的实验结果不够满意，但是它容易泛化和方便训练的特征对是我们所期待看到的，对于实验的结果我们可以推广3X3至5X5来进一步实验，这种方法有一种好处在于尽管对未来的全局预测是不准确的，但是相较于全随机的预测，RHEA的性能提升了80%，内在的联系是尽管其评估的分数是不准确的，但是其评估的排名是有意义的，能作为一种优化输出的方法。  
-  
----  
-[33]Bravi, Ivan, and Simon M. Lucas. "**Rinascimento: using event-value functions for playing Splendor**." In 2020 IEEE Conference on Games (CoG), pp. 283-290. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2006.05894)]  
-关键字：_通用算法, 事件价值函数, 超参数优化_  
-  
-在游戏中我们往往容易遇到**奖励函数稀疏**的情况，这种情况下近些年的做法是鼓励agent进行explore以发现未探索到的空间，而本文则提出了一种**事件价值函数**，在状态的变化中加入游戏事件的触发作为探索的奖励，文中通过实验证明了这种方法的**鲁棒性**和**应对噪声的稳定性**，并定义了**如何设计一个事件价值函数**，**对不同复杂度的事件的性能与计算资源进行比较**。相信这种事件奖励机制能够作为稀疏奖励的解决方案之一。  
-  
----  
-[34]Hauck, Eduardo, and Claus Aranha. "**Automatic Generation of Super Mario Levels via Graph Grammars.**" In 2020 IEEE Conference on Games (CoG), pp. 297-304. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_105.pdf)]  
-关键字：_Procedural Content Generation, 图形语法，超级马里奥_  
-  
-文章提出了一种基于**图形语法的PCG算法**，成功应用于马里奥游戏，简单来说**输入人类制造的level**，**输出程序生成的levels**。在人类建立的level中，程序会采用均匀采样的方式在场景中采样设定数量的非空白地点来作为初始起点，在起点的基础上进行扩张，一旦两个扩张的区域即将重合，将生成概念连接点，基于这个概念生成一个图形pattern用于后面的generation。从实验的结果来看，生成的levels具备了**可玩性和稳定性**的特点。但该算法只考虑了模式之间的可到达性，没有考虑模式内的可到达性，因此也会生成无法穿越的场景。同时未考虑一些特殊的穿行技巧例如马里奥吞食蘑菇后可以破除坚硬石块等。该算法已**目前开源**，[传送门](https://github.com/ehauckdo/mario)    
-  
----  
-[35]Gray, Robert C., Jichen Zhu, and Santiago Ontañón. "**Regression Oracles and Exploration Strategies for Short-Horizon Multi-Armed Bandits.**" In 2020 IEEE Conference on Games (CoG), pp. 312-319. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2102.05263.pdf)]  
-关键字：_多臂老虎机, 玩家建模, 机器学习, 线性回归, 强化学习, 基础算法_  
+**反馈或希望参与运维的可以发送至个人邮箱**  
+mail address：Yexin_jinqiangyutaisui@outlook.com  
+## **为什么要研究游戏AI呢：**  
+> 因为它很有趣~!!!!:P   
+> 因为游戏中的问题是现实问题的折射  
+> 由于游戏的算法永远不会被单单的几种算法所束缚   
 
-文章提出了**多臂老虎机问题在短期探索内新型解决方式**，在传统上我们一般认为UCB1是解决此类问题的最佳算法，但是文章基于现实世界的大多数情况对该问题做出了不同的假设，即认为**各个老虎臂之间是有相关性的**，**探索次数应该是有限的短期的**，且**现在的状态是受之前状态影响的**，因此该问题在一定程度上贴近了强化学习问题。文章提出了两种该类问题的模型，以及三种选择加强，分别是取消UCB1常数项C的**UCBT公式**以及**结合了线性回归的$\epsilon-greedy$以及$\epsilon-decreasing$算法**，尽管在理论中如果探索次数足够长，所有的探索算法的平均奖励应该会收敛至相同水平，但在短期探索内，**文中提出的算法均超越了UCB1**。非常值得查看。  
-  
+**引用Georgios N.Yannakakis and Julian Togelius 《Artificial Intelligence and Games》 中的话 [1]**  
+> 自AI的想法诞生以来，游戏一直为AI的研究过程提供助力。游戏不仅提出有趣且复杂的问题来供AI解决————例如去精通一个游戏；它们也为（人类，甚至机器）用户能够体验到的创意以及表达提供了一个画布。因此可以说，游戏是罕见的，是科学（解决问题）与艺术相碰撞并相互作用的领域，而这些因素也让游戏对于AI的研究来说成为一个独特并且优秀的环境。然而不仅是AI在游戏中提升，游戏也在AI研究中得到了发展。  
+ 
+## AI方法在游戏领域的应用范围
+> ![[modelinggameai]](https://github.com/ls361664056/GameAI-paper-list/blob/main/image/modelinggameai.png?raw=true)  
+> AI方法在游戏领域中的应用概览，图源自[1][[slide](http://gameaibook.org/wp-content/uploads/2016/10/AIandGamesBookFigures.pptx)]，表格结尾由本人翻译，该wiki大致会按照该方法分类。   
+> 因此在游戏中，除去进一步的细分，可以大致划分为以下的三个方向  
+> 1.[**利用AI去玩游戏**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E7%8E%A9%E6%B8%B8%E6%88%8F)  
+> 2.[**利用AI去为玩家建模**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E4%B8%BA%E7%94%A8%E6%88%B7%E5%BB%BA%E6%A8%A1)  
+> 3.[**利用AI去生成游戏内容**](https://github.com/ls361664056/GameAI-paper-list/wiki/%E7%94%A8AI%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F)  
+  值得强调的是，因为本人的水平有限，目前的细类划分可能并不能完全概括，同时由于本身的阅读顺序问题，导致了再列表中的paper没有具体的排序标准，因此读者可以根据自己的需求选择性阅读文章。汇总链接看右侧
 ---  
-[36]van Aanholt, Levi, and Rafael Bidarra. "**Declarative procedural generation of architecture with semantic architectural profiles.**" In 2020 IEEE Conference on Games (CoG), pp. 351-358. IEEE, 2020.[[pdf](https://ieee-cog.org/2020/papers/paper_129.pdf)]  
-关键字：_Procedural Content Generation, 建筑, 瓦片单元解决器_  
-  
-本文提出一种城市内3D建筑的**PCG**方法，通过对5X5X4的单元瓦片的组合，输入空间尺寸的定义，和标签的叙事表达，**该方法可以可控的有效的生成连通性的建筑空间**，通过瓦片集，连通域，与连通约束条件的定义方法构成shape集，在由shape进一步递归生成建筑模型。  
-  
----  
-[37]Gaina, Raluca D., Diego Perez-Liebana, Simon M. Lucas, Chiara F. Sironi, and Mark HM Winands. "**Self-adaptive rolling horizon evolutionary algorithms for general video game playing.**" In 2020 IEEE Conference on Games (CoG), pp. 367-374. IEEE, 2020. [[pdf](https://ieee-cog.org/2020/papers/paper_137.pdf)]  
-关键字：_RHEA,在线学习，超参数自学习，调整器设计_   
-
-文章在RHEA（Rolling Horizon Evolutionary algorithms）的基础上对其进行改动，原先该算法尽管已经具有强大的泛化能力，但其超参数例如突变的方式是在其学习过程中不可改变的，往往需要实验者大量实验后手动选择，文章对这种情况做出了算法改动，**使算法在评估过程中可以进行参数改动**的评估，并利用新产生的后代之间的fitness差值作为变动参数的新score。并就在这个基础上**提出了五种参数调整器用于参与RHEA的参数选择过程**。文中在18种GVGAI games上测试了这些调参器，并由此**得出了一些有趣的RHEA策略分析结果**，例如mutation的方法和概率的选择。该方法的提出也一定程度上顺应了AI自调参的设计理念，非常推荐对EA感兴趣的朋友去阅读。  
-  
----  
-[38]Moallem, Jonathan D., and William L. Raffe. "**A Review of Agency Architectures in Interactive Drama Systems.**" In 2020 IEEE Conference on Games (CoG). IEEE, 2020.[[pdf](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9231655)]
-
-关键字：_交互剧情系统, 交互剧情, 智能体结构, 综述, 推进_
-
-本文是一篇**综述**类型的文章。首先按照时间线，从90年代的故事剧情生成开始介绍，到后来的交互式剧情系统，再到后面的交互剧情中的智能体，讲述了该领域的**背景**，和一些专有名词的定义。然后介绍了交互式剧情系统的**分类**，按照作者对剧情推进控制的多少，将其分为中心式，去中心式和混合式，同时论述了不同方法的优缺点。
-  
----  
-[39]Perez-Liebana, Diego, Muhammad Sajid Alam, and Raluca D. Gaina. "**Rolling Horizon NEAT for General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 375-382. IEEE, 2020.[[pdf](https://arxiv.org/abs/2005.06764)][[code](https://github.com/GAIGResearch/rhNEAT/)]  
-关键字：_神经网络，EA，拓补结构改变，RHEA_  
-  
-NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使用**的一种方法，即**通过EA的方式来改变NN的权重以及拓补结构**。文章将这种方法**与RHEA结合**，由此产生了新的**在线学习方法rhNEAT**，在rhNEAT中每一个individual的gene表示NN的encoding，即权重和连接方式，其突变方式采用了NEAT中定义的突变方式，包括**NN拓补结构，权重的改变**。即rhNETA包含了两重演化，包括节点网络以及外部个体之间的演化。实验的结果表明该方法在**应对复杂游戏特征时（例如稀疏奖励，欺诈奖励）具有比简单的RHEA或MCTS更具优势**，但其**总体胜率并无明显优势**。  
-  
----  
-[40]Justesen, Niels, Miguel González-Duque, Daniel Cabarcas, Jean-Baptiste Mouret, and Sebastian Risi. "**Learning a behavioral repertoire from demonstrations.**" In 2020 IEEE Conference on Games (CoG), pp. 383-390. IEEE, 2020.[[pdf](https://arxiv.org/abs/1907.03046)]  
-关键字:_星际争霸2, 模仿学习, 在线调整_  
-  
-文章对模仿学习做出了一种简单的加强，即**在输入端另外添加了n个输入node输入behavior feature**，并且利用t-distributed Stochastic Neighbor Embedding(t-SNE)对设定的behavior feature做降维处理。由此创建**可控制的不同玩法风格的agent**，并**与简单的IL agent相比具有明显的胜率优势**。  
-  
----  
-[41]Balla, Martin, Simon M. Lucas, and Diego Perez-Liebana. "**Evaluating Generalisation in General Video Game Playing.**" In 2020 IEEE Conference on Games (CoG), pp. 423-430. IEEE, 2020.[[pdf](https://arxiv.org/abs/2005.11247)]  
-关键字：_深度强化学习，泛化，GVGAI_  
-  
-文章研究在**GVGAI环境下DRL agent的泛化性研究**，对比了A2C与A3C，文章采用了三种Agent来测试GVGAI，分别是**A2C,GAP,PopArt**。在各类游戏中使用了单一难度或两种难度的关卡进行训练，用以测试在不同难度的关卡下agent的表现。分析可以得出DRL agent的一些泛化性特点以及不同训练数据对其的支撑。  
-  
----  
-[42]K. Czechowski, T. Odrzygóźdź, M. Zbysiński, M. Zawalski, K. Olejnik, Y. Wu, Ł. Kuciński, and P. Miłoś, “**Subgoal search for complex reasoning tasks**,” arXiv.org, 25-Aug-2021. [[pdf](https://arxiv.org/abs/2108.11204)].  
-关键字:_次级目标, 推理, 路径规划，增强学习_
-
-文章基于人类在完成最终目标前会先达成数个小目标的思考模式，开发出了一个名为k-th step ahead subgoal（KSubS）的方法。用次级目标可以有效减少search space，引出高层级检索图表，提高检索效率。
-
-该方法有四个元件: 规划器，次级目标生成器，低层级政策，价值函数。
-* 规划器：本文实施了了MCTS以及BestFS两种方法。此元件用于检索由次级目标引出的路径图表。
-* 次级目标生成器：基于transformer的自回归(AutoRegressive)模型，经过使用专家级数据的被监督学习，可以产生数个距离当前state k-step远的次级目标。
-* 低层级政策：用于生成从当前state到次级目标的行为序列。如果次级目标不可到达，会返还空的行为序列。此元件用于修剪生成的次级目标集合。
-* 价值函数：给予每一个state一个价值。此价值基于该state距离解答(solution)的距离。
-
-KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark for Theorem Proving中展现出比明显高于MCTS或BestFS单独应用的成功率。
-
-然而，该方法在使用上有数个制约，其结果的质量会受制于训练的数据的质量以及在生成次级目标后，state space的质量。
-  
----  
-[43]Pfau, Johannes, Antonios Liapis, Georg Volkmar, Georgios N. Yannakakis, and Rainer Malaka. "**Dungeons & replicants: automated game balancing via deep player behavior modeling.**" In 2020 IEEE Conference on Games (CoG), pp. 431-438. IEEE, 2020.[[pdf](http://antoniosliapis.com/papers/dungeons_and_replicants_automated_game_balancing_via_deep_player_behavior_modeling.pdf)]  
-关键字：_自动游戏测试, 平衡化, 深度学习, 生成性用户模型, 模仿学习, video games_  
-  
-文章主要提出了一种**玩家模型**，**根据玩家之前的释放技能与敌我状态来预测下一个动作模型**，实验场景**基于Aion永恒之塔**，数据由两百多位各类游戏职业玩家的6个月游戏数据为代表。根据该方法来检测战斗中这类技能组合的概率。同时提出了玩家熟练度评估函数。并由这种**玩家模型，在1对1的大量场景中进行agents之间对战**，使用玩家熟练度评估函数来得到各个职业的评分，以此来调整更新的方向。确保一定的游戏平衡性。  
-  
----  
-[44]Pleines, Marco, Jenia Jitsev, Mike Preuss, and Frank Zimmer. "**Obstacle Tower Without Human Demonstrations: How Far a Deep Feed-Forward Network Goes with Reinforcement Learning.**" In 2020 IEEE Conference on Games (CoG), pp. 447-454. IEEE, 2020.[[pdf](https://arxiv.org/abs/2004.00567)]  
-关键字:_深度强化学习, 3D游戏, 泛化性实验_  
-  
-在本文中，一种**无人类知识的深度前馈网络被应用于3D游戏的测试当中**(OB,该游戏每年都会举办agent比赛来测试泛化性)，文章很好的叙述了在3D游戏中应用DRL的可能性，并提出了**易于复现的简单前馈网络**，且**对连续的多动作分支做出了很好的示范**，但是网络存在进一步调整的空间，例如引入LSTM等记忆单元来提高agent的动作合理性，增强游戏状态的输入等。结果证明agent具有一定的泛化性和复杂动作实现可能性，但其对于游戏状态仍然不够敏感，只具有短期的记忆能力。  
-  
----  
-[45] Feng, Andrew, and Andrew S. Gordon. "**Recognizing Multiplayer Behaviors Using Synthetic Training Data.**" In 2020 IEEE Conference on Games (CoG), pp. 463-470. IEEE, 2020. [[pdf](https://people.ict.usc.edu/~gordon/publications/COG2020.PDF)]  
-关键字:_监督学习，合成数据，数据加强，玩家模式识别_  
-  
-文章讨论了在**多单位游戏中单位阵型的模式识别方法**，该方法可以用于游戏运行过程中的数据产生于收集。文章的亮点在于所有的训练数据均基于合成数据，数据的处理流程如下：  
-> 1. 利用domain knowledge设定阵型的种类  
-> 2. 利用agents上下帧的位置向量合成简单的黑白矢量图  
-> 3. 对得到的矢量图进行旋转，扩充，缩放，噪声等数据加强处理  
-> 4. 利用ResNet/EfficientNet/Ensemble去训练模型  
-  
-该方法在游戏运行的测试集中取得了85%左右的精确率，证明了该合成方法与数据加强的的有效性。  
-  
----  
-[46]Kanervisto, Anssi, Christian Scheller, and Ville Hautamäki. "**Action space shaping in deep reinforcement learning.**" In 2020 IEEE Conference on Games (CoG), pp. 479-486. IEEE, 2020.[[pdf](https://arxiv.org/pdf/2004.00980.pdf)]  
-关键字：_视频游戏, 强化学习, 深度学习, 动作空间, 重塑_  
-  
-文章探索了**强化学习的动作空间定义方法**，探索了对于**连续动作，多动作分支，多离散动作的处理方法与实验数据对比**，文章研究的方法如下：  
-> 1. Remove actions, 移除不必要的动作，来减少动作的选择  
-> 2. Discretize continuous actions， 将连续的空间离散化，例如鼠标的移动等  
-> 3. Convert multi-discrete actions to discrete， 将多个离散动作分支利用组合的方式简化到单个空间  
-
-实验从数据上验证了以上离散方法的鲁棒性，更进一步的研究方向是在强化学习的过程中自动减少离散动作空间。   
-  
----  
-[47]Summerville, Adam, Sam Snodgrass, Matthew Guzdial, Christoffer Holmgård, Amy K. Hoover, Aaron Isaksen, Andy Nealen, and Julian Togelius. "**Procedural content generation via machine learning (PCGML).**" IEEE Transactions on Games 10, no. 3 (2018): 257-270. [[pdf](https://arxiv.org/abs/1702.00539)]  
-关键字: _PCG，机器学习，综述，人工智能, 设计工具, 数据 reprensentation, 模式分析_  
-  
-本文是**近年来对PCGML最详尽的总结**，大量PCGML的研究也在本文提出的future work上进一步被提出与实现。总而言之，**本文对PCG的地位犹如CNN之于DNN**，是**PCG研究上的里程碑**。文章对当时的应用于**PCG的ML方法与应用**，**数据的representation方式**做出了总结，以及提出了**PCGML的限制和outlook**。大致的PCGML数据代表方式与训练方法总结如下：  
-> 1. 数据representation：
->> * Sqquences: 利用顺序的向量来作为输入(输出)数据  
->> * Grid: 使用2D的网格结构来作为输入(输出)数据  
->> * Graph： 使用原始图像作为输入(输出)数据  
->
-> 2. PCGML训练方法：  
->> * Backpropagation: 利用反向传播作为训练NN的方法来  
->> * Evolution: 使用演化计算方法来训练NN或是直接生成结果  
->> * Frequency Count：使用统计学与马尔科夫链变种来计算概率  
->> * Expectation Maximization: 利用EA算法来训练无监督学习模型  
->> * Matrix Factorization： 矩阵因子化是一种数学方法来将输入的矩阵分解到更低维度的方法  
+## **前置知识：**  
+* 机器学习（Machine Learning）：如果没有机器学习基础，去看paper会很吃力，至少要对机器学习中的名称要敏感，这样也好在遇到不懂的算法时去查看知识。强烈推荐不懂或补充知识的时候看英文书**Machine Learning A Probabilistic Perspective by Kevin P. Murphy**[[pdf](http://noiselab.ucsd.edu/ECE228/Murphy_Machine_Learning.pdf)]，中文的入门推荐看去b站上看**吴恩达**老师的视频[[b站链接](https://www.bilibili.com/video/BV164411b7dx?from=search&seid=12104209218672385353&spm_id_from=333.337.0.0)]  
+* 必要的深度学习模型（DeepLearning）：如果机器学习可以似懂非懂的来接触，那深度学习必要基础应该是必备的，主要是目前深度强化学习的应用，以及游戏场景生成中深度学习的应用。必要的模型**CNN、DNN、GAN**，其余的可以遇到后再返回去看模型。  
+* 强化学习（Reinforcement Learning）：强化学习起源于计算机学家受心理学的启发，主要是通过在迭代中不断反馈下一阶段的reward来更新agent的policy。这对于学习游戏AI的朋友来说绝对是必备知识了，想学习的推荐**台大李宏毅老师的视频**[[b站链接](https://www.bilibili.com/video/BV1UE411G78S?from=search&seid=8858788133826333100&spm_id_from=333.337.0.0)]，**书籍《Reinforcement Learning:An Inroduction》**[[pdf](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)]，[[中文版京东链接](https://item.jd.com/12696004.html)]，进阶可以访问**由openAI团队整理的强化学习核心文章**[[链接](https://spinningup.openai.com/en/latest/spinningup/keypapers.html)]，再附上外国小哥higgsfield的**深度强化学习DQN等网络的pytorch实现**[[github链接](https://github.com/higgsfield/RL-Adventure)]  
+* 蒙特卡洛树搜索（Monte Carlo Tree Search(MCTS)）:这可能是游戏有区别于人工智能其余领域的知识，在棋牌类游戏中蒙特卡洛树搜索被广泛应用，Alphago就是DL与MCTS的结合，想学习的朋友可以看这篇paper，Browne CB, Powley E, Whitehouse D, Lucas SM, Cowling PI, Rohlfshagen P, Tavener S, Perez D, Samothrakis S, Colton S. **A survey of monte carlo tree search methods.** IEEE Transactions on Computational Intelligence and AI in games. 2012 Feb 3;4(1):1-43. [[pdf](http://www.incompleteideas.net/609%20dropbox/other%20readings%20and%20resources/MCTS-survey.pdf)] 
+* 演化算法（evolutionary algorithm）：同蒙特卡洛搜索树，演化算法相较而言可能更容易理解，演化算法是演化计算领域一个重要算法，该算法在游戏生成器和战斗AI领域有大量的应用，不同于基于梯度的局部优化方法，EA是全局优化方法，在AlphaStar(谷歌用来打星际的agent)里用到了大量的演化计算思想，推荐看我导师Diego的这篇paper，Gaina RD, Devlin S, Lucas SM, Perez D. **Rolling horizon evolutionary algorithms for general video game playing.** IEEE Transactions on Games. 2021 Feb 18.[[pdf](https://arxiv.org/pdf/2003.12331.pdf)]  
 
 ---  
-[48]Ovalle, Alvaro, and Simon M. Lucas. "**Bootstrapped model learning and error correction for planning with uncertainty in model-based RL.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/abs/2004.07155)]  
-关键字：_Forward Model learning, RHEA, Multi-heading, Error correction, Bootstrapping_  
-  
-文章提出了一种前向模型学习方法，创新性的使用了bootstrapped的方法，利用ensemble来提高了学习的FM的准确性，且假设学习的FM一定存在错误，着重强调纠错机制，即产生的输出不满足约束条件时，可以根据ensemble来纠错，另外文章为了防止过拟合加入了Randomized Prior Function(随机先验函数)。实验结果证明该方法在应对随机变量上相较于无纠错机制的模型有明显的优势。  
-   
----  
+## 特别重要书本/paper/知识  
+<table><tr>
+<td><img src=https://ebookscart.com/wp-content/uploads/2018/02/Artificial-Intelligence-and-Games-PDF-Download.jpg border=0></td>
+<td><img src=https://img9.doubanio.com/view/subject/l/public/s33725014.jpg border=0 alt="drawing" width="185"></td>
+</tr></table>  
 
+* Yannakakis G N, Togelius J. **Artificial intelligence and games**[M]. Springer, 2018.    
+堪称游戏AI算法的圣经《Artificial Intelligence and games》，本人对这本书推崇至极，还是推荐读英文：[[pdf](http://gameaibook.org/book.pdf)],中文版名为《人工智能与游戏》[[京东链接](https://item.jd.com/12796902.html?cu=true)]    
+
+*  **Mnih, Volodymyr, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. "Playing atari with deep reinforcement learning." arXiv preprint arXiv:1312.5602 (2013).**[[pdf](https://arxiv.org/abs/1312.5602)]   
+这篇paper是(Deep Q-learning Networdk)**DQN的发表paper**，是任何一个强化学习学习者必读的paper~  
   
+  
+* LSTM(Long Short term menmory)  
+因为原文真的很长，这里推荐**陈诚老师写的知乎专栏**[[知乎链接](https://zhuanlan.zhihu.com/p/32085405)],写的真的很清晰，推荐不了解LSTM的小伙伴去看看~  
+  
+* AC框架(Actor-Critic)  
+AC框架是目前较主流的强化学习结构，输出策略与分数，推荐去看**知乎专栏白话强化学习**[[知乎链接](https://zhuanlan.zhihu.com/p/110998399)],还有突然发现的**刘建平老师的宝藏教程**[[链接](https://www.cnblogs.com/pinard/p/10272023.html)]，再附上国外小哥higgsfield写的**pytorch的全代码实现，包括ppo等**[[github链接](https://github.com/higgsfield/RL-Adventure-2)]  
+  
+* Schulman J, Wolski F, Dhariwal P, et al. **Proximal policy optimization algorithms**[J]. arXiv preprint arXiv:1707.06347, 2017.[[pdf](https://arxiv.org/pdf/1707.06347)]  
+也是大名鼎鼎的PPO算法，基础的损失函数改进支持off-policy的强化学习，并使其性能提升巨大，目前该算法已经是openAI的baseline算法。  
+看完原文之后推荐看**魏思齐老师写的PPO详解**[[知乎链接](https://zhuanlan.zhihu.com/p/66302483)]，以及上文提及的国外小哥higgsfield写的**pytorch的全代码实现，包括ppo等**[[github链接](https://github.com/higgsfield/RL-Adventure-2)]   
+  
+* 模拟学习（imitation learning）
+为了使agent在游戏的过程中表现得和人类玩家类似，模拟学习是目前国内游戏公司的主要应用研究方向之一，中文版推荐阅读由南京大学，香港中文大学（深圳）的许天，李子牛，俞扬撰写的《模拟学习简洁教程》，首页放有[[pdf](https://github.com/ls361664056/GameAI-paper-list/blob/main/Imitation_Learning.pdf)]。  
+  
+---  
+## 开源游戏AI测试平台/ CoG/AIIDE游戏AI赛事    
+
+| 测试平台名      | 简述 |获取方式|
+| ----------- | ----------- | ----------- |
+| Snake Game AI      | 《贪吃蛇》，一款非常经典的童年游戏，也是CoG指定的入门级游戏AI测试平台   | [[github](https://github.com/BeLuckyDaf/snakes-game-tutorial)] |  
+|The Space War|《太空入侵者》，简单的桌面小游戏|[[github](https://github.com/AlexLGr/SpaceInvaders2021)]|  
+|Bot Bowl|《怒火橄榄球》，是一款完全可观察的、随机的、回合制的现代风格桌面游戏|[[参考页面](https://njustesen.github.io/ffai/)]|  
+|Carle's Game|《细胞自动机（CA）模拟器》，CARLE是Carle's Game的环境名称，代表细胞自动机强化学习环境，支持任意的 "生命游戏"|[[github](https://github.com/rivesunder/carles_game)]/[[参考页面](https://rivesunder.github.io/carle/)]|  
+|ColorShapeLinks|类似于多色彩的五子棋棋盘游戏|[[github](https://videojogoslusofona.github.io/color-shape-links-ai-competition/)]|  
+|Dota2|《Dota2》，现代最成功的moba游戏之一，dota2 5V5 framework提供了设计DOTA2AI的途径,并在2021年支持了第一届5V5 AI比赛|[[参考页面](https://games.mau.se/research/the-dota2-5v5-ai-competition/)]|  
+|FightingICE|街机游戏的战斗AI设计，同时也可以在openAI的gym中找到API|[[参考页面](https://www.ice.ci.ritsumei.ac.jp/~ftgaic/)]|  
+|General Strategy Game AI|《Stratega》是一款被设计为通用策略类游戏的AI设计平台，提供了丰富的游戏模式|[[github](https://gaigresearch.github.io/afm/competition/)]|  
+|General video game AI|《GVGAI》收录了大量通用视频游戏，是大量游戏AI论文研究的首选，是测试AI方法的泛化性的上佳选择| [[参考页面](https://aingames.cn/gvgai/cog2021/organiser.html)] |  
+|Tactile Games|《消消乐游戏》，2021年的CoG也举办了此类型的AI比赛，详情请参照链接| [[参考页面](https://aicompetition.tactilegames.com/about/)] |  
+|Ludii|《Ludii》与GVGAI，GSGAU相似，集成了大量的棋盘类游戏，例如中国象棋|[[github](https://github.com/Ludeme/LudiiAICompetition)]|  
+|microRTS|《microRTS AI》是简化RTS游戏的集成框架，用于研究RTS游戏例如星际争霸的细微方面|[[参考页面](https://sites.google.com/site/micrortsaicompetition/home)]|  
+|StarCraft|《星际争霸》也是被广泛应用于测试现代AI的框架，详情请参照链接|[[参考页面](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/index.shtml)]|  
+|Legends of Code and Magic|策略卡牌游戏（类似炉石传说）的测试平台之一，详情请参照链接|[[github](https://github.com/acatai/Strategy-Card-Game-AI-Competition)]|  
+|Angry Birds|《愤怒的小鸟》，在《在超级马里奥》之后，愤怒的小鸟成为了PCG新的更适合的测试平台，详情请参照链接|[[参考页面](http://aibirds.org/)]|  
+|Obstacle Tower Environment|OT是近期提出的3D类型闯关游戏，每年都会举办相应的比赛，对agent的泛化性要求很高，其挑战难度会随着tower的高度增加逐渐递增|[[github](https://github.com/Unity-Technologies/obstacle-tower-env)]|
+---  
+## agent设计思路图  
+![[Solver]](https://github.com/ls361664056/GameAI-paper-list/blob/main/AIproblem.png?raw=true)  
+可以作为设计AI玩游戏时的一种设计思路,在目前模型不可得的情况下，大多数学习者都转向了使用深度强化学习作为端到端的设计方法,图源[2]
+  
+---  
+## 主要贡献者  
+[@ls361664056](https://github.com/ls361664056)  
+[@JiangM-C](https://github.com/JiangM-C) 
+
+---  
+## Reference  
+
+[1]Yannakakis, Georgios N., and Julian Togelius. Artificial Intelligence and Games. Springer, 2018.  
+[2]Paulo Rauber. lecture 10 slides. Artificial Intelligence in Games. QMUL EECS. 2020
