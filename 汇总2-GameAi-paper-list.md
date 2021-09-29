@@ -137,5 +137,14 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 >> * Matrix Factorization： 矩阵因子化是一种数学方法来将输入的矩阵分解到更低维度的方法  
 
 ---  
+[48]Ovalle, Alvaro, and Simon M. Lucas. "**Bootstrapped model learning and error correction for planning with uncertainty in model-based RL.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/abs/2004.07155)]  
+关键字：_Forward Model learning, RHEA, Multi-heading, Error correction, Bootstrapping_  
   
+文章提出了一种前向模型学习方法，创新性的使用了bootstrapped的方法，利用ensemble来提高了学习的FM的准确性，且假设学习的FM一定存在错误，着重强调纠错机制，即产生的输出不满足约束条件时，可以根据ensemble来纠错，另外文章为了防止过拟合加入了Randomized Prior Function(随机先验函数)。实验结果证明该方法在应对随机变量上相较于无纠错机制的模型有明显的优势。  
+   
+---  
+[49]Mouret, Jean-Baptiste, and Jeff Clune. "**Illuminating search spaces by mapping elites.**" arXiv preprint arXiv:1504.04909 (2015).[[pdf](https://arxiv.org/pdf/1504.04909.pdf)]  
+关键字：_基础算法，照明算法，MAP-elites，高维度，抽象低维空间，EA_  
+  
+本文是演化计算领域一篇**非常经典**的文章，定义了**MAP-Elites**算法，该算法**吸收了EA的演化特征**，初始随机生成高维的参数空间序列，并**将该高维空间的整体序列投射到低维度的特征空间**，不同序列可以投射到相同的特征空间点，每个特征空间点使用最高的高维空间fitness值。该方法的**设计相当简单**，但**其性能和精确度与vanilla EA比有巨大的优势**。  
   
