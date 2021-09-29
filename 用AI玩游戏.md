@@ -146,6 +146,13 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 实验从数据上验证了以上离散方法的鲁棒性，更进一步的研究方向是在强化学习的过程中自动减少离散动作空间。   
   
 ---  
+[24]Mouret, Jean-Baptiste, and Jeff Clune. "**Illuminating search spaces by mapping elites.**" arXiv preprint arXiv:1504.04909 (2015).[[pdf](https://arxiv.org/pdf/1504.04909.pdf)]  
+关键字：_基础算法，照明算法，MAP-elites，高维度，抽象低维空间，EA_  
+  
+本文是演化计算领域一篇**非常经典**的文章，定义了**MAP-Elites**算法，该算法**吸收了EA的演化特征**，初始随机生成高维的参数空间序列，并**将该高维空间的整体序列投射到低维度的特征空间**，不同序列可以投射到相同的特征空间点，每个特征空间点使用最高的高维空间fitness值。该方法的**设计相当简单**，但**其性能和精确度与vanilla EA比有巨大的优势**。  
+  
+
+---  
 # 游戏测试  
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
   
