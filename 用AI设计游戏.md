@@ -57,3 +57,9 @@
 >> * Matrix Factorization： 矩阵因子化是一种数学方法来将输入的矩阵分解到更低维度的方法  
 
 ---  
+[9]González-Duque, Miguel, et al. "**Finding Game Levels with the Right Difficulty in a Few Trials through Intelligent Trial-and-Error.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/abs/2005.07677)]  
+关键字：_动态难度调节，贝叶斯优化，MAP-elites算法，智能试错_  
+  
+文章**对动态难度调节提出了更加抽象的解释**，将地图紧凑性，敌人密集度等抽象不易衡量的概念**使用MAP-elites进行投射估计**，并利用鲁棒性强的不同类型bot的胜率来衡量难度，并**利用贝叶斯优化最大程度减少实验的次数**，将胜率向60%靠近。  
+  
+---  
