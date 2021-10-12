@@ -146,10 +146,18 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 [49]Mouret, Jean-Baptiste, and Jeff Clune. "**Illuminating search spaces by mapping elites.**" arXiv preprint arXiv:1504.04909 (2015).[[pdf](https://arxiv.org/pdf/1504.04909.pdf)]  
 关键字：_基础算法，照明算法，MAP-elites，高维度，抽象低维空间，EA_  
   
-本文是演化计算领域一篇**非常经典**的文章，定义了**MAP-Elites**算法，该算法**吸收了EA的演化特征**，初始随机生成高维的参数空间序列，并**将该高维空间的整体序列投射到低维度的特征空间**，不同序列可以投射到相同的特征空间点，每个特征空间点使用最高的高维空间fitness值。该方法的**设计相当简单**，但**其性能和精确度与vanilla EA比有巨大的优势**。 
- 
----    
+本文是演化计算领域一篇**非常经典**的文章，定义了**MAP-Elites**算法，该算法**吸收了EA的演化特征**，初始随机生成高维的参数空间序列，并**将该高维空间的整体序列投射到低维度的特征空间**，不同序列可以投射到相同的特征空间点，每个特征空间点使用最高的高维空间fitness值。该方法的**设计相当简单**，但**其性能和精确度与vanilla EA比有巨大的优势**。  
+  
+---  
 [50]González-Duque, Miguel, et al. "**Finding Game Levels with the Right Difficulty in a Few Trials through Intelligent Trial-and-Error.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/abs/2005.07677)]  
 关键字：_动态难度调节，贝叶斯优化，MAP-elites算法，智能试错_  
   
 文章**对动态难度调节提出了更加抽象的解释**，将地图紧凑性，敌人密集度等抽象不易衡量的概念**使用MAP-elites进行投射估计**，并利用鲁棒性强的不同类型bot的胜率来衡量难度，并**利用贝叶斯优化最大程度减少实验的次数**，将胜率向60%靠近。  
+  
+---  
+[51]Nikolakaki, Sofia Maria, et al. "**Competitive balance in team sports games.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/pdf/2006.13763.pdf)]  
+关键字：_匹配算法, 游戏平衡, 多人在线, 机器学习_  
+  
+文章提出了一种轻量的匹配平衡模型，利用精心挑选抽象出的**玩家，玩家队伍，以及匹配三个层次特征**使用轻量的**线性模型**得到了不错的预测效果(**近乎神经网络的预测精确度**)，同时**推理速度提高了将近10倍**。  
+  
+---  
