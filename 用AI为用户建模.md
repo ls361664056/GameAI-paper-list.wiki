@@ -1,4 +1,4 @@
-# 用户模型  
+# 用户画像  
 > 在游戏开发商/发行商的眼中，得知游戏用户本身的爱好与倾向并以此设计出下一步更新的计划或策划新的产品远远比研究一个超过设计一个超越人类水平的agent重要。同时对于玩家而言，用户画像技术的应用也往往能提升游戏体验感。因此大量围绕用户建模的工作和研究由此展开。
 ---  
 [1]Zhao Shiwei, Runze Wu, Jianrong Tao, Manhu Qu, Hao Li, and Changjie Fan. "**Multi-source Data Multi-task Learning for Profiling Players in Online Games.**" In 2020 IEEE Conference on Games (CoG), pp. 104-111. IEEE, 2020.  
@@ -60,7 +60,14 @@
   
 该方法在游戏运行的测试集中取得了85%左右的精确率，证明了该合成方法与数据加强的的有效性。  
   
+---
+[10]Nikolakaki, Sofia Maria, et al. "**Competitive balance in team sports games.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[pdf](https://arxiv.org/pdf/2006.13763.pdf)]  
+关键字：_匹配算法, 游戏平衡, 多人在线, 机器学习_  
+  
+文章提出了一种轻量的匹配平衡模型，利用精心挑选抽象出的**玩家，玩家队伍，以及匹配三个层次特征**使用轻量的**线性模型**得到了不错的预测效果(**近乎神经网络的预测精确度**)，同时**推理速度提高了将近10倍**。  
+
 ---  
+
 # 为Agent建模  
 > 我们一般很难解释Agent的性格和行为，因为AI算法的黑盒子特性，但是通过一些第三方的方法，我们可以脱离算法本身去评估分析他们。  
 ---  
