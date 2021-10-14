@@ -161,3 +161,9 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 文章提出了一种轻量的匹配平衡模型，利用精心挑选抽象出的**玩家，玩家队伍，以及匹配三个层次特征**使用轻量的**线性模型**得到了不错的预测效果(**近乎神经网络的预测精确度**)，同时**推理速度提高了将近10倍**。  
   
 ---  
+[52]Bulitko, Vadim. "**Evolving Initial Heuristic Functions for Agent-Centered Heuristic Search.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. [[IEEE xplore](https://ieeexplore.ieee.org/document/9231637)]  
+关键字：_演化计算，启发式函数演化，寻路_  
+  
+本文对A*等寻路算法中使用的**启发式函数**进行了**演化实验**，传统意义上，曼哈顿距离，欧几里何距离等简单的启发式函数被广泛的应用在寻路系统中，但由于地图的变化，其**启发式搜索的函数值并不一定是最优函数**，因此在不同的地图下实时寻路系统往往会存在一种更优的启发式函数，本文使用了基础的LRTA *作为检验启发式函数的实时寻路算法来检测启发式函数的平均耗时。并**将启发式函数的运算操作抽象成了语法树**，来利用演化算法向最优化发展。  
+  
+---  
