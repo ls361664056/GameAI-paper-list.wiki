@@ -66,7 +66,7 @@
 [10]Lin, Z., M.O.Riedl. "**A Framework for Plug-and-Play Controllable Story Generation with Sketches.**" 2021 Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.[[pdf](https://ojs.aaai.org/index.php/AIIDE/article/download/18891/18656/22657)]  
 关键字：_即插即用, 预训练语言模型, PCG_  
   
-本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有一下好处：
+本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有以下好处：
 1. 可以在任何语言模型的逻辑输出做工作
 2. 通过允许连续的向着特定的控制代码转变，促进对生成句子的精细控制
 3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
