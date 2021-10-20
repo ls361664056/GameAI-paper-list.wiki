@@ -62,4 +62,13 @@
   
 文章**对动态难度调节提出了更加抽象的解释**，将地图紧凑性，敌人密集度等抽象不易衡量的概念**使用MAP-elites进行投射估计**，并利用鲁棒性强的不同类型bot的胜率来衡量难度，并**利用贝叶斯优化最大程度减少实验的次数**，将胜率向60%靠近。  
   
+---    
+[10]Lin, Z., M.O.Riedl. "**A Framework for Plug-and-Play Controllable Story Generation with Sketches.**" 2021 Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.[[pdf](https://ojs.aaai.org/index.php/AIIDE/article/download/18891/18656/22657)]  
+关键字：_即插即用, 预训练语言模型, PCG_  
+  
+本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有一下好处：
+1. 可以在任何语言模型的逻辑输出做工作
+2. 通过允许连续的向着特定的控制代码转变，促进对生成句子的精细控制
+3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
+  
 ---  
