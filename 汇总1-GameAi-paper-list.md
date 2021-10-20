@@ -182,3 +182,13 @@
 关键字：_火箭传说, 电竞, 玩家分析与模型化, 模式发掘, 监督学习_  
 文章提出了一种**玩家匹配系统**，并在火箭传说中实现了该算法。在众多电子竞技游戏因为受到匹配机制饱受差评的市场氛围下，文章的算法可以是非常有价值了。文中将基于时间序列的玩家胜负率匹配机制加入了玩家在**游戏内技能掌握与释放情况**的因子。文章给出了**技能组合释放的数据处理，加强，标签与模式编码方法**，其中模式挖掘的代码已经开源可以得到---[传送门](https://github.com/Romathonat/RocketLeagueSkillsDetection)。并采用了多种直观的实验测试方法，实验方法值得借鉴与参考。  
   
+---  
+[31]Lin, Z., M.O.Riedl. "**A Framework for Plug-and-Play Controllable Story Generation with Sketches.**" 2021 Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.[[pdf](https://ojs.aaai.org/index.php/AIIDE/article/download/18891/18656/22657)]  
+关键字：_即插即用, 预训练语言模型, PCG_  
+  
+本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有以下好处：
+1. 可以在任何语言模型的逻辑输出做工作
+2. 通过允许连续的向着特定的控制代码转变，促进对生成句子的精细控制
+3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
+  
+---   
