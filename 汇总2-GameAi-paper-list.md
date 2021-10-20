@@ -174,4 +174,13 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 实验结果表明**DouZero比之前所有斗地主AI都要强，并且高于人类平均水平**。相较于之前的AI针对斗地主的难点做出各种trick，本文使用神经网络以及并行演员机制加强传统MC方法得到DMC，此方法可以说一力降十会，颇有种大道至简的感觉。MC方法不被看好主要有两点1.需要完整episode（必须到终点）。 2.方差较大。 对于斗地主来说第一点不是问题，针对第二点作者使用多进程采样来弥补，**加强后的MC方法比当前流行的强化学习算法效果要好**。这也是作者想表达的思想：简单的方法在特定的任务上可以取得很好的效果。
 
 ---
+[54]Lin, Z., M.O.Riedl. "**A Framework for Plug-and-Play Controllable Story Generation with Sketches.**" 2021 Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.[[pdf](https://ojs.aaai.org/index.php/AIIDE/article/download/18891/18656/22657)]  
+关键字：_即插即用, 预训练语言模型, PCG_  
+  
+本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有以下好处：
+1. 可以在任何语言模型的逻辑输出做工作
+2. 通过允许连续的向着特定的控制代码转变，促进对生成句子的精细控制
+3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
+  
+--- 
 
