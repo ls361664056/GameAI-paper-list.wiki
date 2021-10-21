@@ -1,5 +1,5 @@
-# 用户画像  
-> 在游戏开发商/发行商的眼中，得知游戏用户本身的爱好与倾向并以此设计出下一步更新的计划或策划新的产品远远比研究一个超过设计一个超越人类水平的agent重要。同时对于玩家而言，用户画像技术的应用也往往能提升游戏体验感。因此大量围绕用户建模的工作和研究由此展开。
+# 玩家建模  
+> 在游戏开发商/发行商的眼中，得知游戏用户本身的爱好与倾向并以此设计出下一步更新的计划或策划新的产品远远比研究一个超过设计一个超越人类水平的agent重要。同时对于玩家而言，玩家建模技术的应用也往往能提升游戏体验感。因此大量围绕用户建模的工作和研究由此展开。
 ---  
 [1]Zhao Shiwei, Runze Wu, Jianrong Tao, Manhu Qu, Hao Li, and Changjie Fan. "**Multi-source Data Multi-task Learning for Profiling Players in Online Games.**" In 2020 IEEE Conference on Games (CoG), pp. 104-111. IEEE, 2020.  
 关键字：_用户画像, 多数据来源, 多任务学习, 网络游戏_  
