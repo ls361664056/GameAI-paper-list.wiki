@@ -183,4 +183,13 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
   
 --- 
-
+| | 简述 |
+| ----------- | ----------- |
+|paper| [55]Baier, Hendrik, and Michael Kaisers. "**Guiding Multiplayer MCTS by Focusing on Yourself.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. |
+|获取地址| [[Semantic Scholar](https://www.semanticscholar.org/paper/Guiding-Multiplayer-MCTS-by-Focusing-on-Yourself-Baier-Kaisers/0ca2889ee555b6070db40a7401f6b5be4bdd51bb)]|
+|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|  
+|相关工作|Paranoid search, Best-Reply Search (BRS) |  
+|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|  
+|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|  
+|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|  
+|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|  
