@@ -159,7 +159,16 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 实验结果表明**DouZero比之前所有斗地主AI都要强，并且高于人类平均水平**。相较于之前的AI针对斗地主的难点做出各种trick，本文使用神经网络以及并行演员机制加强传统MC方法得到DMC，此方法可以说一力降十会，颇有种大道至简的感觉。MC方法不被看好主要有两点1.需要完整episode（必须到终点）。 2.方差较大。 对于斗地主来说第一点不是问题，针对第二点作者使用多进程采样来弥补，**加强后的MC方法比当前流行的强化学习算法效果要好**。这也是作者想表达的思想：简单的方法在特定的任务上可以取得很好的效果。
 
 ------
-
+| | 简述 |
+| ----------- | ----------- |
+|paper| [26] Baier, Hendrik, and Michael Kaisers. "**Guiding Multiplayer MCTS by Focusing on Yourself.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. |
+|获取地址| [[Semantic Scholar](https://www.semanticscholar.org/paper/Guiding-Multiplayer-MCTS-by-Focusing-on-Yourself-Baier-Kaisers/0ca2889ee555b6070db40a7401f6b5be4bdd51bb)]|
+|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|  
+|相关工作|Paranoid search, Best-Reply Search (BRS) |  
+|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|  
+|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|  
+|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|  
+|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|  
 # 游戏测试  
 
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
