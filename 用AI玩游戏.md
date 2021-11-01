@@ -281,3 +281,30 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 不得不说游戏AI的领域可以遇见许多有趣的问题，该篇论文讨论了利用**MCTS**去解决**囚徒困境**的方法，由于囚徒困境实际反映了许多现实中的决策问题，在**博弈论**上也是极为经典的问题，该篇研究实际对AI决策有较大的参考价值。对于学习者而言，这篇文章也可以揭示MCTS决策方向的应用，其算法也较易实现，可以作为实践例子。  
 
 ---
+
+
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [2]Heinrich, Lanctot, Silver. "**Fictitious self-play in extensive-form games.**" ICML, 2015. |
+| 获取地址                 | [Citeseer](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.708.5254&rep=rep1&type=pdf) |
+| 分类/解决了什么问题      | 提出两个fictitious play(fp)的变种方法将其引用到扩展式博弈上。 |
+| 相关工作/参考资料        | [blog讲解](https://towardsdatascience.com/fictitious-self-play-30b76e30ec6a) |
+| 性质/优势与缺点          | XFP缺陷明显，FSP显然更值得研究，所以有了下面[3]这篇文章。    |
+| 主要实现方法（核心思想） | 1. **Extensive-Form Fictitious Play (XFP)**： 基于当前策略和最佳策略迭代跟新策略，收敛有理论保证。缺点是计算需要遍历所有状态。 <br/> 2.**Fictitious Self Play (FSP)**： 引入机器学习，使用RL逼近最佳策略，SL逼近平均策略。基于采样，收敛还是个open problem。 |
+| 实验环境简述             | 与德扑类似但问题规模较小的Leduc Hold’em和River poker         |
+| 实验比较对象             | XFP与FSP                                                     |
+
+---
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [3]Heinrich, Silver. "**Deep Reinforcement Learning from Self-Play in Imperfect-Information Games.**" 2016，arxiv引用200+，二作是AlphaGo作者 |
+| 获取地址                 | [pdf](https://arxiv.org/pdf/1603.01121)                      |
+| 分类/解决了什么问题      | 在Fictitious Self Play (FSP)的基础上引入神经网络加了两个trick实现端到端的训练 |
+| 相关工作                 | [blog讲解](https://towardsdatascience.com/neural-fictitious-self-play-800612b4a53f) |
+| 性质/优势与缺点          | 第一个用强化学习端到端实现求解NE的方法。                     |
+| 主要实现方法（核心思想） | 采样过程的策略以概率形式从平均策略和最佳策略中选择，所有采样数据放$M_{rl}$，只有最佳策略采样数据放$M_{sl}$然后迭代更新。 |
+| 实验环境简述             | Leduc Hold’em和Limit Texas Hold’em                           |
+| 实验比较对象             | NFSP，去掉trick的NFSP，DQN                                   |
+

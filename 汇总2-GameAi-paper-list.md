@@ -176,20 +176,49 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 ---
 [54]Lin, Z., M.O.Riedl. "**A Framework for Plug-and-Play Controllable Story Generation with Sketches.**" 2021 Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment.[[pdf](https://ojs.aaai.org/index.php/AIIDE/article/download/18891/18656/22657)]  
 关键字：_即插即用, 预训练语言模型, PCG_  
-  
+
 本文定义了一个即插即用的内容生成框架，相比传统的语言模型，有以下好处：
 1. 可以在任何语言模型的逻辑输出做工作
 2. 通过允许连续的向着特定的控制代码转变，促进对生成句子的精细控制
 3. 允许在重叠的语境中提供代表风格和主题约束的多个控制代码。这些控制代码可以混合在一起，生成符合多种风格或主题约束的内容。 
-  
---- 
+
+---
+
+
 | | 简述 |
 | ----------- | ----------- |
 |paper| [55]Baier, Hendrik, and Michael Kaisers. "**Guiding Multiplayer MCTS by Focusing on Yourself.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. |
 |获取地址| [[Semantic Scholar](https://www.semanticscholar.org/paper/Guiding-Multiplayer-MCTS-by-Focusing-on-Yourself-Baier-Kaisers/0ca2889ee555b6070db40a7401f6b5be4bdd51bb)]|
-|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|  
-|相关工作|Paranoid search, Best-Reply Search (BRS) |  
-|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|  
-|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|  
-|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|  
-|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|  
+|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|
+|相关工作|Paranoid search, Best-Reply Search (BRS) |
+|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|
+|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|
+|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|
+|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|
+
+---
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [56]Heinrich, Lanctot, Silver. "**Fictitious self-play in extensive-form games.**" ICML, 2015. |
+| 获取地址                 | [Citeseer](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.708.5254&rep=rep1&type=pdf) |
+| 分类/解决了什么问题      | 提出两个fictitious play(fp)的变种方法将其引用到扩展式博弈上。 |
+| 相关工作/参考资料        | [blog讲解](https://towardsdatascience.com/fictitious-self-play-30b76e30ec6a) |
+| 性质/优势与缺点          | XFP缺陷明显，FSP显然更值得研究，所以有了下面[57]这篇文章。   |
+| 主要实现方法（核心思想） | 1. **Extensive-Form Fictitious Play (XFP)**： 基于当前策略和最佳策略迭代跟新策略，收敛有理论保证。缺点是计算需要遍历所有状态。 <br/> 2.**Fictitious Self Play (FSP)**： 引入机器学习，使用RL逼近最佳策略，SL逼近平均策略。基于采样，收敛还是个open problem。 |
+| 实验环境简述             | 与德扑类似但问题规模较小的Leduc Hold’em和River poker         |
+| 实验比较对象             | XFP与FSP                                                     |
+
+---
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [57]Heinrich, Silver. "**Deep Reinforcement Learning from Self-Play in Imperfect-Information Games.**" 2016，arxiv引用200+，二作是AlphaGo作者 |
+| 获取地址                 | [pdf](https://arxiv.org/pdf/1603.01121)                      |
+| 分类/解决了什么问题      | 在Fictitious Self Play (FSP)的基础上引入神经网络加了两个trick实现端到端的训练 |
+| 相关工作                 | [blog讲解](https://towardsdatascience.com/neural-fictitious-self-play-800612b4a53f) |
+| 性质/优势与缺点          | 第一个用强化学习端到端实现求解NE的方法。                     |
+| 主要实现方法（核心思想） | 采样过程的策略以概率形式从平均策略和最佳策略中选择，所有采样数据放$M_{rl}$，只有最佳策略采样数据放$M_{sl}$然后迭代更新。 |
+| 实验环境简述             | Leduc Hold’em和Limit Texas Hold’em                           |
+| 实验比较对象             | NFSP，去掉trick的NFSP，DQN                                   |
+
