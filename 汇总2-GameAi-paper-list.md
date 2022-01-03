@@ -222,3 +222,19 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 | 实验环境简述             | Leduc Hold’em和Limit Texas Hold’em                           |
 | 实验比较对象             | NFSP，去掉trick的NFSP，DQN                                   |
 
+|      |
+| ---- |
+
+---
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [58]Huale Lia , Xuan Wang, et al. "**RLCFR: Minimize Counterfactual Regret by Deep Reinforcement Learning**" 2020，哈工大的工作 |
+| 获取地址                 | [pdf](https://arxiv.org/abs/2009.06373)                      |
+| 分类/解决了什么问题      | 尝试将RL与CFR结合起来，增强CFR的泛化能力（其实CFR也算是一种RL方法，但这里是将环境看成MDP，将CFR当成一种action选择） |
+| 相关工作                 | CFR及相关扩展方法                                            |
+| 性质/优势与缺点          | 第一次见到尝试将RL与CFR结合起来的方法，直接将CFR套在MDP框架下，实验表明在扑克游戏上泛化能力比以往的都要强。 |
+| 主要实现方法（核心思想） | 将CFR放到RL框架下，用DQN进行训练。其中Action为七种CFR及扩展方法，Station的输出为当前策略的遗憾值，agent的输入为最近三次迭代的遗憾值，Reward由可利用度得到。 |
+| 实验环境简述             | 三种简化版的德扑游戏：Kuhn，Leduc ，Royal                    |
+| 实验比较对象             | 四种方法： CFR，LCFR，DCFR，ECFR                             |
+

@@ -163,12 +163,12 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 | ----------- | ----------- |
 |paper| [26] Baier, Hendrik, and Michael Kaisers. "**Guiding Multiplayer MCTS by Focusing on Yourself.**" 2020 IEEE Conference on Games (CoG). IEEE, 2020. |
 |获取地址| [[Semantic Scholar](https://www.semanticscholar.org/paper/Guiding-Multiplayer-MCTS-by-Focusing-on-Yourself-Baier-Kaisers/0ca2889ee555b6070db40a7401f6b5be4bdd51bb)]|
-|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|  
-|相关工作|Paranoid search, Best-Reply Search (BRS) |  
-|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|  
-|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|  
-|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|  
-|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|  
+|分类/解决了什么问题|MCTS, 多对手, 抽象对手模型, 渐进式拓宽搜索, 搜索更promising的区域|
+|相关工作|Paranoid search, Best-Reply Search (BRS) |
+|性质/优势与缺点| 1. 多对手环境下具有达到更深搜索节点的能力 <br/> 2. 在计算资源无穷条件下向MiniMax搜索收敛 <br/> 3. 搜索时更关注自身节点|
+|主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|
+|实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|
+|实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|
 # 游戏测试  
 
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  
@@ -307,4 +307,15 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 | 主要实现方法（核心思想） | 采样过程的策略以概率形式从平均策略和最佳策略中选择，所有采样数据放$M_{rl}$，只有最佳策略采样数据放$M_{sl}$然后迭代更新。 |
 | 实验环境简述             | Leduc Hold’em和Limit Texas Hold’em                           |
 | 实验比较对象             | NFSP，去掉trick的NFSP，DQN                                   |
+
+|                          | 简述                                                         |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [4]Huale Lia , Xuan Wang, et al. "**RLCFR: Minimize Counterfactual Regret by Deep Reinforcement Learning**" 2020，哈工大的工作 |
+| 获取地址                 | [pdf](https://arxiv.org/abs/2009.06373)                      |
+| 分类/解决了什么问题      | 尝试将RL与CFR结合起来，增强CFR的泛化能力（其实CFR也算是一种RL方法，但这里是将环境看成MDP，将CFR当成一种action选择） |
+| 相关工作                 | CFR及相关扩展方法                                            |
+| 性质/优势与缺点          | 第一次见到尝试将RL与CFR结合起来的方法，直接将CFR套在MDP框架下，实验表明在扑克游戏上泛化能力比以往的都要强。 |
+| 主要实现方法（核心思想） | 将CFR放到RL框架下，用DQN进行训练。其中Action为七种CFR及扩展方法，Station的输出为当前策略的遗憾值，agent的输入为最近三次迭代的遗憾值，Reward由可利用度得到。 |
+| 实验环境简述             | 三种简化版的德扑游戏：Kuhn，Leduc ，Royal                    |
+| 实验比较对象             | 四种方法： CFR，LCFR，DCFR，ECFR                             |
 
