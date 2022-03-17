@@ -169,6 +169,19 @@ NeuroEvolution of Augmenting Topologies(NEAT)是**目前EA在神经网络上使�
 |主要实现方法（核心思想）|1. **渐进式扩宽**： 在初始给定数量的iteration后封锁绝大多数搜索分支，再根据访问次数去逐渐解封搜索分支 <br/> 2.**抽象对手模型**： 利用MCTS的历史对手选择以及分数来更新玩家自身前后做出相同选择的抽象对手模型分数值，由此来加剧树搜索的深度|
 |实验环境简述|tick时间为250ms，实验在不同玩家数量的中国跳棋，Rolit，Focus等3个游戏环境中对比胜率|
 |实验比较对象|Paranoid search, Best-Reply Search (BRS)，自身组件的消融实验|
+|                          | 简述 （[详解在这里](https://zhuanlan.zhihu.com/p/482189374)） |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [27]Enmin Zhao#, Renye Yan#, Jinqiu Li, Kai Li, Junliang Xing*. **High-Performance Artificial Intelligence for Heads-Up No-Limit Poker via End-to-End Reinforcement Learning**. In AAAI 2022. |
+| 获取地址                 | [预发表版](https://aaai-2022.virtualchair.net/poster_aaai2268) |
+| 分类/解决了什么问题      | 之前提出的德扑AI基本都是用CFR算法，这篇文章用强化学习的方法实现AI，性能好的同时所需资源也少 |
+| 相关工作                 | DeepStack、Libratus和Rebel                                   |
+| 性质/优势与缺点          | 第一个通过强化学习方法实现达到职业水平的德扑AI。超参数比较多。 |
+| 主要实现方法（核心思想） | 卡牌和动作输入分开，改进loss的PPO-Clip，提出k-best选择模型的方法 |
+| 实验环境简述             | 消融实验，与之前的各种编码方式，loss设计，和模型选择方式进行对比。后面直接与德扑AI和职业玩家进行实战。 |
+| 实验比较对象             | Slumbot：开源的德扑AI， OpenStack：作者复现DeepStack的版本，和职业玩家 |
+
+
+
 # 游戏测试  
 
 > 近年来游戏领域不断涌现了使用AI来替代游戏测试者的文章，该方向着重强调利用AI有目的性的更新，寻找游戏bug等测试性工作。  

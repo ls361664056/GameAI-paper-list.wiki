@@ -238,3 +238,14 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 | 实验环境简述             | 三种简化版的德扑游戏：Kuhn，Leduc ，Royal                    |
 | 实验比较对象             | 四种方法： CFR，LCFR，DCFR，ECFR                             |
 
+|                          | 简述 （[详解在这里](https://zhuanlan.zhihu.com/p/482189374)） |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [59]Enmin Zhao#, Renye Yan#, Jinqiu Li, Kai Li, Junliang Xing*. **High-Performance Artificial Intelligence for Heads-Up No-Limit Poker via End-to-End Reinforcement Learning**. In AAAI 2022. |
+| 获取地址                 | [预发表版](https://aaai-2022.virtualchair.net/poster_aaai2268) |
+| 分类/解决了什么问题      | 之前提出的德扑AI基本都是用CFR算法，这篇文章用强化学习的方法实现AI，性能好的同时所需资源也少 |
+| 相关工作                 | DeepStack、Libratus和Rebel                                   |
+| 性质/优势与缺点          | 第一个通过强化学习方法实现达到职业水平的德扑AI。超参数比较多。 |
+| 主要实现方法（核心思想） | 卡牌和动作输入分开，改进loss的PPO-Clip，提出k-best选择模型的方法 |
+| 实验环境简述             | 消融实验，与之前的各种编码方式，loss设计，和模型选择方式进行对比。后面直接与德扑AI和职业玩家进行实战。 |
+| 实验比较对象             | Slumbot：开源的德扑AI， OpenStack：作者复现DeepStack的版本，和职业玩家 |
+
