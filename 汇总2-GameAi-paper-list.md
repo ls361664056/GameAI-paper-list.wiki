@@ -249,3 +249,13 @@ KSub与MCTS或BestFS的混合应用在Sokoban，魔方以及Inequality Benchmark
 | 实验环境简述             | 消融实验，与之前的各种编码方式，loss设计，和模型选择方式进行对比。后面直接与德扑AI和职业玩家进行实战。 |
 | 实验比较对象             | Slumbot：开源的德扑AI， OpenStack：作者复现DeepStack的版本，和职业玩家 |
 
+|                          | 简述 （[详解在这里](https://zhuanlan.zhihu.com/p/498150267)） |
+| ------------------------ | ------------------------------------------------------------ |
+| paper                    | [60]Youpeng Zhao, Jian Zhao, Xunhan Hu, Wengang Zhou, Houqiang Li. **DouZero+: Improving DouDizhu AI by Opponent Modeling and Coach-guided Learning**. 中科大的工作 |
+| 获取地址                 | [预发表版](https://arxiv.org/submit/4258329/withdraw)        |
+| 分类/解决了什么问题      | 在DouZero的基础上进行两方面的改进                            |
+| 相关工作                 | DouZero                                                      |
+| 性质/优势与缺点          | 最后结果挺明显的，但作者说提升不明显。。为诚实的作者点赞     |
+| 主要实现方法（核心思想） | 对手建模：预测下一个玩家的手牌。Coach Guided Learning：会过滤掉不平衡的牌局（地主和农民手牌相差悬殊），提高效率。 |
+| 实验环境简述             | 对手建模idea验证，消融实验，最后与DouZero比较。              |
+| 实验比较对象             | 因为DouZero是SOTA，本文也是在此基础上的改进，所以比较对象就是DouZero |
